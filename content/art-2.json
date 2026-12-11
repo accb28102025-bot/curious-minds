@@ -1,0 +1,3419 @@
+{
+ "module": "art",
+ "band": 2,
+ "units": [
+  {
+   "id": "u1",
+   "title": "The colour wheel",
+   "skill": "colour"
+  },
+  {
+   "id": "u2",
+   "title": "Line, texture and form",
+   "skill": "line"
+  },
+  {
+   "id": "u3",
+   "title": "Geometric patterns",
+   "skill": "pattern"
+  },
+  {
+   "id": "u4",
+   "title": "Drawing people and places",
+   "skill": "drawing"
+  },
+  {
+   "id": "u5",
+   "title": "Artists who changed art",
+   "skill": "artists"
+  },
+  {
+   "id": "u6",
+   "title": "Design thinking",
+   "skill": "making"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "art-2-01",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "The colour wheel",
+   "goal": "I can build a colour wheel with primary and secondary colours.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – colour wheel, tints and shades, warm and cool",
+    "uk": "KS1/KS2 Art – use colour; develop techniques",
+    "us": "NCAS VA:Cr2.1.2–3 – experiment with media and colour",
+    "cbse": "Art education Class 2–3 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "A colour wheel shows how colours are related."
+    ],
+    [
+     "coco",
+     "Primary: red, yellow, blue. Secondary (mix two primaries): orange, green, purple."
+    ],
+    [
+     "buddy",
+     "Secondary colours sit between the two colours that made them!"
+    ]
+   ],
+   "scene": "🦜🎡🎨",
+   "activity": {
+    "type": "order",
+    "say": "Go round the colour wheel starting at red.",
+    "items": [
+     "🟥 red",
+     "🟧 orange",
+     "🟨 yellow",
+     "🟩 green",
+     "🟦 blue",
+     "🟪 purple"
+    ],
+    "explain": "Each secondary sits between its two primaries."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a secondary colour?",
+     "choices": [
+      {
+       "t": "🟩 green",
+       "ok": true,
+       "why": "Yellow + blue."
+      },
+      {
+       "t": "🟨 yellow",
+       "why": "Yellow is primary."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Orange sits between…",
+     "choices": [
+      {
+       "t": "red and yellow",
+       "ok": true,
+       "why": "They make orange."
+      },
+      {
+       "t": "blue and green",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many primary colours are there in painting?",
+     "answer": 3,
+     "explain": "Red, yellow, blue."
+    }
+   ],
+   "home": {
+    "title": "Paper plate wheel",
+    "time": "30 min",
+    "materials": [
+     "A paper plate",
+     "Red, yellow, blue paint"
+    ],
+    "steps": [
+     "Divide the plate into 6 parts.",
+     "Paint the three primaries with a gap between.",
+     "Mix and paint the secondaries in the gaps."
+    ]
+   },
+   "remember": "Primary: red, yellow, blue. Secondary: orange, green, purple."
+  },
+  {
+   "id": "art-2-02",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Tints and shades",
+   "goal": "I can mix tints (add white) and shades (add black).",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – colour wheel, tints and shades, warm and cool",
+    "uk": "KS1/KS2 Art – use colour; develop techniques",
+    "us": "NCAS VA:Cr2.1.2–3 – experiment with media and colour",
+    "cbse": "Art education Class 2–3 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "A tint is a colour plus white: lighter. A shade is a colour plus black: darker."
+    ],
+    [
+     "buddy",
+     "Pink is a tint of red. Maroon is a shade of red!"
+    ],
+    [
+     "coco",
+     "Artists use tints and shades to show light and shadow."
+    ]
+   ],
+   "scene": "🦜⚪⚫",
+   "activity": {
+    "type": "sort",
+    "say": "Tint or shade?",
+    "bins": [
+     {
+      "name": "Tint (+ white)",
+      "em": "⚪"
+     },
+     {
+      "name": "Shade (+ black)",
+      "em": "⚫"
+     }
+    ],
+    "items": [
+     {
+      "t": "pink (from red)",
+      "bin": 0,
+      "why": "Red + white."
+     },
+     {
+      "t": "sky blue (from blue)",
+      "bin": 0,
+      "why": "Blue + white."
+     },
+     {
+      "t": "lilac (from purple)",
+      "bin": 0,
+      "why": "Purple + white."
+     },
+     {
+      "t": "maroon (from red)",
+      "bin": 1,
+      "why": "Red + black."
+     },
+     {
+      "t": "navy (from blue)",
+      "bin": 1,
+      "why": "Blue + black."
+     },
+     {
+      "t": "forest green (from green)",
+      "bin": 1,
+      "why": "Green + a little black."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A tint is made by adding…",
+     "choices": [
+      {
+       "t": "⚪ white",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "⚫ black",
+       "why": "That makes a shade."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Navy blue is a…",
+     "choices": [
+      {
+       "t": "shade",
+       "ok": true,
+       "why": "Blue + black."
+      },
+      {
+       "t": "tint",
+       "why": "Tints are lighter."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Tip: when mixing a shade, add black…",
+     "choices": [
+      {
+       "t": "a tiny bit at a time",
+       "ok": true,
+       "why": "Black is strong!"
+      },
+      {
+       "t": "all at once",
+       "why": "It will go too dark."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Value strip",
+    "time": "20 min",
+    "materials": [
+     "One colour",
+     "White and black paint"
+    ],
+    "steps": [
+     "Paint a strip of 7 boxes.",
+     "Middle box: pure colour. Left: tints. Right: shades.",
+     "Label them."
+    ]
+   },
+   "remember": "Tint = colour + white. Shade = colour + black."
+  },
+  {
+   "id": "art-2-03",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Complementary colours",
+   "goal": "I can find opposite colours on the wheel and use them to make things pop.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – colour wheel, tints and shades, warm and cool",
+    "uk": "KS1/KS2 Art – use colour; develop techniques",
+    "us": "NCAS VA:Cr2.1.2–3 – experiment with media and colour",
+    "cbse": "Art education Class 2–3 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Colours opposite each other on the wheel are complementary: red and green, blue and orange, yellow and purple."
+    ],
+    [
+     "coco",
+     "Placed side by side, they make each other look brighter!"
+    ],
+    [
+     "buddy",
+     "My red and green feathers really pop!"
+    ]
+   ],
+   "scene": "🦜🔴🟢",
+   "activity": {
+    "type": "match",
+    "say": "Match each colour to its complement (opposite).",
+    "pairs": [
+     [
+      "🟥 red",
+      "🟩 green"
+     ],
+     [
+      "🟦 blue",
+      "🟧 orange"
+     ],
+     [
+      "🟨 yellow",
+      "🟪 purple"
+     ]
+    ],
+    "explain": "Opposites on the colour wheel."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The complement of blue is…",
+     "choices": [
+      {
+       "t": "🟧 orange",
+       "ok": true,
+       "why": "Opposite on the wheel."
+      },
+      {
+       "t": "🟩 green",
+       "why": "Green is next to blue."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Complementary colours side by side look…",
+     "choices": [
+      {
+       "t": "brighter",
+       "ok": true,
+       "why": "They make each other pop."
+      },
+      {
+       "t": "invisible",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A poster that needs to stand out might use…",
+     "choices": [
+      {
+       "t": "complementary colours",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only grey",
+       "why": "That is dull."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pop poster",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Make a poster using a complementary pair (e.g. blue background, orange words).",
+     "Compare it with one using colours next to each other.",
+     "Which stands out more?"
+    ]
+   },
+   "remember": "Complementary colours are opposite on the wheel and make each other pop."
+  },
+  {
+   "id": "art-2-04",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Desert colours",
+   "goal": "I can mix the colours of a UAE desert landscape.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – colour wheel, tints and shades, warm and cool",
+    "uk": "KS1/KS2 Art – use colour; develop techniques",
+    "us": "NCAS VA:Cr2.1.2–3 – experiment with media and colour",
+    "cbse": "Art education Class 2–3 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "The desert isn't just one colour! Sand can be gold, orange, pink or red."
+    ],
+    [
+     "coco",
+     "Sunset skies go from yellow to orange to purple."
+    ],
+    [
+     "buddy",
+     "Liwa dunes look orange-red in the evening!"
+    ]
+   ],
+   "scene": "🦜🏜️🌅",
+   "activity": {
+    "type": "order",
+    "say": "Put a sunset sky in order from top (darkest) to the horizon (brightest).",
+    "items": [
+     "🟪 deep purple",
+     "🟥 red-pink",
+     "🟧 orange",
+     "🟨 golden yellow"
+    ],
+    "explain": "Sunset skies fade from dark to bright."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "To mix sandy gold, you might use…",
+     "choices": [
+      {
+       "t": "yellow + a little orange + a little white",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "blue + black",
+       "why": "That is night!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Desert sand changes colour because of…",
+     "choices": [
+      {
+       "t": "the light at different times of day",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "paint",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To show far-away dunes, artists often make them…",
+     "choices": [
+      {
+       "t": "paler and bluer",
+       "ok": true,
+       "why": "Air makes far things paler."
+      },
+      {
+       "t": "brighter",
+       "why": "No, paler."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sunset painting",
+    "time": "30 min",
+    "materials": [
+     "Paints",
+     "Paper"
+    ],
+    "steps": [
+     "Paint a sky that fades from purple to yellow.",
+     "Add dark dunes at the bottom.",
+     "Add a camel silhouette in black!"
+    ]
+   },
+   "remember": "Desert colours: golds, oranges, pinks and sunset purples."
+  },
+  {
+   "id": "art-2-05",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Colour and mood",
+   "goal": "I can choose a colour scheme to create a mood.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – colour wheel, tints and shades, warm and cool",
+    "uk": "KS1/KS2 Art – use colour; develop techniques",
+    "us": "NCAS VA:Cr2.1.2–3 – experiment with media and colour",
+    "cbse": "Art education Class 2–3 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "A colour scheme is a group of colours chosen to work together."
+    ],
+    [
+     "coco",
+     "Monochrome: one colour in tints and shades. Analogous: neighbours on the wheel, calm. Complementary: opposites, exciting."
+    ],
+    [
+     "buddy",
+     "A calm bedroom might be analogous blues and greens!"
+    ]
+   ],
+   "scene": "🦜🎨😌",
+   "activity": {
+    "type": "match",
+    "say": "Match the colour scheme to its description.",
+    "pairs": [
+     [
+      "Monochrome",
+      "one colour in many tints and shades"
+     ],
+     [
+      "Analogous",
+      "colours next to each other, calm"
+     ],
+     [
+      "Complementary",
+      "opposites, exciting"
+     ],
+     [
+      "Warm",
+      "reds, oranges, yellows"
+     ]
+    ],
+    "explain": "Colour schemes create moods."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Blue, blue-green and green is…",
+     "choices": [
+      {
+       "t": "analogous",
+       "ok": true,
+       "why": "Neighbours on the wheel."
+      },
+      {
+       "t": "complementary",
+       "why": "They're not opposites."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A spooky picture might use…",
+     "choices": [
+      {
+       "t": "dark shades of purple and green",
+       "ok": true,
+       "why": "Spooky!"
+      },
+      {
+       "t": "bright pink and yellow",
+       "why": "Too cheerful."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Monochrome means…",
+     "choices": [
+      {
+       "t": "one colour",
+       "ok": true,
+       "why": "Mono = one."
+      },
+      {
+       "t": "many colours",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mood rooms",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Draw the same room twice.",
+     "Colour one calm and one exciting.",
+     "Ask your family which they'd rather sleep in!"
+    ]
+   },
+   "remember": "Colour schemes (monochrome, analogous, complementary) create moods."
+  },
+  {
+   "id": "art-2-06",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Mark making",
+   "goal": "I can make many kinds of marks to show texture.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – line, texture, form and shading",
+    "uk": "KS2 Art – line, texture, form, tone",
+    "us": "NCAS VA:Cr2.1.3 – elements of art",
+    "cbse": "Art education – line and texture",
+    "ib": "PYP Arts – elements"
+   },
+   "story": [
+    [
+     "coco",
+     "Marks are the lines, dots and strokes we make. Different marks show different textures."
+    ],
+    [
+     "coco",
+     "Hatching (lines), cross-hatching (crossed lines), stippling (dots), scribbling."
+    ],
+    [
+     "buddy",
+     "Fur? Short flicks! Sand? Tiny dots!"
+    ]
+   ],
+   "scene": "🦜✏️🪶",
+   "activity": {
+    "type": "match",
+    "say": "Match the mark to the texture it shows well.",
+    "pairs": [
+     [
+      "short flicks",
+      "fur"
+     ],
+     [
+      "tiny dots (stippling)",
+      "sand"
+     ],
+     [
+      "wavy lines",
+      "water"
+     ],
+     [
+      "cross-hatching",
+      "shadow"
+     ],
+     [
+      "scribbles",
+      "a bush"
+     ]
+    ],
+    "explain": "Marks make texture."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Cross-hatching is…",
+     "choices": [
+      {
+       "t": "lines crossing each other",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "dots",
+       "why": "That is stippling."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To draw camel fur, use…",
+     "choices": [
+      {
+       "t": "short flicks",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "perfect circles",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Stippling uses…",
+     "choices": [
+      {
+       "t": "dots",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "long lines",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mark sampler",
+    "time": "20 min",
+    "materials": [
+     "Pencil",
+     "Paper"
+    ],
+    "steps": [
+     "Draw 9 boxes.",
+     "Fill each with a different mark.",
+     "Name a texture each one could show."
+    ]
+   },
+   "remember": "Hatching, cross-hatching, stippling and flicks show texture."
+  },
+  {
+   "id": "art-2-07",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Light and shadow",
+   "goal": "I can shade a shape to make it look 3D.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – line, texture, form and shading",
+    "uk": "KS2 Art – line, texture, form, tone",
+    "us": "NCAS VA:Cr2.1.3 – elements of art",
+    "cbse": "Art education – line and texture",
+    "ib": "PYP Arts – elements"
+   },
+   "story": [
+    [
+     "coco",
+     "Light makes one side of an object bright and the other side dark."
+    ],
+    [
+     "coco",
+     "Shading makes a flat circle look like a ball!"
+    ],
+    [
+     "buddy",
+     "Highlight, mid-tone, shadow, cast shadow!"
+    ]
+   ],
+   "scene": "🦜🔦⚽",
+   "activity": {
+    "type": "order",
+    "say": "Put the tones in order from lightest to darkest.",
+    "items": [
+     "highlight (where light hits)",
+     "mid-tone",
+     "core shadow (side away from light)",
+     "cast shadow (on the ground)"
+    ],
+    "explain": "Light to dark."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The brightest spot on a ball is the…",
+     "choices": [
+      {
+       "t": "highlight",
+       "ok": true,
+       "why": "Where light hits."
+      },
+      {
+       "t": "cast shadow",
+       "why": "That is darkest."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If light comes from the left, the shadow is on the…",
+     "choices": [
+      {
+       "t": "right",
+       "ok": true,
+       "why": "Opposite the light."
+      },
+      {
+       "t": "left",
+       "why": "The light side is bright."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Shading makes things look…",
+     "choices": [
+      {
+       "t": "3D",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "flat",
+       "why": "Shading does the opposite."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shadow study",
+    "time": "20 min",
+    "materials": [
+     "A ball or orange",
+     "A torch",
+     "Pencil"
+    ],
+    "steps": [
+     "Shine a torch on a ball in a dim room.",
+     "Draw it and shade the dark side.",
+     "Add the cast shadow on the table."
+    ]
+   },
+   "remember": "Shading from light to dark makes shapes look 3D."
+  },
+  {
+   "id": "art-2-08",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Shape versus form",
+   "goal": "I can tell 2D shapes from 3D forms.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – line, texture, form and shading",
+    "uk": "KS2 Art – line, texture, form, tone",
+    "us": "NCAS VA:Cr2.1.3 – elements of art",
+    "cbse": "Art education – line and texture",
+    "ib": "PYP Arts – elements"
+   },
+   "story": [
+    [
+     "coco",
+     "Shapes are flat (2D): circle, square, triangle."
+    ],
+    [
+     "coco",
+     "Forms are solid (3D): sphere, cube, pyramid, cylinder."
+    ],
+    [
+     "buddy",
+     "A circle is flat; a ball is a sphere!"
+    ]
+   ],
+   "scene": "🦜⬛🧊",
+   "activity": {
+    "type": "match",
+    "say": "Match each shape to its form.",
+    "pairs": [
+     [
+      "⭕ circle",
+      "⚽ sphere"
+     ],
+     [
+      "⬛ square",
+      "🧊 cube"
+     ],
+     [
+      "🔺 triangle",
+      "🔺 pyramid"
+     ],
+     [
+      "▭ rectangle",
+      "🥫 cylinder (side view)"
+     ]
+    ],
+    "explain": "2D shapes become 3D forms."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a form (3D)?",
+     "choices": [
+      {
+       "t": "🎲 a dice (cube)",
+       "ok": true,
+       "why": "Solid!"
+      },
+      {
+       "t": "⬛ a drawn square",
+       "why": "Flat."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Louvre Abu Dhabi dome is like part of a…",
+     "choices": [
+      {
+       "t": "sphere",
+       "ok": true,
+       "why": "A dome is half a sphere."
+      },
+      {
+       "t": "square",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A sculpture is usually…",
+     "choices": [
+      {
+       "t": "3D",
+       "ok": true,
+       "why": "You can walk around it."
+      },
+      {
+       "t": "2D",
+       "why": "Paintings are 2D."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Form hunt",
+    "time": "15 min",
+    "materials": [
+     "Your home"
+    ],
+    "steps": [
+     "Find a sphere, cube, cylinder and cone at home.",
+     "Draw each one with shading.",
+     "Label them."
+    ]
+   },
+   "remember": "Shapes are flat (2D). Forms are solid (3D)."
+  },
+  {
+   "id": "art-2-09",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Clay relief tiles",
+   "goal": "I can make a relief tile with raised and pressed patterns.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – line, texture, form and shading",
+    "uk": "KS2 Art – line, texture, form, tone",
+    "us": "NCAS VA:Cr2.1.3 – elements of art",
+    "cbse": "Art education – line and texture",
+    "ib": "PYP Arts – elements"
+   },
+   "story": [
+    [
+     "coco",
+     "A relief sticks out from a flat surface. Think of carvings on old doors or coins."
+    ],
+    [
+     "coco",
+     "Press textures into clay, or add coils and shapes on top."
+    ],
+    [
+     "buddy",
+     "Like old carved wooden doors in Emirati houses!"
+    ]
+   ],
+   "scene": "🦜🧱🚪",
+   "activity": {
+    "type": "order",
+    "say": "Put the tile steps in order.",
+    "items": [
+     "Roll clay flat",
+     "Cut a square tile",
+     "Press textures and add raised shapes",
+     "Smooth the edges",
+     "Let it dry"
+    ],
+    "explain": "Flat, cut, decorate, smooth, dry."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A relief is…",
+     "choices": [
+      {
+       "t": "raised from a flat surface",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "totally flat",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To press a texture you can use…",
+     "choices": [
+      {
+       "t": "a fork, leaf or shell",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "water",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see relief carving?",
+     "choices": [
+      {
+       "t": "On coins and old carved doors",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "On a blank wall",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Texture tile",
+    "time": "30 min",
+    "materials": [
+     "Clay or salt dough",
+     "Forks, shells, leaves"
+    ],
+    "steps": [
+     "Make a flat square tile.",
+     "Press 3 textures into it and add a raised shape.",
+     "Let it dry and paint it."
+    ]
+   },
+   "remember": "A relief is raised from a flat surface."
+  },
+  {
+   "id": "art-2-10",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Weaving",
+   "goal": "I can weave over and under on a simple loom.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – line, texture, form and shading",
+    "uk": "KS2 Art – line, texture, form, tone",
+    "us": "NCAS VA:Cr2.1.3 – elements of art",
+    "cbse": "Art education – line and texture",
+    "ib": "PYP Arts – elements"
+   },
+   "story": [
+    [
+     "coco",
+     "Weaving goes over, under, over, under."
+    ],
+    [
+     "coco",
+     "The warp threads go up and down; the weft goes across."
+    ],
+    [
+     "buddy",
+     "Al Sadu is woven this way!"
+    ]
+   ],
+   "scene": "🦜🧶🪢",
+   "activity": {
+    "type": "order",
+    "say": "Put weaving steps in order.",
+    "items": [
+     "Make a cardboard loom with slits",
+     "Wind the warp threads up and down",
+     "Weave the weft over and under",
+     "Push rows close together",
+     "Tie off the ends"
+    ],
+    "explain": "Loom, warp, weft, push, tie."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The threads that go across are the…",
+     "choices": [
+      {
+       "t": "weft",
+       "ok": true,
+       "why": "Weft goes left and right."
+      },
+      {
+       "t": "warp",
+       "why": "Warp goes up and down."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Weaving pattern is…",
+     "choices": [
+      {
+       "t": "over, under, over, under",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "over, over, over",
+       "why": "That won't hold."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Al Sadu weavers used…",
+     "choices": [
+      {
+       "t": "wool from sheep, goats and camels",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "plastic",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Card loom",
+    "time": "45 min",
+    "materials": [
+     "Cardboard",
+     "Wool",
+     "Scissors"
+    ],
+    "steps": [
+     "Cut slits top and bottom of a card.",
+     "Wind wool for the warp.",
+     "Weave a striped mat!"
+    ],
+    "safety": "Ask a grown-up to cut the slits."
+   },
+   "remember": "Weaving: warp up and down, weft over and under."
+  },
+  {
+   "id": "art-2-11",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Islamic geometric patterns",
+   "goal": "I can describe the features of Islamic geometric art.",
+   "tags": {
+    "uae": "MoE Visual Arts and Mathematics Grades 2–3 – Islamic geometric patterns, symmetry, tessellation",
+    "uk": "KS2 Art / Maths – pattern, symmetry, tessellation",
+    "us": "NCAS VA:Cn11.1.3 – art and culture; CCSS geometry links",
+    "cbse": "Art education – patterns and design",
+    "ib": "PYP Arts / Maths – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Islamic art often uses geometric patterns: stars, polygons, interlacing lines."
+    ],
+    [
+     "coco",
+     "They repeat without end, showing ideas of unity and infinity."
+    ],
+    [
+     "buddy",
+     "You can see them on mosques, tiles, doors and the Louvre Abu Dhabi dome!"
+    ]
+   ],
+   "scene": "🦜✴️🕌",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of Islamic geometric patterns.",
+    "groups": [
+     {
+      "name": "Features",
+      "em": "✴️",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Stars and polygons",
+      "group": 0
+     },
+     {
+      "t": "Repeating forever",
+      "group": 0
+     },
+     {
+      "t": "Symmetry",
+      "group": 0
+     },
+     {
+      "t": "Random scribbles",
+      "group": -1,
+      "why": "They are carefully planned."
+     },
+     {
+      "t": "Only one shape, never repeated",
+      "group": -1,
+      "why": "They repeat."
+     }
+    ],
+    "explain": "Stars, repetition, symmetry.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "These patterns are built with…",
+     "choices": [
+      {
+       "t": "a compass and ruler",
+       "ok": true,
+       "why": "Circles and lines."
+      },
+      {
+       "t": "random splashes",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An 8-pointed star is made from…",
+     "choices": [
+      {
+       "t": "two overlapping squares",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "a circle only",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where might you see them?",
+     "choices": [
+      {
+       "t": "Mosques and tiles",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Only in space",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pattern spotting",
+    "time": "1 week",
+    "materials": [
+     "Eyes or a camera"
+    ],
+    "steps": [
+     "Find geometric patterns on buildings, tiles or rugs.",
+     "Draw or photograph 3.",
+     "Count the points on the stars."
+    ]
+   },
+   "remember": "Islamic geometric patterns use stars, polygons, symmetry and repetition."
+  },
+  {
+   "id": "art-2-12",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Making an 8-pointed star",
+   "goal": "I can construct an 8-pointed star from two squares.",
+   "tags": {
+    "uae": "MoE Visual Arts and Mathematics Grades 2–3 – Islamic geometric patterns, symmetry, tessellation",
+    "uk": "KS2 Art / Maths – pattern, symmetry, tessellation",
+    "us": "NCAS VA:Cn11.1.3 – art and culture; CCSS geometry links",
+    "cbse": "Art education – patterns and design",
+    "ib": "PYP Arts / Maths – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Draw a square. Draw another the same size, turned halfway (45°) on top."
+    ],
+    [
+     "buddy",
+     "Two squares… one star!"
+    ],
+    [
+     "coco",
+     "This star (khatam) appears all over the Islamic world."
+    ]
+   ],
+   "scene": "🦜⭐📐",
+   "activity": {
+    "type": "order",
+    "say": "Put the star steps in order.",
+    "items": [
+     "Draw a circle with a compass",
+     "Draw a square inside it",
+     "Draw a second square turned 45°",
+     "Colour the star shape",
+     "Repeat it in a grid"
+    ],
+    "explain": "Circle, square, turned square, colour, repeat."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many points does the star have?",
+     "answer": 8,
+     "explain": "Two squares × 4 corners = 8 points."
+    },
+    {
+     "type": "number",
+     "q": "How many degrees is the turn?",
+     "answer": 45,
+     "explain": "Half of a 90° corner is 45°."
+    },
+    {
+     "type": "choice",
+     "q": "What tool draws a perfect circle?",
+     "choices": [
+      {
+       "t": "a compass",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a ruler",
+       "why": "Rulers draw lines."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Star tiles",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Ruler",
+     "Compass or round lid"
+    ],
+    "steps": [
+     "Construct an 8-pointed star.",
+     "Make 4 and arrange them in a grid.",
+     "Colour them in two colours."
+    ],
+    "safety": "Compass points are sharp; take care."
+   },
+   "remember": "Two squares, one turned 45°, make an 8-pointed star."
+  },
+  {
+   "id": "art-2-13",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Lines of symmetry",
+   "goal": "I can find lines of symmetry in shapes and patterns.",
+   "tags": {
+    "uae": "MoE Visual Arts and Mathematics Grades 2–3 – Islamic geometric patterns, symmetry, tessellation",
+    "uk": "KS2 Art / Maths – pattern, symmetry, tessellation",
+    "us": "NCAS VA:Cn11.1.3 – art and culture; CCSS geometry links",
+    "cbse": "Art education – patterns and design",
+    "ib": "PYP Arts / Maths – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "A line of symmetry splits a shape into two mirror halves."
+    ],
+    [
+     "coco",
+     "A square has 4 lines of symmetry. A circle has endless lines!"
+    ],
+    [
+     "buddy",
+     "An 8-pointed star has 8 lines of symmetry!"
+    ]
+   ],
+   "scene": "🦜🪞✴️",
+   "activity": {
+    "type": "match",
+    "say": "Match each shape to its number of lines of symmetry.",
+    "pairs": [
+     [
+      "equilateral triangle",
+      "3"
+     ],
+     [
+      "square",
+      "4"
+     ],
+     [
+      "rectangle",
+      "2"
+     ],
+     [
+      "regular hexagon",
+      "6"
+     ],
+     [
+      "8-pointed star",
+      "8"
+     ]
+    ],
+    "explain": "Count the mirror lines."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many lines of symmetry does a square have?",
+     "answer": 4,
+     "explain": "2 through the middles, 2 through the corners."
+    },
+    {
+     "type": "choice",
+     "q": "A circle has…",
+     "choices": [
+      {
+       "t": "infinite lines of symmetry",
+       "ok": true,
+       "why": "Any line through the centre!"
+      },
+      {
+       "t": "1 line",
+       "why": "Many more!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A heart shape has…",
+     "choices": [
+      {
+       "t": "1 line of symmetry",
+       "ok": true,
+       "why": "Down the middle."
+      },
+      {
+       "t": "4 lines",
+       "why": "Just one."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mirror test",
+    "time": "15 min",
+    "materials": [
+     "A small mirror",
+     "Shapes or letters"
+    ],
+    "steps": [
+     "Put a mirror on shapes and letters.",
+     "Does the reflection complete it?",
+     "Which capital letters are symmetrical? (A, H, M, O, T…)"
+    ]
+   },
+   "remember": "A line of symmetry splits a shape into mirror halves."
+  },
+  {
+   "id": "art-2-14",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Tessellation",
+   "goal": "I can make shapes tessellate with no gaps.",
+   "tags": {
+    "uae": "MoE Visual Arts and Mathematics Grades 2–3 – Islamic geometric patterns, symmetry, tessellation",
+    "uk": "KS2 Art / Maths – pattern, symmetry, tessellation",
+    "us": "NCAS VA:Cn11.1.3 – art and culture; CCSS geometry links",
+    "cbse": "Art education – patterns and design",
+    "ib": "PYP Arts / Maths – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Tessellation is fitting shapes together with no gaps or overlaps, like tiles."
+    ],
+    [
+     "coco",
+     "Squares, triangles and hexagons tessellate. Circles don't!"
+    ],
+    [
+     "buddy",
+     "Honeycomb is a hexagon tessellation!"
+    ],
+    [
+     "coco",
+     "The artist M.C. Escher made animals that tessellate."
+    ]
+   ],
+   "scene": "🦜🐝🧩",
+   "activity": {
+    "type": "sort",
+    "say": "Tessellates alone, or leaves gaps?",
+    "bins": [
+     {
+      "name": "Tessellates",
+      "em": "✅"
+     },
+     {
+      "name": "Leaves gaps",
+      "em": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "square",
+      "bin": 0,
+      "why": "Perfect tiles."
+     },
+     {
+      "t": "equilateral triangle",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "regular hexagon",
+      "bin": 0,
+      "why": "Like honeycomb."
+     },
+     {
+      "t": "circle",
+      "bin": 1,
+      "why": "Gaps between circles."
+     },
+     {
+      "t": "regular pentagon",
+      "bin": 1,
+      "why": "Pentagons leave gaps."
+     },
+     {
+      "t": "regular octagon",
+      "bin": 1,
+      "why": "Octagons need little squares to fill gaps."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Bees use…",
+     "choices": [
+      {
+       "t": "hexagons",
+       "ok": true,
+       "why": "They tessellate and save wax."
+      },
+      {
+       "t": "circles",
+       "why": "Circles leave gaps."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Tessellation means…",
+     "choices": [
+      {
+       "t": "no gaps or overlaps",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "lots of gaps",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "M.C. Escher tessellated…",
+     "choices": [
+      {
+       "t": "animals like birds and fish",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only circles",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Tessellation tile",
+    "time": "30 min",
+    "materials": [
+     "Card",
+     "Scissors",
+     "Tape",
+     "Paper"
+    ],
+    "steps": [
+     "Cut a square of card.",
+     "Cut a shape from one side and tape it to the opposite side.",
+     "Trace it again and again to tessellate!"
+    ]
+   },
+   "remember": "Tessellating shapes fit together with no gaps, like honeycomb."
+  },
+  {
+   "id": "art-2-15",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Pattern in Arabic calligraphy",
+   "goal": "I can make a pattern from Arabic letters.",
+   "tags": {
+    "uae": "MoE Visual Arts and Mathematics Grades 2–3 – Islamic geometric patterns, symmetry, tessellation",
+    "uk": "KS2 Art / Maths – pattern, symmetry, tessellation",
+    "us": "NCAS VA:Cn11.1.3 – art and culture; CCSS geometry links",
+    "cbse": "Art education – patterns and design",
+    "ib": "PYP Arts / Maths – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Arabic letters can become art! Calligraphers repeat and rotate words to make patterns."
+    ],
+    [
+     "coco",
+     "Square Kufic turns letters into blocks, like a maze."
+    ],
+    [
+     "buddy",
+     "I can make a pattern with my name!"
+    ]
+   ],
+   "scene": "🦜🖋️🔄",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways to turn letters into a pattern.",
+    "groups": [
+     {
+      "name": "Pattern",
+      "em": "🔄",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Repeat a word in a row",
+      "group": 0
+     },
+     {
+      "t": "Rotate it around a centre",
+      "group": 0
+     },
+     {
+      "t": "Mirror it",
+      "group": 0
+     },
+     {
+      "t": "Make it messy and random",
+      "group": -1,
+      "why": "Patterns are planned."
+     },
+     {
+      "t": "Use only one letter once",
+      "group": -1,
+      "why": "Patterns repeat!"
+     }
+    ],
+    "explain": "Repeat, rotate, mirror.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Square Kufic letters are…",
+     "choices": [
+      {
+       "t": "blocky like a maze",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "very curly",
+       "why": "That is Diwani."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Rotating a word four times around a centre makes a…",
+     "choices": [
+      {
+       "t": "circular pattern",
+       "ok": true,
+       "why": "Like a rosette."
+      },
+      {
+       "t": "line",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Calligraphy means…",
+     "choices": [
+      {
+       "t": "beautiful writing",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "fast writing",
+       "why": "Slow and careful!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Name rosette",
+    "time": "30 min",
+    "materials": [
+     "Squared paper",
+     "Pens"
+    ],
+    "steps": [
+     "Write your name (in Arabic or English) in blocky letters.",
+     "Repeat it 4 times, turning the paper each time.",
+     "Colour your rosette."
+    ]
+   },
+   "remember": "Repeat, rotate and mirror letters to make calligraphy patterns."
+  },
+  {
+   "id": "art-2-16",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Proportions of the body",
+   "goal": "I can draw a person with body parts in proportion.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – observational drawing of people and places; proportion",
+    "uk": "KS2 Art – drawing from observation; sketchbooks",
+    "us": "NCAS VA:Cr2.1.3 – observational drawing",
+    "cbse": "Art education – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Artists measure in \"heads\". An adult is about 7 to 8 heads tall; a child about 5 to 6."
+    ],
+    [
+     "coco",
+     "Elbows reach the waist; hands reach the middle of the thigh."
+    ],
+    [
+     "buddy",
+     "Arms are longer than you think!"
+    ]
+   ],
+   "scene": "🦜🧍📏",
+   "activity": {
+    "type": "order",
+    "say": "Put the figure-drawing steps in order.",
+    "items": [
+     "Draw a stick figure for the pose",
+     "Add shapes for body parts",
+     "Check proportions in heads",
+     "Add clothes and details",
+     "Erase guidelines"
+    ],
+    "explain": "Stick, shapes, proportion, details, clean up."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Hands hang down to about…",
+     "choices": [
+      {
+       "t": "the middle of the thigh",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the knees",
+       "why": "A bit lower than the hips."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A child is about how many heads tall?",
+     "choices": [
+      {
+       "t": "5 to 6",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "12",
+       "why": "Too many!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Elbows line up with…",
+     "choices": [
+      {
+       "t": "the waist",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the shoulders",
+       "why": "Lower."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Head measure",
+    "time": "15 min",
+    "materials": [
+     "A family member",
+     "String"
+    ],
+    "steps": [
+     "Measure a family member's head with string.",
+     "How many heads tall are they?",
+     "Draw them using that number."
+    ]
+   },
+   "remember": "Measure figures in heads. Elbows at the waist, hands mid-thigh."
+  },
+  {
+   "id": "art-2-17",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Action poses",
+   "goal": "I can draw people moving.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – observational drawing of people and places; proportion",
+    "uk": "KS2 Art – drawing from observation; sketchbooks",
+    "us": "NCAS VA:Cr2.1.3 – observational drawing",
+    "cbse": "Art education – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "A line of action is a curved line through the body that shows movement."
+    ],
+    [
+     "coco",
+     "Running, jumping, dancing Al Ayyala, playing football!"
+    ],
+    [
+     "buddy",
+     "Curvy lines feel lively; straight lines feel still."
+    ]
+   ],
+   "scene": "🦜🏃⚽",
+   "activity": {
+    "type": "match",
+    "say": "Match the action to its line of action.",
+    "pairs": [
+     [
+      "running",
+      "leaning forward"
+     ],
+     [
+      "jumping",
+      "stretched up and curved"
+     ],
+     [
+      "sitting",
+      "bent at the hips"
+     ],
+     [
+      "kicking",
+      "one leg swinging"
+     ]
+    ],
+    "explain": "Lines of action show movement."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A line of action is…",
+     "choices": [
+      {
+       "t": "a curve that shows movement",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a ruler line",
+       "why": "Usually curvy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To show running, lean the body…",
+     "choices": [
+      {
+       "t": "forward",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "backward",
+       "why": "That looks like falling."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Quick sketches of poses are called…",
+     "choices": [
+      {
+       "t": "gesture drawings",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "portraits",
+       "why": "Portraits are faces."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "30-second sketches",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Pencil",
+     "A family model"
+    ],
+    "steps": [
+     "Ask someone to hold a pose for 30 seconds.",
+     "Draw the line of action, then add the body.",
+     "Do 5 poses!"
+    ]
+   },
+   "remember": "A curved line of action shows movement."
+  },
+  {
+   "id": "art-2-18",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Sketchbook habits",
+   "goal": "I can keep a sketchbook of ideas and observations.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – observational drawing of people and places; proportion",
+    "uk": "KS2 Art – drawing from observation; sketchbooks",
+    "us": "NCAS VA:Cr2.1.3 – observational drawing",
+    "cbse": "Art education – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Artists keep sketchbooks: drawings, notes, colours, ideas, mistakes."
+    ],
+    [
+     "coco",
+     "Leonardo da Vinci filled thousands of pages with sketches and inventions!"
+    ],
+    [
+     "buddy",
+     "A sketchbook is for practice, not perfection."
+    ]
+   ],
+   "scene": "🦜📓✏️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 things that belong in a sketchbook.",
+    "groups": [
+     {
+      "name": "Sketchbook",
+      "em": "📓",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Quick drawings",
+      "group": 0
+     },
+     {
+      "t": "Colour tests",
+      "group": 0
+     },
+     {
+      "t": "Ideas and notes",
+      "group": 0
+     },
+     {
+      "t": "Mistakes to learn from",
+      "group": 0
+     },
+     {
+      "t": "Only perfect finished work",
+      "group": -1,
+      "why": "Sketchbooks are for trying."
+     },
+     {
+      "t": "Nothing",
+      "group": -1,
+      "why": "Fill it up!"
+     }
+    ],
+    "explain": "Drawings, colours, ideas, mistakes.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A sketchbook is for…",
+     "choices": [
+      {
+       "t": "practice and ideas",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "perfect drawings only",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Leonardo da Vinci sketched…",
+     "choices": [
+      {
+       "t": "inventions, people and nature",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only cats",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If you make a mistake in your sketchbook…",
+     "choices": [
+      {
+       "t": "keep it and learn",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "rip it out",
+       "why": "Keep it!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Daily sketch",
+    "time": "1 week",
+    "materials": [
+     "A notebook"
+    ],
+    "steps": [
+     "Draw one thing each day for a week, for 5 minutes.",
+     "Date each page.",
+     "Compare day 1 and day 7!"
+    ]
+   },
+   "remember": "A sketchbook is for practising, testing and collecting ideas."
+  },
+  {
+   "id": "art-2-19",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Drawing buildings",
+   "goal": "I can draw a building using shapes and details.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – observational drawing of people and places; proportion",
+    "uk": "KS2 Art – drawing from observation; sketchbooks",
+    "us": "NCAS VA:Cr2.1.3 – observational drawing",
+    "cbse": "Art education – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Buildings are made of shapes: rectangles, triangles, domes, cylinders."
+    ],
+    [
+     "coco",
+     "Old Emirati houses had wind towers (barjeel) and carved doors. New ones have glass and steel."
+    ],
+    [
+     "buddy",
+     "The Burj Khalifa is a tall needle of rectangles!"
+    ]
+   ],
+   "scene": "🦜🏙️🏠",
+   "activity": {
+    "type": "match",
+    "say": "Match the building to its shapes.",
+    "pairs": [
+     [
+      "Burj Khalifa",
+      "tall tapering rectangles"
+     ],
+     [
+      "Wind tower",
+      "square tower with openings"
+     ],
+     [
+      "Mosque",
+      "domes and minarets"
+     ],
+     [
+      "Museum of the Future",
+      "oval ring with calligraphy windows"
+     ]
+    ],
+    "explain": "Buildings are shapes."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A minaret is a…",
+     "choices": [
+      {
+       "t": "tall tower on a mosque",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "type of door",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Museum of the Future is decorated with…",
+     "choices": [
+      {
+       "t": "Arabic calligraphy",
+       "ok": true,
+       "why": "Its windows are poetry!"
+      },
+      {
+       "t": "polka dots",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A wind tower (barjeel) was used to…",
+     "choices": [
+      {
+       "t": "cool houses",
+       "ok": true,
+       "why": "Catch the breeze."
+      },
+      {
+       "t": "store water",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Street sketch",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pencil"
+    ],
+    "steps": [
+     "Look out of a window or go for a walk.",
+     "Draw a building using simple shapes.",
+     "Add windows and doors."
+    ]
+   },
+   "remember": "Buildings are made of shapes: rectangles, domes, towers."
+  },
+  {
+   "id": "art-2-20",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Still life",
+   "goal": "I can arrange and draw a still life.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – observational drawing of people and places; proportion",
+    "uk": "KS2 Art – drawing from observation; sketchbooks",
+    "us": "NCAS VA:Cr2.1.3 – observational drawing",
+    "cbse": "Art education – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "A still life is a picture of objects arranged on a table: fruit, cups, flowers."
+    ],
+    [
+     "coco",
+     "Arrange them so some overlap and there is a mix of heights."
+    ],
+    [
+     "buddy",
+     "Let's draw a dallah, dates and a cup!"
+    ]
+   ],
+   "scene": "🦜🍎☕",
+   "activity": {
+    "type": "order",
+    "say": "Put the still-life steps in order.",
+    "items": [
+     "Choose 3 to 5 objects",
+     "Arrange with overlaps and different heights",
+     "Sketch the big shapes lightly",
+     "Add shading for light and shadow",
+     "Add colour or details"
+    ],
+    "explain": "Choose, arrange, sketch, shade, finish."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A still life shows…",
+     "choices": [
+      {
+       "t": "objects that don't move",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "people running",
+       "why": "That is action drawing."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Overlapping objects make a picture look…",
+     "choices": [
+      {
+       "t": "deeper (3D)",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "flat",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An odd number of objects (3 or 5) often looks…",
+     "choices": [
+      {
+       "t": "more interesting",
+       "ok": true,
+       "why": "A classic art trick."
+      },
+      {
+       "t": "boring",
+       "why": "Try it!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Kitchen still life",
+    "time": "30 min",
+    "materials": [
+     "3 kitchen objects",
+     "Paper",
+     "Pencil"
+    ],
+    "steps": [
+     "Arrange 3 objects with an overlap.",
+     "Draw them with shading.",
+     "Ask your family to guess the objects."
+    ]
+   },
+   "remember": "A still life is a drawing of arranged objects."
+  },
+  {
+   "id": "art-2-21",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Leonardo and the Renaissance",
+   "goal": "I can describe why Leonardo da Vinci is famous.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – famous world and Emirati artists; responding to art",
+    "uk": "KS2 Art – learn about great artists, architects and designers in history",
+    "us": "NCAS VA:Re7–9 – perceive, interpret, evaluate",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Leonardo da Vinci lived about 500 years ago in Italy. He was a painter, scientist and inventor."
+    ],
+    [
+     "coco",
+     "He painted the Mona Lisa, which hangs in the Louvre in Paris."
+    ],
+    [
+     "buddy",
+     "He even sketched flying machines!"
+    ]
+   ],
+   "scene": "🦜🖼️🚁",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things Leonardo did.",
+    "groups": [
+     {
+      "name": "Leonardo",
+      "em": "🎨",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Painted the Mona Lisa",
+      "group": 0
+     },
+     {
+      "t": "Designed flying machines",
+      "group": 0
+     },
+     {
+      "t": "Studied the human body",
+      "group": 0
+     },
+     {
+      "t": "Invented the smartphone",
+      "group": -1,
+      "why": "That was much later."
+     },
+     {
+      "t": "Built the Burj Khalifa",
+      "group": -1,
+      "why": "No."
+     }
+    ],
+    "explain": "Painter, inventor, scientist.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The Mona Lisa is in…",
+     "choices": [
+      {
+       "t": "the Louvre, Paris",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Louvre Abu Dhabi",
+       "why": "Close, but it's in Paris."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Renaissance means…",
+     "choices": [
+      {
+       "t": "rebirth",
+       "ok": true,
+       "why": "A time of new ideas in art and science."
+      },
+      {
+       "t": "renewal of cars",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Leonardo was…",
+     "choices": [
+      {
+       "t": "an artist and scientist",
+       "ok": true,
+       "why": "Both!"
+      },
+      {
+       "t": "only a painter",
+       "why": "Much more."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Invention sketch",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pencil"
+    ],
+    "steps": [
+     "Like Leonardo, sketch an invention.",
+     "Label its parts.",
+     "Write mirror writing like he did!"
+    ]
+   },
+   "remember": "Leonardo da Vinci was a painter, scientist and inventor."
+  },
+  {
+   "id": "art-2-22",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Monet and the Impressionists",
+   "goal": "I can describe Impressionist painting.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – famous world and Emirati artists; responding to art",
+    "uk": "KS2 Art – learn about great artists, architects and designers in history",
+    "us": "NCAS VA:Re7–9 – perceive, interpret, evaluate",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Impressionists painted outdoors, quickly, to catch light and colour."
+    ],
+    [
+     "coco",
+     "Claude Monet painted his water lily pond again and again at different times of day."
+    ],
+    [
+     "buddy",
+     "Up close: blobs! Far away: a beautiful garden!"
+    ]
+   ],
+   "scene": "🦜🪷🌅",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of Impressionism.",
+    "groups": [
+     {
+      "name": "Impressionism",
+      "em": "🎨",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Painting outdoors",
+      "group": 0
+     },
+     {
+      "t": "Quick brush strokes",
+      "group": 0
+     },
+     {
+      "t": "Catching light and colour",
+      "group": 0
+     },
+     {
+      "t": "Tiny perfect detail",
+      "group": -1,
+      "why": "They painted loosely."
+     },
+     {
+      "t": "Only dark colours",
+      "group": -1,
+      "why": "Bright and light!"
+     }
+    ],
+    "explain": "Outdoors, quick, light.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Monet painted…",
+     "choices": [
+      {
+       "t": "water lilies",
+       "ok": true,
+       "why": "Many times!"
+      },
+      {
+       "t": "robots",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why paint the same scene at different times?",
+     "choices": [
+      {
+       "t": "Light changes the colours",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "He forgot he painted it",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Impressionist brushstrokes are…",
+     "choices": [
+      {
+       "t": "quick and visible",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "invisible",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Light study",
+    "time": "2 × 15 min",
+    "materials": [
+     "Paints or crayons"
+    ],
+    "steps": [
+     "Paint the same view in the morning and evening.",
+     "Compare the colours.",
+     "Which do you prefer?"
+    ]
+   },
+   "remember": "Impressionists painted light and colour with quick strokes outdoors."
+  },
+  {
+   "id": "art-2-23",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Frida Kahlo and self-portraits",
+   "goal": "I can explain how artists show who they are.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – famous world and Emirati artists; responding to art",
+    "uk": "KS2 Art – learn about great artists, architects and designers in history",
+    "us": "NCAS VA:Re7–9 – perceive, interpret, evaluate",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Frida Kahlo was a Mexican artist who painted many self-portraits."
+    ],
+    [
+     "coco",
+     "She included flowers, animals and Mexican clothes to show her culture and feelings."
+    ],
+    [
+     "buddy",
+     "A self-portrait can tell a story about you!"
+    ]
+   ],
+   "scene": "🦜🌺🐒",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things you could put in a self-portrait to show who you are.",
+    "groups": [
+     {
+      "name": "About me",
+      "em": "🌺",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "My favourite animal",
+      "group": 0
+     },
+     {
+      "t": "Symbols of my culture",
+      "group": 0
+     },
+     {
+      "t": "Things I love doing",
+      "group": 0
+     },
+     {
+      "t": "A stranger's face",
+      "group": -1,
+      "why": "It's about YOU."
+     },
+     {
+      "t": "Nothing but grey",
+      "group": -1,
+      "why": "Add things that show you!"
+     }
+    ],
+    "explain": "Symbols tell your story.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Frida Kahlo was from…",
+     "choices": [
+      {
+       "t": "Mexico",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Japan",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A symbol is…",
+     "choices": [
+      {
+       "t": "a picture that stands for an idea",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of paint",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Frida painted many…",
+     "choices": [
+      {
+       "t": "self-portraits",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "cars",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Symbol self-portrait",
+    "time": "45 min",
+    "materials": [
+     "Mirror",
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Draw your face.",
+     "Add 3 symbols around you that show who you are.",
+     "Explain each symbol to your family."
+    ]
+   },
+   "remember": "Self-portraits can use symbols to tell who we are."
+  },
+  {
+   "id": "art-2-24",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Emirati and Arab artists",
+   "goal": "I can describe the work of Emirati and Arab artists.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – famous world and Emirati artists; responding to art",
+    "uk": "KS2 Art – learn about great artists, architects and designers in history",
+    "us": "NCAS VA:Re7–9 – perceive, interpret, evaluate",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Najat Makki, one of the first Emirati women artists, paints glowing colours inspired by Emirati life."
+    ],
+    [
+     "coco",
+     "Mohammed Ahmed Ibrahim makes sculptures inspired by the mountains of Khor Fakkan."
+    ],
+    [
+     "coco",
+     "Zaha Hadid, an Iraqi-British architect, designed the wave-like Sheikh Zayed Bridge in Abu Dhabi."
+    ],
+    [
+     "buddy",
+     "Art and buildings are both design!"
+    ]
+   ],
+   "scene": "🦜🎨🌉",
+   "activity": {
+    "type": "match",
+    "say": "Match the artist to their work.",
+    "pairs": [
+     [
+      "Najat Makki",
+      "paintings in glowing colours"
+     ],
+     [
+      "Mohammed Ahmed Ibrahim",
+      "sculptures inspired by nature"
+     ],
+     [
+      "Zaha Hadid",
+      "Sheikh Zayed Bridge"
+     ],
+     [
+      "Hassan Sharif",
+      "art from everyday objects"
+     ]
+    ],
+    "explain": "Artists of the region."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Zaha Hadid was an…",
+     "choices": [
+      {
+       "t": "architect",
+       "ok": true,
+       "why": "She designed buildings and bridges."
+      },
+      {
+       "t": "astronaut",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Sheikh Zayed Bridge looks like…",
+     "choices": [
+      {
+       "t": "waves or sand dunes",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a square box",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Sharjah hosts a famous…",
+     "choices": [
+      {
+       "t": "art Biennial",
+       "ok": true,
+       "why": "An international art festival."
+      },
+      {
+       "t": "snow festival",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Artist profile",
+    "time": "30 min",
+    "materials": [
+     "Books or websites, with a grown-up"
+    ],
+    "steps": [
+     "Choose an Emirati or Arab artist.",
+     "Find 3 facts and one artwork.",
+     "Make your own work inspired by them."
+    ]
+   },
+   "remember": "Emirati and Arab artists include Najat Makki, Mohammed Ahmed Ibrahim and Zaha Hadid."
+  },
+  {
+   "id": "art-2-25",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "How to critique art",
+   "goal": "I can give kind, helpful feedback on art.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 2–3 – famous world and Emirati artists; responding to art",
+    "uk": "KS2 Art – learn about great artists, architects and designers in history",
+    "us": "NCAS VA:Re7–9 – perceive, interpret, evaluate",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Critique means talking about art carefully: describe, analyse, interpret, judge."
+    ],
+    [
+     "coco",
+     "Kind feedback: \"I like… because…\", \"I wonder if…\", \"Next time you could try…\""
+    ],
+    [
+     "buddy",
+     "Be kind, be specific, be helpful!"
+    ]
+   ],
+   "scene": "🦜💬🖼️",
+   "activity": {
+    "type": "order",
+    "say": "Put the critique steps in order.",
+    "items": [
+     "Describe: what do you see?",
+     "Analyse: how is it made?",
+     "Interpret: what does it mean?",
+     "Judge: what works well, and why?"
+    ],
+    "explain": "Describe, analyse, interpret, judge."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is helpful feedback?",
+     "choices": [
+      {
+       "t": "\"I love the colours. Maybe add a shadow?\"",
+       "ok": true,
+       "why": "Kind and specific."
+      },
+      {
+       "t": "\"It's bad.\"",
+       "why": "Not helpful."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Interpret\" means…",
+     "choices": [
+      {
+       "t": "say what you think it means",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "count the colours",
+       "why": "That is describing."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Good feedback is…",
+     "choices": [
+      {
+       "t": "kind, specific, helpful",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "mean and vague",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family gallery talk",
+    "time": "20 min",
+    "materials": [
+     "Artworks at home or online"
+    ],
+    "steps": [
+     "Choose one artwork.",
+     "Go through the 4 critique steps together.",
+     "Give one kind and one helpful comment."
+    ]
+   },
+   "remember": "Critique: describe, analyse, interpret, judge. Be kind, specific and helpful."
+  },
+  {
+   "id": "art-2-26",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Empathise: who is it for?",
+   "goal": "I can interview someone to understand their needs.",
+   "tags": {
+    "uae": "MoE Design and Technology Grades 2–3 – design thinking: empathise, define, ideate, prototype, test",
+    "uk": "KS1/KS2 Design and Technology – design, make, evaluate",
+    "us": "NGSS K-2-ETS1 / 3-5-ETS1 – engineering design",
+    "cbse": "Art integrated learning – design",
+    "ib": "PYP design cycle"
+   },
+   "story": [
+    [
+     "coco",
+     "Design thinking starts with empathy: understanding the person you design for."
+    ],
+    [
+     "coco",
+     "Ask questions, listen, watch how they do things."
+    ],
+    [
+     "buddy",
+     "Like asking Grandma what makes her kitchen hard to use!"
+    ]
+   ],
+   "scene": "🦜❤️👂",
+   "activity": {
+    "type": "order",
+    "say": "Put the design thinking steps in order.",
+    "items": [
+     "Empathise",
+     "Define the problem",
+     "Ideate (lots of ideas)",
+     "Prototype (make a model)",
+     "Test and improve"
+    ],
+    "explain": "The design thinking process."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Empathy means…",
+     "choices": [
+      {
+       "t": "understanding how someone else feels",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "ignoring others",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good interview question is…",
+     "choices": [
+      {
+       "t": "\"What is hard for you about…?\"",
+       "ok": true,
+       "why": "Open question."
+      },
+      {
+       "t": "\"Do you like it, yes or no?\"",
+       "why": "Too closed."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why empathise first?",
+     "choices": [
+      {
+       "t": "So the design really helps the person",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "It wastes time",
+       "why": "No, it saves time!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "User interview",
+    "time": "20 min",
+    "materials": [
+     "A family member",
+     "Notebook"
+    ],
+    "steps": [
+     "Ask about something that annoys them every day.",
+     "Ask 5 open questions.",
+     "Write what they need."
+    ]
+   },
+   "remember": "Design thinking starts with empathy: understand the person first."
+  },
+  {
+   "id": "art-2-27",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Define and ideate",
+   "goal": "I can define a problem and brainstorm many ideas.",
+   "tags": {
+    "uae": "MoE Design and Technology Grades 2–3 – design thinking: empathise, define, ideate, prototype, test",
+    "uk": "KS1/KS2 Design and Technology – design, make, evaluate",
+    "us": "NGSS K-2-ETS1 / 3-5-ETS1 – engineering design",
+    "cbse": "Art integrated learning – design",
+    "ib": "PYP design cycle"
+   },
+   "story": [
+    [
+     "coco",
+     "Define: write the problem clearly. \"Grandma needs a way to reach high shelves safely.\""
+    ],
+    [
+     "coco",
+     "Ideate: think of LOTS of ideas, even silly ones. No ideas are wrong in brainstorming!"
+    ],
+    [
+     "buddy",
+     "Quantity first, quality later!"
+    ]
+   ],
+   "scene": "🦜💡💡",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 good brainstorming rules.",
+    "groups": [
+     {
+      "name": "Rules",
+      "em": "💡",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Go for lots of ideas",
+      "group": 0
+     },
+     {
+      "t": "Build on others' ideas",
+      "group": 0
+     },
+     {
+      "t": "Wild ideas welcome",
+      "group": 0
+     },
+     {
+      "t": "Criticise every idea",
+      "group": -1,
+      "why": "Judging comes later."
+     },
+     {
+      "t": "Stop after one idea",
+      "group": -1,
+      "why": "Keep going!"
+     }
+    ],
+    "explain": "Lots, build, wild.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A problem statement is…",
+     "choices": [
+      {
+       "t": "a clear sentence about the need",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a solution",
+       "why": "Not yet!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In brainstorming, silly ideas are…",
+     "choices": [
+      {
+       "t": "welcome",
+       "ok": true,
+       "why": "They can lead to great ones."
+      },
+      {
+       "t": "banned",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "If you think of 3 ideas a minute for 5 minutes, how many ideas?",
+     "answer": 15,
+     "explain": "3 × 5 = 15."
+    }
+   ],
+   "home": {
+    "title": "Idea storm",
+    "time": "15 min",
+    "materials": [
+     "Sticky notes",
+     "A timer"
+    ],
+    "steps": [
+     "Set a timer for 5 minutes.",
+     "Write one idea per sticky note for a home problem.",
+     "Group similar ideas and pick your top 2."
+    ]
+   },
+   "remember": "Define the problem clearly, then brainstorm lots of ideas."
+  },
+  {
+   "id": "art-2-28",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Prototype and test",
+   "goal": "I can build a quick model and test it.",
+   "tags": {
+    "uae": "MoE Design and Technology Grades 2–3 – design thinking: empathise, define, ideate, prototype, test",
+    "uk": "KS1/KS2 Design and Technology – design, make, evaluate",
+    "us": "NGSS K-2-ETS1 / 3-5-ETS1 – engineering design",
+    "cbse": "Art integrated learning – design",
+    "ib": "PYP design cycle"
+   },
+   "story": [
+    [
+     "coco",
+     "A prototype is a quick, cheap model to test an idea: cardboard, tape, paper."
+    ],
+    [
+     "coco",
+     "Test it with the user. Watch, ask, note what works and what doesn't."
+    ],
+    [
+     "buddy",
+     "Failing early is good: it helps you improve!"
+    ]
+   ],
+   "scene": "🦜📦🧪",
+   "activity": {
+    "type": "order",
+    "say": "Put the testing steps in order.",
+    "items": [
+     "Build a quick prototype",
+     "Give it to the user to try",
+     "Watch and ask questions",
+     "Write down what to change",
+     "Improve and test again"
+    ],
+    "explain": "Build, try, watch, note, improve."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A prototype should be…",
+     "choices": [
+      {
+       "t": "quick and cheap",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "perfect and expensive",
+       "why": "Not yet!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If the test shows a problem, it is…",
+     "choices": [
+      {
+       "t": "useful information",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "a disaster",
+       "why": "No, it helps!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Designers test…",
+     "choices": [
+      {
+       "t": "many times",
+       "ok": true,
+       "why": "Iterate!"
+      },
+      {
+       "t": "never",
+       "why": "Always test."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Prototype build",
+    "time": "45 min",
+    "materials": [
+     "Cardboard",
+     "Tape",
+     "Scissors"
+    ],
+    "steps": [
+     "Build a prototype of your best idea.",
+     "Let your user try it.",
+     "Improve one thing."
+    ]
+   },
+   "remember": "Prototype quickly, test with users, improve, repeat."
+  },
+  {
+   "id": "art-2-29",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Design for the desert",
+   "goal": "I can design something to help people in the UAE heat.",
+   "tags": {
+    "uae": "MoE Design and Technology Grades 2–3 – design thinking: empathise, define, ideate, prototype, test",
+    "uk": "KS1/KS2 Design and Technology – design, make, evaluate",
+    "us": "NGSS K-2-ETS1 / 3-5-ETS1 – engineering design",
+    "cbse": "Art integrated learning – design",
+    "ib": "PYP design cycle"
+   },
+   "story": [
+    [
+     "coco",
+     "The UAE summer is very hot. Designers make shade, cooling, and water-saving products."
+    ],
+    [
+     "coco",
+     "Old ideas: wind towers, palm-leaf shade, clay water jars that cool by evaporation."
+    ],
+    [
+     "buddy",
+     "New ideas: solar fans, shade sails, misting systems!"
+    ]
+   ],
+   "scene": "🦜☀️🏗️",
+   "activity": {
+    "type": "match",
+    "say": "Match the design to how it beats the heat.",
+    "pairs": [
+     [
+      "Wind tower",
+      "catches breezes to cool rooms"
+     ],
+     [
+      "Clay water jar",
+      "cools water by evaporation"
+     ],
+     [
+      "Shade sail",
+      "blocks the sun"
+     ],
+     [
+      "White kandura",
+      "reflects sunlight"
+     ],
+     [
+      "Solar fan",
+      "uses sun power to cool"
+     ]
+    ],
+    "explain": "Old and new heat solutions."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "White colours stay cooler because they…",
+     "choices": [
+      {
+       "t": "reflect sunlight",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "absorb sunlight",
+       "why": "Dark colours absorb it."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A clay jar cools water because…",
+     "choices": [
+      {
+       "t": "water evaporates through the clay",
+       "ok": true,
+       "why": "Evaporation cools."
+      },
+      {
+       "t": "it has ice inside",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good design for the heat is…",
+     "choices": [
+      {
+       "t": "shade over a bus stop",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a black metal bench in the sun",
+       "why": "Ouch, hot!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shade test",
+    "time": "30 min",
+    "materials": [
+     "Two thermometers or two ice cubes",
+     "Card"
+    ],
+    "steps": [
+     "Put one ice cube in the sun and one under a card shade.",
+     "Which melts first?",
+     "Design the best shade for a playground."
+    ],
+    "safety": "Do this with a grown-up; don't stay in strong sun."
+   },
+   "remember": "Designs for the heat use shade, reflection, breezes and evaporation."
+  },
+  {
+   "id": "art-2-30",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Present your design",
+   "goal": "I can present my design and explain my choices.",
+   "tags": {
+    "uae": "MoE Design and Technology Grades 2–3 – design thinking: empathise, define, ideate, prototype, test",
+    "uk": "KS1/KS2 Design and Technology – design, make, evaluate",
+    "us": "NGSS K-2-ETS1 / 3-5-ETS1 – engineering design",
+    "cbse": "Art integrated learning – design",
+    "ib": "PYP design cycle"
+   },
+   "story": [
+    [
+     "coco",
+     "Designers share their work: the problem, the idea, the prototype, what they learned."
+    ],
+    [
+     "coco",
+     "Speak clearly, show your model, explain one change you made after testing."
+    ],
+    [
+     "buddy",
+     "Then ask for feedback!"
+    ]
+   ],
+   "scene": "🦜🎤📦",
+   "activity": {
+    "type": "order",
+    "say": "Put the presentation in order.",
+    "items": [
+     "Say the problem",
+     "Show your idea",
+     "Demonstrate the prototype",
+     "Share what you changed after testing",
+     "Ask for feedback"
+    ],
+    "explain": "Problem, idea, demo, change, feedback."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A good presentation…",
+     "choices": [
+      {
+       "t": "is clear and shows the model",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "mumbles quickly",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why explain what you changed?",
+     "choices": [
+      {
+       "t": "It shows how you improved",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "It's not important",
+       "why": "It is!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "After presenting, ask…",
+     "choices": [
+      {
+       "t": "for feedback",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "for money",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Design show",
+    "time": "20 min",
+    "materials": [
+     "Your prototype",
+     "Family audience"
+    ],
+    "steps": [
+     "Present your design to your family.",
+     "Use the 5 steps.",
+     "Write down their feedback."
+    ]
+   },
+   "remember": "Present the problem, idea, prototype, changes and ask for feedback."
+  }
+ ]
+}

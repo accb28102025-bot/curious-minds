@@ -1,0 +1,4215 @@
+{
+ "module": "arabic",
+ "band": 1,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Letters and sounds: ا to ر",
+   "skill": "letters"
+  },
+  {
+   "id": "u2",
+   "title": "Letters and sounds: ز to ف",
+   "skill": "letters"
+  },
+  {
+   "id": "u3",
+   "title": "Letters and sounds: ق to ي",
+   "skill": "letters"
+  },
+  {
+   "id": "u4",
+   "title": "Short vowels (harakat)",
+   "skill": "harakat"
+  },
+  {
+   "id": "u5",
+   "title": "First words and greetings",
+   "skill": "speaking"
+  },
+  {
+   "id": "u6",
+   "title": "Numbers 1 to 10",
+   "skill": "numbers"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "arabic-1-01",
+   "unit": "u1",
+   "skill": "letters",
+   "title": "Alif and baa",
+   "goal": "I can say, find and trace ا (alif) and ب (baa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ا (alif) and ب (baa)."
+    ],
+    [
+     "jamal",
+     "ا says a long \"aa\", like in \"car\". 🐰 أرنب starts with it: arnab means rabbit."
+    ],
+    [
+     "jamal",
+     "ب says \"b\", like in \"ball\". 🦆 بطة starts with it: batta means duck."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ا has no dots. ب has 1 dot below. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🐰🦆",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ا alif",
+      "🐰 أرنب (arnab)"
+     ],
+     [
+      "ب baa",
+      "🦆 بطة (batta)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ا → أرنب, ب → بطة."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is alif?",
+     "choices": [
+      {
+       "t": "ا",
+       "ok": true,
+       "why": "ا is alif. It has no dots."
+      },
+      {
+       "t": "م",
+       "why": "That is meem. It has no dots."
+      },
+      {
+       "t": "ه",
+       "why": "That is haa. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is baa?",
+     "choices": [
+      {
+       "t": "ب",
+       "ok": true,
+       "why": "ب is baa. It has 1 dot below."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      },
+      {
+       "t": "ث",
+       "why": "That is thaa. It has 3 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ا (alif)?",
+     "choices": [
+      {
+       "t": "🐰 أرنب (arnab)",
+       "ok": true,
+       "why": "أرنب starts with ا."
+      },
+      {
+       "t": "☀️ شمس (shams)",
+       "why": "شمس starts with ش."
+      },
+      {
+       "t": "🐑 خروف (kharoof)",
+       "why": "خروف starts with خ."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ب have?",
+     "answer": 1,
+     "explain": "ب (baa) has 1 dot below.",
+     "pic": "ب"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ا and ب",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ا and ب in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ا and ب on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ا or ب."
+    ]
+   },
+   "remember": "ا (alif) says a long \"aa\"; ب (baa) says \"b\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-02",
+   "unit": "u1",
+   "skill": "letters",
+   "title": "Taa and thaa: count the dots",
+   "goal": "I can say, find and trace ت (taa) and ث (thaa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ت (taa) and ث (thaa)."
+    ],
+    [
+     "jamal",
+     "ت says \"t\", like in \"tap\". 🍎 تفاحة starts with it: tuffaaha means apple."
+    ],
+    [
+     "jamal",
+     "ث says \"th\", like in \"three\". 🦊 ثعلب starts with it: tha'lab means fox."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ت has 2 dots above. ث has 3 dots above. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🍎🦊",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ت taa",
+      "🍎 تفاحة (tuffaaha)"
+     ],
+     [
+      "ث thaa",
+      "🦊 ثعلب (tha'lab)"
+     ],
+     [
+      "ا alif",
+      "🐰 أرنب (arnab)"
+     ],
+     [
+      "ب baa",
+      "🦆 بطة (batta)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ت → تفاحة, ث → ثعلب, ا → أرنب, ب → بطة."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is taa?",
+     "choices": [
+      {
+       "t": "ت",
+       "ok": true,
+       "why": "ت is taa. It has 2 dots above."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      },
+      {
+       "t": "ث",
+       "why": "That is thaa. It has 3 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is thaa?",
+     "choices": [
+      {
+       "t": "ث",
+       "ok": true,
+       "why": "ث is thaa. It has 3 dots above."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ت (taa)?",
+     "choices": [
+      {
+       "t": "🍎 تفاحة (tuffaaha)",
+       "ok": true,
+       "why": "تفاحة starts with ت."
+      },
+      {
+       "t": "🐸 ضفدع (Difda')",
+       "why": "ضفدع starts with ض."
+      },
+      {
+       "t": "🍋 ليمون (laymoon)",
+       "why": "ليمون starts with ل."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ث have?",
+     "answer": 3,
+     "explain": "ث (thaa) has 3 dots above.",
+     "pic": "ث"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ت and ث",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ت and ث in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ت and ث on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ت or ث."
+    ]
+   },
+   "remember": "ت (taa) says \"t\"; ث (thaa) says \"th\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-03",
+   "unit": "u1",
+   "skill": "letters",
+   "title": "Jeem and Haa",
+   "goal": "I can say, find and trace ج (jeem) and ح (Haa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ج (jeem) and ح (Haa)."
+    ],
+    [
+     "jamal",
+     "ج says \"j\", like in \"jam\". 🐪 جمل starts with it: jamal means camel."
+    ],
+    [
+     "jamal",
+     "ح says a breathy \"h\", like fogging up a mirror. 🐴 حصان starts with it: Hisaan means horse."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ج has 1 dot below. ح has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🐪🐴",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ج jeem",
+      "🐪 جمل (jamal)"
+     ],
+     [
+      "ح Haa",
+      "🐴 حصان (Hisaan)"
+     ],
+     [
+      "ب baa",
+      "🦆 بطة (batta)"
+     ],
+     [
+      "ت taa",
+      "🍎 تفاحة (tuffaaha)"
+     ],
+     [
+      "ث thaa",
+      "🦊 ثعلب (tha'lab)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ج → جمل, ح → حصان, ب → بطة, ت → تفاحة, ث → ثعلب."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is jeem?",
+     "choices": [
+      {
+       "t": "ج",
+       "ok": true,
+       "why": "ج is jeem. It has 1 dot below."
+      },
+      {
+       "t": "ح",
+       "why": "That is Haa. It has no dots."
+      },
+      {
+       "t": "خ",
+       "why": "That is khaa. It has 1 dot above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is Haa?",
+     "choices": [
+      {
+       "t": "ح",
+       "ok": true,
+       "why": "ح is Haa. It has no dots."
+      },
+      {
+       "t": "ج",
+       "why": "That is jeem. It has 1 dot below."
+      },
+      {
+       "t": "خ",
+       "why": "That is khaa. It has 1 dot above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ج (jeem)?",
+     "choices": [
+      {
+       "t": "🐪 جمل (jamal)",
+       "ok": true,
+       "why": "جمل starts with ج."
+      },
+      {
+       "t": "🦆 بطة (batta)",
+       "why": "بطة starts with ب."
+      },
+      {
+       "t": "🍎 تفاحة (tuffaaha)",
+       "why": "تفاحة starts with ت."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ح have?",
+     "answer": 0,
+     "explain": "ح (Haa) has no dots.",
+     "pic": "ح"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ج and ح",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ج and ح in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ج and ح on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ج or ح."
+    ]
+   },
+   "remember": "ج (jeem) says \"j\"; ح (Haa) says a breathy \"h\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-04",
+   "unit": "u1",
+   "skill": "letters",
+   "title": "Khaa and daal",
+   "goal": "I can say, find and trace خ (khaa) and د (daal).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: خ (khaa) and د (daal)."
+    ],
+    [
+     "jamal",
+     "خ says \"kh\", a scratchy sound like clearing your throat. 🐑 خروف starts with it: kharoof means sheep."
+    ],
+    [
+     "jamal",
+     "د says \"d\", like in \"dog\". 🐻 دب starts with it: dubb means bear."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! خ has 1 dot above. د has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🐑🐻",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "خ khaa",
+      "🐑 خروف (kharoof)"
+     ],
+     [
+      "د daal",
+      "🐻 دب (dubb)"
+     ],
+     [
+      "ث thaa",
+      "🦊 ثعلب (tha'lab)"
+     ],
+     [
+      "ج jeem",
+      "🐪 جمل (jamal)"
+     ],
+     [
+      "ح Haa",
+      "🐴 حصان (Hisaan)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: خ → خروف, د → دب, ث → ثعلب, ج → جمل, ح → حصان."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is khaa?",
+     "choices": [
+      {
+       "t": "خ",
+       "ok": true,
+       "why": "خ is khaa. It has 1 dot above."
+      },
+      {
+       "t": "ج",
+       "why": "That is jeem. It has 1 dot below."
+      },
+      {
+       "t": "ح",
+       "why": "That is Haa. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is daal?",
+     "choices": [
+      {
+       "t": "د",
+       "ok": true,
+       "why": "د is daal. It has no dots."
+      },
+      {
+       "t": "ذ",
+       "why": "That is dhaal. It has 1 dot above."
+      },
+      {
+       "t": "ف",
+       "why": "That is faa. It has 1 dot above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with خ (khaa)?",
+     "choices": [
+      {
+       "t": "🐑 خروف (kharoof)",
+       "ok": true,
+       "why": "خروف starts with خ."
+      },
+      {
+       "t": "🦊 ثعلب (tha'lab)",
+       "why": "ثعلب starts with ث."
+      },
+      {
+       "t": "🦅 صقر (Saqr)",
+       "why": "صقر starts with ص."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does د have?",
+     "answer": 0,
+     "explain": "د (daal) has no dots.",
+     "pic": "د"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: خ and د",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace خ and د in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for خ and د on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with خ or د."
+    ]
+   },
+   "remember": "خ (khaa) says \"kh\"; د (daal) says \"d\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-05",
+   "unit": "u1",
+   "skill": "letters",
+   "title": "Dhaal and raa",
+   "goal": "I can say, find and trace ذ (dhaal) and ر (raa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ذ (dhaal) and ر (raa)."
+    ],
+    [
+     "jamal",
+     "ذ says \"th\", like in \"this\". 🌽 ذرة starts with it: dhura means corn."
+    ],
+    [
+     "jamal",
+     "ر says a rolled \"r\". 🪶 ريشة starts with it: reesha means feather."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ذ has 1 dot above. ر has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🌽🪶",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ذ dhaal",
+      "🌽 ذرة (dhura)"
+     ],
+     [
+      "ر raa",
+      "🪶 ريشة (reesha)"
+     ],
+     [
+      "ح Haa",
+      "🐴 حصان (Hisaan)"
+     ],
+     [
+      "خ khaa",
+      "🐑 خروف (kharoof)"
+     ],
+     [
+      "د daal",
+      "🐻 دب (dubb)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ذ → ذرة, ر → ريشة, ح → حصان, خ → خروف, د → دب."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is dhaal?",
+     "choices": [
+      {
+       "t": "ذ",
+       "ok": true,
+       "why": "ذ is dhaal. It has 1 dot above."
+      },
+      {
+       "t": "د",
+       "why": "That is daal. It has no dots."
+      },
+      {
+       "t": "ق",
+       "why": "That is qaaf. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is raa?",
+     "choices": [
+      {
+       "t": "ر",
+       "ok": true,
+       "why": "ر is raa. It has no dots."
+      },
+      {
+       "t": "ز",
+       "why": "That is zaay. It has 1 dot above."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ذ (dhaal)?",
+     "choices": [
+      {
+       "t": "🌽 ذرة (dhura)",
+       "ok": true,
+       "why": "ذرة starts with ذ."
+      },
+      {
+       "t": "☁️ غيمة (ghayma)",
+       "why": "غيمة starts with غ."
+      },
+      {
+       "t": "🐑 خروف (kharoof)",
+       "why": "خروف starts with خ."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ر have?",
+     "answer": 0,
+     "explain": "ر (raa) has no dots.",
+     "pic": "ر"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ذ and ر",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ذ and ر in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ذ and ر on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ذ or ر."
+    ]
+   },
+   "remember": "ذ (dhaal) says \"th\"; ر (raa) says a rolled \"r\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-06",
+   "unit": "u2",
+   "skill": "letters",
+   "title": "Zaay and seen",
+   "goal": "I can say, find and trace ز (zaay) and س (seen).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ز (zaay) and س (seen)."
+    ],
+    [
+     "jamal",
+     "ز says \"z\", like in \"zoo\". 🦒 زرافة starts with it: zaraafa means giraffe."
+    ],
+    [
+     "jamal",
+     "س says \"s\", like in \"sun\". 🐟 سمكة starts with it: samaka means fish."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ز has 1 dot above. س has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🦒🐟",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ز zaay",
+      "🦒 زرافة (zaraafa)"
+     ],
+     [
+      "س seen",
+      "🐟 سمكة (samaka)"
+     ],
+     [
+      "د daal",
+      "🐻 دب (dubb)"
+     ],
+     [
+      "ذ dhaal",
+      "🌽 ذرة (dhura)"
+     ],
+     [
+      "ر raa",
+      "🪶 ريشة (reesha)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ز → زرافة, س → سمكة, د → دب, ذ → ذرة, ر → ريشة."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is zaay?",
+     "choices": [
+      {
+       "t": "ز",
+       "ok": true,
+       "why": "ز is zaay. It has 1 dot above."
+      },
+      {
+       "t": "ر",
+       "why": "That is raa. It has no dots."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is seen?",
+     "choices": [
+      {
+       "t": "س",
+       "ok": true,
+       "why": "س is seen. It has no dots."
+      },
+      {
+       "t": "ش",
+       "why": "That is sheen. It has 3 dots above."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ز (zaay)?",
+     "choices": [
+      {
+       "t": "🦒 زرافة (zaraafa)",
+       "ok": true,
+       "why": "زرافة starts with ز."
+      },
+      {
+       "t": "✈️ طائرة (Taa'ira)",
+       "why": "طائرة starts with ط."
+      },
+      {
+       "t": "🍎 تفاحة (tuffaaha)",
+       "why": "تفاحة starts with ت."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does س have?",
+     "answer": 0,
+     "explain": "س (seen) has no dots.",
+     "pic": "س"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ز and س",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ز and س in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ز and س on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ز or س."
+    ]
+   },
+   "remember": "ز (zaay) says \"z\"; س (seen) says \"s\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-07",
+   "unit": "u2",
+   "skill": "letters",
+   "title": "Sheen and Saad",
+   "goal": "I can say, find and trace ش (sheen) and ص (Saad).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ش (sheen) and ص (Saad)."
+    ],
+    [
+     "jamal",
+     "ش says \"sh\", like in \"ship\". ☀️ شمس starts with it: shams means sun."
+    ],
+    [
+     "jamal",
+     "ص says a deep, heavy \"s\". 🦅 صقر starts with it: Saqr means falcon."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ش has 3 dots above. ص has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪☀️🦅",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ش sheen",
+      "☀️ شمس (shams)"
+     ],
+     [
+      "ص Saad",
+      "🦅 صقر (Saqr)"
+     ],
+     [
+      "ر raa",
+      "🪶 ريشة (reesha)"
+     ],
+     [
+      "ز zaay",
+      "🦒 زرافة (zaraafa)"
+     ],
+     [
+      "س seen",
+      "🐟 سمكة (samaka)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ش → شمس, ص → صقر, ر → ريشة, ز → زرافة, س → سمكة."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is sheen?",
+     "choices": [
+      {
+       "t": "ش",
+       "ok": true,
+       "why": "ش is sheen. It has 3 dots above."
+      },
+      {
+       "t": "س",
+       "why": "That is seen. It has no dots."
+      },
+      {
+       "t": "د",
+       "why": "That is daal. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is Saad?",
+     "choices": [
+      {
+       "t": "ص",
+       "ok": true,
+       "why": "ص is Saad. It has no dots."
+      },
+      {
+       "t": "ض",
+       "why": "That is Daad. It has 1 dot above."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ش (sheen)?",
+     "choices": [
+      {
+       "t": "☀️ شمس (shams)",
+       "ok": true,
+       "why": "شمس starts with ش."
+      },
+      {
+       "t": "🐘 فيل (feel)",
+       "why": "فيل starts with ف."
+      },
+      {
+       "t": "✈️ طائرة (Taa'ira)",
+       "why": "طائرة starts with ط."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ص have?",
+     "answer": 0,
+     "explain": "ص (Saad) has no dots.",
+     "pic": "ص"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ش and ص",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ش and ص in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ش and ص on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ش or ص."
+    ]
+   },
+   "remember": "ش (sheen) says \"sh\"; ص (Saad) says a deep. Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-08",
+   "unit": "u2",
+   "skill": "letters",
+   "title": "Daad and Taa: heavy sounds",
+   "goal": "I can say, find and trace ض (Daad) and ط (Taa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ض (Daad) and ط (Taa)."
+    ],
+    [
+     "jamal",
+     "ض says a deep, heavy \"d\" (Arabic is called \"the language of Daad\"!). 🐸 ضفدع starts with it: Difda' means frog."
+    ],
+    [
+     "jamal",
+     "ط says a deep, heavy \"t\". ✈️ طائرة starts with it: Taa'ira means plane."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ض has 1 dot above. ط has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🐸✈️",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ض Daad",
+      "🐸 ضفدع (Difda')"
+     ],
+     [
+      "ط Taa",
+      "✈️ طائرة (Taa'ira)"
+     ],
+     [
+      "س seen",
+      "🐟 سمكة (samaka)"
+     ],
+     [
+      "ش sheen",
+      "☀️ شمس (shams)"
+     ],
+     [
+      "ص Saad",
+      "🦅 صقر (Saqr)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ض → ضفدع, ط → طائرة, س → سمكة, ش → شمس, ص → صقر."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is Daad?",
+     "choices": [
+      {
+       "t": "ض",
+       "ok": true,
+       "why": "ض is Daad. It has 1 dot above."
+      },
+      {
+       "t": "ص",
+       "why": "That is Saad. It has no dots."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is Taa?",
+     "choices": [
+      {
+       "t": "ط",
+       "ok": true,
+       "why": "ط is Taa. It has no dots."
+      },
+      {
+       "t": "ظ",
+       "why": "That is DHaa. It has 1 dot above."
+      },
+      {
+       "t": "ق",
+       "why": "That is qaaf. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ض (Daad)?",
+     "choices": [
+      {
+       "t": "🐸 ضفدع (Difda')",
+       "ok": true,
+       "why": "ضفدع starts with ض."
+      },
+      {
+       "t": "🦊 ثعلب (tha'lab)",
+       "why": "ثعلب starts with ث."
+      },
+      {
+       "t": "🐻 دب (dubb)",
+       "why": "دب starts with د."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ط have?",
+     "answer": 0,
+     "explain": "ط (Taa) has no dots.",
+     "pic": "ط"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ض and ط",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ض and ط in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ض and ط on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ض or ط."
+    ]
+   },
+   "remember": "ض (Daad) says a deep; ط (Taa) says a deep. Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-09",
+   "unit": "u2",
+   "skill": "letters",
+   "title": "DHaa and ayn",
+   "goal": "I can say, find and trace ظ (DHaa) and ع (ayn).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ظ (DHaa) and ع (ayn)."
+    ],
+    [
+     "jamal",
+     "ظ says a deep, heavy \"th\". ✉️ ظرف starts with it: DHarf means envelope."
+    ],
+    [
+     "jamal",
+     "ع says a squeezed sound from deep in the throat. 👁️ عين starts with it: ayn means eye."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ظ has 1 dot above. ع has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪✉️👁️",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ظ DHaa",
+      "✉️ ظرف (DHarf)"
+     ],
+     [
+      "ع ayn",
+      "👁️ عين (ayn)"
+     ],
+     [
+      "ص Saad",
+      "🦅 صقر (Saqr)"
+     ],
+     [
+      "ض Daad",
+      "🐸 ضفدع (Difda')"
+     ],
+     [
+      "ط Taa",
+      "✈️ طائرة (Taa'ira)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ظ → ظرف, ع → عين, ص → صقر, ض → ضفدع, ط → طائرة."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is DHaa?",
+     "choices": [
+      {
+       "t": "ظ",
+       "ok": true,
+       "why": "ظ is DHaa. It has 1 dot above."
+      },
+      {
+       "t": "ط",
+       "why": "That is Taa. It has no dots."
+      },
+      {
+       "t": "ل",
+       "why": "That is laam. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is ayn?",
+     "choices": [
+      {
+       "t": "ع",
+       "ok": true,
+       "why": "ع is ayn. It has no dots."
+      },
+      {
+       "t": "غ",
+       "why": "That is ghayn. It has 1 dot above."
+      },
+      {
+       "t": "ل",
+       "why": "That is laam. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ظ (DHaa)?",
+     "choices": [
+      {
+       "t": "✉️ ظرف (DHarf)",
+       "ok": true,
+       "why": "ظرف starts with ظ."
+      },
+      {
+       "t": "🌙 قمر (qamar)",
+       "why": "قمر starts with ق."
+      },
+      {
+       "t": "🦆 بطة (batta)",
+       "why": "بطة starts with ب."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ع have?",
+     "answer": 0,
+     "explain": "ع (ayn) has no dots.",
+     "pic": "ع"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ظ and ع",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ظ and ع in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ظ and ع on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ظ or ع."
+    ]
+   },
+   "remember": "ظ (DHaa) says a deep; ع (ayn) says a squeezed sound from deep in the throat. Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-10",
+   "unit": "u2",
+   "skill": "letters",
+   "title": "Ghayn and faa",
+   "goal": "I can say, find and trace غ (ghayn) and ف (faa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: غ (ghayn) and ف (faa)."
+    ],
+    [
+     "jamal",
+     "غ says \"gh\", like a gargle. ☁️ غيمة starts with it: ghayma means cloud."
+    ],
+    [
+     "jamal",
+     "ف says \"f\", like in \"fan\". 🐘 فيل starts with it: feel means elephant."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! غ has 1 dot above. ف has 1 dot above. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪☁️🐘",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "غ ghayn",
+      "☁️ غيمة (ghayma)"
+     ],
+     [
+      "ف faa",
+      "🐘 فيل (feel)"
+     ],
+     [
+      "ط Taa",
+      "✈️ طائرة (Taa'ira)"
+     ],
+     [
+      "ظ DHaa",
+      "✉️ ظرف (DHarf)"
+     ],
+     [
+      "ع ayn",
+      "👁️ عين (ayn)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: غ → غيمة, ف → فيل, ط → طائرة, ظ → ظرف, ع → عين."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is ghayn?",
+     "choices": [
+      {
+       "t": "غ",
+       "ok": true,
+       "why": "غ is ghayn. It has 1 dot above."
+      },
+      {
+       "t": "ع",
+       "why": "That is ayn. It has no dots."
+      },
+      {
+       "t": "ق",
+       "why": "That is qaaf. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is faa?",
+     "choices": [
+      {
+       "t": "ف",
+       "ok": true,
+       "why": "ف is faa. It has 1 dot above."
+      },
+      {
+       "t": "ق",
+       "why": "That is qaaf. It has 2 dots above."
+      },
+      {
+       "t": "غ",
+       "why": "That is ghayn. It has 1 dot above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with غ (ghayn)?",
+     "choices": [
+      {
+       "t": "☁️ غيمة (ghayma)",
+       "ok": true,
+       "why": "غيمة starts with غ."
+      },
+      {
+       "t": "☀️ شمس (shams)",
+       "why": "شمس starts with ش."
+      },
+      {
+       "t": "🦆 بطة (batta)",
+       "why": "بطة starts with ب."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ف have?",
+     "answer": 1,
+     "explain": "ف (faa) has 1 dot above.",
+     "pic": "ف"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: غ and ف",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace غ and ف in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for غ and ف on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with غ or ف."
+    ]
+   },
+   "remember": "غ (ghayn) says \"gh\"; ف (faa) says \"f\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-11",
+   "unit": "u3",
+   "skill": "letters",
+   "title": "Qaaf and kaaf",
+   "goal": "I can say, find and trace ق (qaaf) and ك (kaaf).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ق (qaaf) and ك (kaaf)."
+    ],
+    [
+     "jamal",
+     "ق says a deep \"q\", made at the back of the mouth. 🌙 قمر starts with it: qamar means moon."
+    ],
+    [
+     "jamal",
+     "ك says \"k\", like in \"kite\". 📖 كتاب starts with it: kitaab means book."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ق has 2 dots above. ك has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🌙📖",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ق qaaf",
+      "🌙 قمر (qamar)"
+     ],
+     [
+      "ك kaaf",
+      "📖 كتاب (kitaab)"
+     ],
+     [
+      "ع ayn",
+      "👁️ عين (ayn)"
+     ],
+     [
+      "غ ghayn",
+      "☁️ غيمة (ghayma)"
+     ],
+     [
+      "ف faa",
+      "🐘 فيل (feel)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ق → قمر, ك → كتاب, ع → عين, غ → غيمة, ف → فيل."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is qaaf?",
+     "choices": [
+      {
+       "t": "ق",
+       "ok": true,
+       "why": "ق is qaaf. It has 2 dots above."
+      },
+      {
+       "t": "ف",
+       "why": "That is faa. It has 1 dot above."
+      },
+      {
+       "t": "د",
+       "why": "That is daal. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is kaaf?",
+     "choices": [
+      {
+       "t": "ك",
+       "ok": true,
+       "why": "ك is kaaf. It has no dots."
+      },
+      {
+       "t": "ل",
+       "why": "That is laam. It has no dots."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ق (qaaf)?",
+     "choices": [
+      {
+       "t": "🌙 قمر (qamar)",
+       "ok": true,
+       "why": "قمر starts with ق."
+      },
+      {
+       "t": "👁️ عين (ayn)",
+       "why": "عين starts with ع."
+      },
+      {
+       "t": "🐪 جمل (jamal)",
+       "why": "جمل starts with ج."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ك have?",
+     "answer": 0,
+     "explain": "ك (kaaf) has no dots.",
+     "pic": "ك"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ق and ك",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ق and ك in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ق and ك on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ق or ك."
+    ]
+   },
+   "remember": "ق (qaaf) says a deep \"q\"; ك (kaaf) says \"k\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-12",
+   "unit": "u3",
+   "skill": "letters",
+   "title": "Laam and meem",
+   "goal": "I can say, find and trace ل (laam) and م (meem).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ل (laam) and م (meem)."
+    ],
+    [
+     "jamal",
+     "ل says \"l\", like in \"lemon\". 🍋 ليمون starts with it: laymoon means lemon."
+    ],
+    [
+     "jamal",
+     "م says \"m\", like in \"moon\". 🍌 موز starts with it: mawz means banana."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ل has no dots. م has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🍋🍌",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ل laam",
+      "🍋 ليمون (laymoon)"
+     ],
+     [
+      "م meem",
+      "🍌 موز (mawz)"
+     ],
+     [
+      "ف faa",
+      "🐘 فيل (feel)"
+     ],
+     [
+      "ق qaaf",
+      "🌙 قمر (qamar)"
+     ],
+     [
+      "ك kaaf",
+      "📖 كتاب (kitaab)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ل → ليمون, م → موز, ف → فيل, ق → قمر, ك → كتاب."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is laam?",
+     "choices": [
+      {
+       "t": "ل",
+       "ok": true,
+       "why": "ل is laam. It has no dots."
+      },
+      {
+       "t": "ك",
+       "why": "That is kaaf. It has no dots."
+      },
+      {
+       "t": "ر",
+       "why": "That is raa. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is meem?",
+     "choices": [
+      {
+       "t": "م",
+       "ok": true,
+       "why": "م is meem. It has no dots."
+      },
+      {
+       "t": "ا",
+       "why": "That is alif. It has no dots."
+      },
+      {
+       "t": "ه",
+       "why": "That is haa. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ل (laam)?",
+     "choices": [
+      {
+       "t": "🍋 ليمون (laymoon)",
+       "ok": true,
+       "why": "ليمون starts with ل."
+      },
+      {
+       "t": "🦅 صقر (Saqr)",
+       "why": "صقر starts with ص."
+      },
+      {
+       "t": "🐪 جمل (jamal)",
+       "why": "جمل starts with ج."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does م have?",
+     "answer": 0,
+     "explain": "م (meem) has no dots.",
+     "pic": "م"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ل and م",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ل and م in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ل and م on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ل or م."
+    ]
+   },
+   "remember": "ل (laam) says \"l\"; م (meem) says \"m\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-13",
+   "unit": "u3",
+   "skill": "letters",
+   "title": "Noon and haa",
+   "goal": "I can say, find and trace ن (noon) and ه (haa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: ن (noon) and ه (haa)."
+    ],
+    [
+     "jamal",
+     "ن says \"n\", like in \"nest\". 🐝 نحلة starts with it: naHla means bee."
+    ],
+    [
+     "jamal",
+     "ه says \"h\", like in \"hat\". 🎁 هدية starts with it: hadiyya means gift."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! ن has 1 dot above. ه has no dots. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🐝🎁",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "ن noon",
+      "🐝 نحلة (naHla)"
+     ],
+     [
+      "ه haa",
+      "🎁 هدية (hadiyya)"
+     ],
+     [
+      "ك kaaf",
+      "📖 كتاب (kitaab)"
+     ],
+     [
+      "ل laam",
+      "🍋 ليمون (laymoon)"
+     ],
+     [
+      "م meem",
+      "🍌 موز (mawz)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: ن → نحلة, ه → هدية, ك → كتاب, ل → ليمون, م → موز."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is noon?",
+     "choices": [
+      {
+       "t": "ن",
+       "ok": true,
+       "why": "ن is noon. It has 1 dot above."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is haa?",
+     "choices": [
+      {
+       "t": "ه",
+       "ok": true,
+       "why": "ه is haa. It has no dots."
+      },
+      {
+       "t": "ا",
+       "why": "That is alif. It has no dots."
+      },
+      {
+       "t": "م",
+       "why": "That is meem. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with ن (noon)?",
+     "choices": [
+      {
+       "t": "🐝 نحلة (naHla)",
+       "ok": true,
+       "why": "نحلة starts with ن."
+      },
+      {
+       "t": "👁️ عين (ayn)",
+       "why": "عين starts with ع."
+      },
+      {
+       "t": "🦊 ثعلب (tha'lab)",
+       "why": "ثعلب starts with ث."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ه have?",
+     "answer": 0,
+     "explain": "ه (haa) has no dots.",
+     "pic": "ه"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: ن and ه",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace ن and ه in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for ن and ه on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with ن or ه."
+    ]
+   },
+   "remember": "ن (noon) says \"n\"; ه (haa) says \"h\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-14",
+   "unit": "u3",
+   "skill": "letters",
+   "title": "Waaw and yaa",
+   "goal": "I can say, find and trace و (waaw) and ي (yaa).",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "Marhaba! Meet two new letters: و (waaw) and ي (yaa)."
+    ],
+    [
+     "jamal",
+     "و says \"w\", like in \"water\". 🌹 وردة starts with it: warda means rose."
+    ],
+    [
+     "jamal",
+     "ي says \"y\", like in \"yes\". ✋ يد starts with it: yad means hand."
+    ],
+    [
+     "buddy",
+     "How do I tell letters apart, Jamal?"
+    ],
+    [
+     "jamal",
+     "Look at the dots! و has no dots. ي has 2 dots below. Arabic is read from right to left, like this: ←"
+    ]
+   ],
+   "scene": "🐪🌹✋",
+   "activity": {
+    "type": "match",
+    "say": "Match each letter to the picture word that starts with it.",
+    "pairs": [
+     [
+      "و waaw",
+      "🌹 وردة (warda)"
+     ],
+     [
+      "ي yaa",
+      "✋ يد (yad)"
+     ],
+     [
+      "م meem",
+      "🍌 موز (mawz)"
+     ],
+     [
+      "ن noon",
+      "🐝 نحلة (naHla)"
+     ],
+     [
+      "ه haa",
+      "🎁 هدية (hadiyya)"
+     ]
+    ],
+    "explain": "Each word starts with its letter: و → وردة, ي → يد, م → موز, ن → نحلة, ه → هدية."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter is waaw?",
+     "choices": [
+      {
+       "t": "و",
+       "ok": true,
+       "why": "و is waaw. It has no dots."
+      },
+      {
+       "t": "ا",
+       "why": "That is alif. It has no dots."
+      },
+      {
+       "t": "م",
+       "why": "That is meem. It has no dots."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is yaa?",
+     "choices": [
+      {
+       "t": "ي",
+       "ok": true,
+       "why": "ي is yaa. It has 2 dots below."
+      },
+      {
+       "t": "ب",
+       "why": "That is baa. It has 1 dot below."
+      },
+      {
+       "t": "ت",
+       "why": "That is taa. It has 2 dots above."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with و (waaw)?",
+     "choices": [
+      {
+       "t": "🌹 وردة (warda)",
+       "ok": true,
+       "why": "وردة starts with و."
+      },
+      {
+       "t": "☁️ غيمة (ghayma)",
+       "why": "غيمة starts with غ."
+      },
+      {
+       "t": "🪶 ريشة (reesha)",
+       "why": "ريشة starts with ر."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many dots does ي have?",
+     "answer": 2,
+     "explain": "ي (yaa) has 2 dots below.",
+     "pic": "ي"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt: و and ي",
+    "time": "10 min",
+    "materials": [
+     "A tray of sand, salt or flour",
+     "An Arabic book, food box or street sign"
+    ],
+    "steps": [
+     "Trace و and ي in the sand with one finger. Start from the right!",
+     "Say the sound each time you trace it.",
+     "Hunt for و and ي on a food box, sign or book.",
+     "Find one thing at home whose Arabic name starts with و or ي."
+    ]
+   },
+   "remember": "و (waaw) says \"w\"; ي (yaa) says \"y\". Dots help me tell letters apart."
+  },
+  {
+   "id": "arabic-1-15",
+   "unit": "u3",
+   "skill": "letters",
+   "title": "All 28 letters!",
+   "goal": "I can sort letters by their dots and say the alphabet song.",
+   "tags": {
+    "uae": "MoE Arabic KG1–Grade 1 – recognise the 28 letters, their names and sounds; letters with dots",
+    "uk": "Languages (Arabic as an additional language) – early sound-symbol links; EYFS communication and language",
+    "us": "ACTFL World-Readiness Standards, Novice Low – Arabic letters and sounds",
+    "cbse": "Arabic (optional language) – Class 1 letter recognition",
+    "ib": "PYP language acquisition, Phase 1 – Arabic script and sounds"
+   },
+   "story": [
+    [
+     "jamal",
+     "We met all 28 Arabic letters! Mabrook!"
+    ],
+    [
+     "buddy",
+     "Some letters look like twins."
+    ],
+    [
+     "jamal",
+     "Yes: ب ت ث look the same except for the dots. Dots are the secret code!"
+    ]
+   ],
+   "scene": "🐪🎉🔤",
+   "activity": {
+    "type": "sort",
+    "say": "Sort the letters: dots above, dots below, or no dots?",
+    "bins": [
+     {
+      "name": "Dots above",
+      "em": "⬆️"
+     },
+     {
+      "name": "Dots below",
+      "em": "⬇️"
+     },
+     {
+      "name": "No dots",
+      "em": "⭕"
+     }
+    ],
+    "items": [
+     {
+      "t": "ت",
+      "bin": 0,
+      "why": "ت has 2 dots above."
+     },
+     {
+      "t": "ن",
+      "bin": 0,
+      "why": "ن has 1 dot above."
+     },
+     {
+      "t": "ف",
+      "bin": 0,
+      "why": "ف has 1 dot above."
+     },
+     {
+      "t": "ش",
+      "bin": 0,
+      "why": "ش has 3 dots above."
+     },
+     {
+      "t": "ب",
+      "bin": 1,
+      "why": "ب has 1 dot below."
+     },
+     {
+      "t": "ي",
+      "bin": 1,
+      "why": "ي has 2 dots below."
+     },
+     {
+      "t": "ج",
+      "bin": 1,
+      "why": "ج has 1 dot below."
+     },
+     {
+      "t": "س",
+      "bin": 2,
+      "why": "س has no dots."
+     },
+     {
+      "t": "م",
+      "bin": 2,
+      "why": "م has no dots."
+     },
+     {
+      "t": "ع",
+      "bin": 2,
+      "why": "ع has no dots."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter has 3 dots above?",
+     "choices": [
+      {
+       "t": "ث",
+       "ok": true,
+       "why": "ث (thaa) has 3 dots."
+      },
+      {
+       "t": "ت",
+       "why": "ت has 2 dots."
+      },
+      {
+       "t": "ب",
+       "why": "ب has 1 dot below."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter has 2 dots below?",
+     "choices": [
+      {
+       "t": "ي",
+       "ok": true,
+       "why": "ي (yaa) has 2 dots below."
+      },
+      {
+       "t": "ق",
+       "why": "ق has 2 dots above."
+      },
+      {
+       "t": "ن",
+       "why": "ن has 1 dot above."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many letters are in the Arabic alphabet?",
+     "answer": 28,
+     "explain": "There are 28 letters, from ا to ي.",
+     "traps": {
+      "26": "26 is English! Arabic has 28."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "Which way do we read Arabic?",
+     "choices": [
+      {
+       "t": "⬅️ Right to left",
+       "ok": true,
+       "why": "Arabic starts on the right."
+      },
+      {
+       "t": "➡️ Left to right",
+       "why": "English goes left to right. Arabic goes right to left."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Alphabet song",
+    "time": "10 min",
+    "materials": [
+     "A phone or speaker, with a grown-up"
+    ],
+    "steps": [
+     "Find an Arabic alphabet song with a grown-up.",
+     "Sing along and point to each letter.",
+     "Pick your 3 favourite letters and make them from playdough or pasta."
+    ]
+   },
+   "remember": "Arabic has 28 letters. We read from right to left. Dots help tell twins apart."
+  },
+  {
+   "id": "arabic-1-16",
+   "unit": "u4",
+   "skill": "harakat",
+   "title": "Fatha says \"a\"",
+   "goal": "I can read a letter with fatha, the little line on top: بَ = ba.",
+   "tags": {
+    "uae": "MoE Arabic KG2–Grade 1 – short vowels: fatha, kasra, damma, sukun; read syllables",
+    "uk": "Languages – decode simple vowelled Arabic",
+    "us": "ACTFL Novice Low – read vowelled syllables",
+    "cbse": "Arabic (optional) – Class 1 harakat",
+    "ib": "PYP language acquisition, Phase 1 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Letters need little helpers to sing. These helpers are called harakat."
+    ],
+    [
+     "jamal",
+     "The first is fatha: a small line ABOVE the letter. It says \"a\"."
+    ],
+    [
+     "buddy",
+     "So بَ says ba!"
+    ],
+    [
+     "jamal",
+     "Yes! And مَ says ma, دَ says da."
+    ]
+   ],
+   "scene": "🐪➖🎵",
+   "activity": {
+    "type": "match",
+    "say": "Match the letter with fatha to its sound.",
+    "pairs": [
+     [
+      "بَ",
+      "ba"
+     ],
+     [
+      "مَ",
+      "ma"
+     ],
+     [
+      "تَ",
+      "ta"
+     ],
+     [
+      "سَ",
+      "sa"
+     ],
+     [
+      "لَ",
+      "la"
+     ]
+    ],
+    "explain": "Fatha adds an \"a\" sound: بَ ba, مَ ma, تَ ta, سَ sa, لَ la."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does دَ say?",
+     "choices": [
+      {
+       "t": "da",
+       "ok": true,
+       "why": "د is d, fatha is a: da."
+      },
+      {
+       "t": "di",
+       "why": "\"di\" needs kasra, under the letter."
+      },
+      {
+       "t": "du",
+       "why": "\"du\" needs damma."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where does fatha go?",
+     "choices": [
+      {
+       "t": "⬆️ Above the letter",
+       "ok": true,
+       "why": "Fatha is a small line on top."
+      },
+      {
+       "t": "⬇️ Below the letter",
+       "why": "That is kasra."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which one says \"na\"?",
+     "choices": [
+      {
+       "t": "نَ",
+       "ok": true,
+       "why": "ن is n, fatha is a: na."
+      },
+      {
+       "t": "مَ",
+       "why": "مَ says ma."
+      },
+      {
+       "t": "بَ",
+       "why": "بَ says ba."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read the word: بَابَ… without the last vowel it is \"baab\". What is a باب?",
+     "choices": [
+      {
+       "t": "🚪 door",
+       "ok": true,
+       "why": "باب (baab) means door."
+      },
+      {
+       "t": "🐻 bear",
+       "why": "Bear is دب."
+      },
+      {
+       "t": "📖 book",
+       "why": "Book is كتاب."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fatha hop",
+    "time": "10 min",
+    "materials": [
+     "Paper",
+     "Pen"
+    ],
+    "steps": [
+     "Write 5 letters you know on paper. A grown-up adds fatha on top.",
+     "Put the papers on the floor.",
+     "Hop on each one and say its sound: ba! ma! ta!",
+     "Make it faster each time."
+    ]
+   },
+   "remember": "Fatha is a small line above a letter. It says \"a\": بَ ba."
+  },
+  {
+   "id": "arabic-1-17",
+   "unit": "u4",
+   "skill": "harakat",
+   "title": "Kasra says \"i\"",
+   "goal": "I can read a letter with kasra, the little line underneath: بِ = bi.",
+   "tags": {
+    "uae": "MoE Arabic KG2–Grade 1 – short vowels: fatha, kasra, damma, sukun; read syllables",
+    "uk": "Languages – decode simple vowelled Arabic",
+    "us": "ACTFL Novice Low – read vowelled syllables",
+    "cbse": "Arabic (optional) – Class 1 harakat",
+    "ib": "PYP language acquisition, Phase 1 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Next helper: kasra. It is a small line BELOW the letter."
+    ],
+    [
+     "jamal",
+     "Kasra says \"i\", like in \"sit\"."
+    ],
+    [
+     "buddy",
+     "So بِ says bi!"
+    ],
+    [
+     "jamal",
+     "Yes! Fatha is up high, kasra is down low."
+    ]
+   ],
+   "scene": "🐪⬇️🎵",
+   "activity": {
+    "type": "sort",
+    "say": "Is the line above (fatha, \"a\") or below (kasra, \"i\")?",
+    "bins": [
+     {
+      "name": "Fatha: a",
+      "em": "⬆️"
+     },
+     {
+      "name": "Kasra: i",
+      "em": "⬇️"
+     }
+    ],
+    "items": [
+     {
+      "t": "بَ",
+      "bin": 0,
+      "why": "Line above: ba."
+     },
+     {
+      "t": "مَ",
+      "bin": 0,
+      "why": "Line above: ma."
+     },
+     {
+      "t": "سَ",
+      "bin": 0,
+      "why": "Line above: sa."
+     },
+     {
+      "t": "بِ",
+      "bin": 1,
+      "why": "Line below: bi."
+     },
+     {
+      "t": "مِ",
+      "bin": 1,
+      "why": "Line below: mi."
+     },
+     {
+      "t": "سِ",
+      "bin": 1,
+      "why": "Line below: si."
+     },
+     {
+      "t": "نَ",
+      "bin": 0,
+      "why": "Line above: na."
+     },
+     {
+      "t": "لِ",
+      "bin": 1,
+      "why": "Line below: li."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does مِ say?",
+     "choices": [
+      {
+       "t": "mi",
+       "ok": true,
+       "why": "م is m, kasra is i: mi."
+      },
+      {
+       "t": "ma",
+       "why": "\"ma\" has fatha on top."
+      },
+      {
+       "t": "mu",
+       "why": "\"mu\" needs damma."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which one says \"bi\"?",
+     "choices": [
+      {
+       "t": "بِ",
+       "ok": true,
+       "why": "Line below: bi."
+      },
+      {
+       "t": "بَ",
+       "why": "That says ba."
+      },
+      {
+       "t": "تِ",
+       "why": "That says ti."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Kasra goes…",
+     "choices": [
+      {
+       "t": "⬇️ below the letter",
+       "ok": true,
+       "why": "Yes, kasra sits underneath."
+      },
+      {
+       "t": "⬆️ above the letter",
+       "why": "That is fatha."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: سِ",
+     "choices": [
+      {
+       "t": "si",
+       "ok": true,
+       "why": "س is s, kasra is i."
+      },
+      {
+       "t": "sa",
+       "why": "sa would have fatha."
+      },
+      {
+       "t": "su",
+       "why": "su needs damma."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Up and down",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "When your grown-up says \"fatha\", reach up high and say \"a!\"",
+     "When they say \"kasra\", touch your toes and say \"i!\"",
+     "Now add a letter: \"baa with kasra\" … \"bi!\""
+    ]
+   },
+   "remember": "Kasra is a small line below a letter. It says \"i\": بِ bi."
+  },
+  {
+   "id": "arabic-1-18",
+   "unit": "u4",
+   "skill": "harakat",
+   "title": "Damma says \"u\"",
+   "goal": "I can read a letter with damma, the little curl on top: بُ = bu.",
+   "tags": {
+    "uae": "MoE Arabic KG2–Grade 1 – short vowels: fatha, kasra, damma, sukun; read syllables",
+    "uk": "Languages – decode simple vowelled Arabic",
+    "us": "ACTFL Novice Low – read vowelled syllables",
+    "cbse": "Arabic (optional) – Class 1 harakat",
+    "ib": "PYP language acquisition, Phase 1 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "The third helper is damma. It looks like a tiny waaw (و) sitting on top."
+    ],
+    [
+     "jamal",
+     "Damma says \"u\", like in \"put\"."
+    ],
+    [
+     "buddy",
+     "بُ says bu!"
+    ],
+    [
+     "jamal",
+     "Now you know three: ba, bi, bu!"
+    ]
+   ],
+   "scene": "🐪🌀🎵",
+   "activity": {
+    "type": "match",
+    "say": "Match each sound to its letter.",
+    "pairs": [
+     [
+      "bu",
+      "بُ"
+     ],
+     [
+      "ba",
+      "بَ"
+     ],
+     [
+      "bi",
+      "بِ"
+     ],
+     [
+      "mu",
+      "مُ"
+     ],
+     [
+      "ma",
+      "مَ"
+     ]
+    ],
+    "explain": "Fatha \"a\", kasra \"i\", damma \"u\"."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does تُ say?",
+     "choices": [
+      {
+       "t": "tu",
+       "ok": true,
+       "why": "ت is t, damma is u."
+      },
+      {
+       "t": "ta",
+       "why": "ta has fatha."
+      },
+      {
+       "t": "ti",
+       "why": "ti has kasra."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which mark is damma?",
+     "choices": [
+      {
+       "t": "ُ a tiny curl on top",
+       "ok": true,
+       "why": "Damma looks like a little و."
+      },
+      {
+       "t": "َ a line on top",
+       "why": "That is fatha."
+      },
+      {
+       "t": "ِ a line below",
+       "why": "That is kasra."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which one says \"nu\"?",
+     "choices": [
+      {
+       "t": "نُ",
+       "ok": true,
+       "why": "ن is n, damma is u: nu."
+      },
+      {
+       "t": "نِ",
+       "why": "That says ni."
+      },
+      {
+       "t": "نَ",
+       "why": "That says na."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put in order: ba, bi, bu (fatha, kasra, damma).",
+     "items": [
+      "بَ",
+      "بِ",
+      "بُ"
+     ],
+     "explain": "بَ ba, بِ bi, بُ bu."
+    }
+   ],
+   "home": {
+    "title": "Vowel song",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Sing \"ba, bi, bu\" to any tune you like.",
+     "Try other letters: ma, mi, mu; ta, ti, tu.",
+     "Clap on each sound.",
+     "Teach the song to someone at home."
+    ]
+   },
+   "remember": "Damma is a tiny curl on top of a letter. It says \"u\": بُ bu."
+  },
+  {
+   "id": "arabic-1-19",
+   "unit": "u4",
+   "skill": "harakat",
+   "title": "Sukun: the quiet circle",
+   "goal": "I can read a letter with sukun, which means \"no vowel\": بْ = b.",
+   "tags": {
+    "uae": "MoE Arabic KG2–Grade 1 – short vowels: fatha, kasra, damma, sukun; read syllables",
+    "uk": "Languages – decode simple vowelled Arabic",
+    "us": "ACTFL Novice Low – read vowelled syllables",
+    "cbse": "Arabic (optional) – Class 1 harakat",
+    "ib": "PYP language acquisition, Phase 1 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Sometimes a letter has a tiny circle on top. That is sukun."
+    ],
+    [
+     "jamal",
+     "Sukun means quiet: just the letter sound, no a, i or u."
+    ],
+    [
+     "buddy",
+     "So مِنْ says min!"
+    ],
+    [
+     "jamal",
+     "Yes! مِ is mi, نْ is just n: min. It means \"from\"."
+    ]
+   ],
+   "scene": "🐪⭕🤫",
+   "activity": {
+    "type": "sort",
+    "say": "Does the letter have a vowel sound, or is it quiet (sukun)?",
+    "bins": [
+     {
+      "name": "Has a vowel",
+      "em": "🎵"
+     },
+     {
+      "name": "Quiet (sukun)",
+      "em": "🤫"
+     }
+    ],
+    "items": [
+     {
+      "t": "بَ",
+      "bin": 0,
+      "why": "Fatha: ba."
+     },
+     {
+      "t": "مِ",
+      "bin": 0,
+      "why": "Kasra: mi."
+     },
+     {
+      "t": "تُ",
+      "bin": 0,
+      "why": "Damma: tu."
+     },
+     {
+      "t": "بْ",
+      "bin": 1,
+      "why": "Sukun: just b."
+     },
+     {
+      "t": "نْ",
+      "bin": 1,
+      "why": "Sukun: just n."
+     },
+     {
+      "t": "لْ",
+      "bin": 1,
+      "why": "Sukun: just l."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does مِنْ say?",
+     "choices": [
+      {
+       "t": "min",
+       "ok": true,
+       "why": "مِ mi + نْ n = min."
+      },
+      {
+       "t": "mina",
+       "why": "The ن has sukun, so no \"a\"."
+      },
+      {
+       "t": "mun",
+       "why": "م has kasra, not damma."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does sukun look like?",
+     "choices": [
+      {
+       "t": "⭕ a tiny circle on top",
+       "ok": true,
+       "why": "Yes, a small circle."
+      },
+      {
+       "t": "➖ a line on top",
+       "why": "That is fatha."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: بَلْ",
+     "choices": [
+      {
+       "t": "bal",
+       "ok": true,
+       "why": "بَ ba + لْ l = bal."
+      },
+      {
+       "t": "bala",
+       "why": "ل has sukun, so it is quiet."
+      },
+      {
+       "t": "bil",
+       "why": "ب has fatha: ba."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Quiet letters",
+    "time": "5 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write مِنْ, عَنْ, هَلْ with your grown-up.",
+     "Read each one: min, an, hal.",
+     "Whisper the letter that has sukun!"
+    ]
+   },
+   "remember": "Sukun is a tiny circle. The letter makes its sound with no vowel: مِنْ min."
+  },
+  {
+   "id": "arabic-1-20",
+   "unit": "u4",
+   "skill": "harakat",
+   "title": "Reading my first words",
+   "goal": "I can read short words by joining sounds: بَ + ا + بٌ… باب!",
+   "tags": {
+    "uae": "MoE Arabic KG2–Grade 1 – short vowels: fatha, kasra, damma, sukun; read syllables",
+    "uk": "Languages – decode simple vowelled Arabic",
+    "us": "ACTFL Novice Low – read vowelled syllables",
+    "cbse": "Arabic (optional) – Class 1 harakat",
+    "ib": "PYP language acquisition, Phase 1 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Now we can read real words, like a detective joining clues."
+    ],
+    [
+     "jamal",
+     "Look: أَ - سَ - دٌ. a-sa-d. Asad! That means lion. 🦁"
+    ],
+    [
+     "buddy",
+     "Let me try one!"
+    ],
+    [
+     "jamal",
+     "Read each sound from right to left, then push them together."
+    ]
+   ],
+   "scene": "🐪🦁📖",
+   "activity": {
+    "type": "match",
+    "say": "Read the word, then match it to its picture.",
+    "pairs": [
+     [
+      "أَسَد",
+      "🦁 lion"
+     ],
+     [
+      "قَلَم",
+      "✏️ pencil"
+     ],
+     [
+      "وَلَد",
+      "👦 boy"
+     ],
+     [
+      "جَمَل",
+      "🐪 camel"
+     ],
+     [
+      "قَمَر",
+      "🌙 moon"
+     ]
+    ],
+    "explain": "أَسَد asad, قَلَم qalam, وَلَد walad, جَمَل jamal, قَمَر qamar."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Read: قَلَم",
+     "choices": [
+      {
+       "t": "qalam ✏️",
+       "ok": true,
+       "why": "qa-la-m: pencil."
+      },
+      {
+       "t": "qamar 🌙",
+       "why": "qamar is قَمَر."
+      },
+      {
+       "t": "walad 👦",
+       "why": "walad is وَلَد."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: بَطَّة. The double mark ّ (shadda) means say the letter twice. What is it?",
+     "choices": [
+      {
+       "t": "🦆 batta (duck)",
+       "ok": true,
+       "why": "بَطَّة: bat-ta, a duck."
+      },
+      {
+       "t": "🐟 samaka (fish)",
+       "why": "Fish is سَمَكَة."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the sounds in reading order (right to left) to make جَمَل (jamal).",
+     "items": [
+      "جَ",
+      "مَ",
+      "ل"
+     ],
+     "explain": "ja-ma-l: jamal, a camel."
+    },
+    {
+     "type": "choice",
+     "q": "Which word means \"boy\"?",
+     "choices": [
+      {
+       "t": "وَلَد",
+       "ok": true,
+       "why": "walad means boy."
+      },
+      {
+       "t": "أَسَد",
+       "why": "asad means lion."
+      },
+      {
+       "t": "قَمَر",
+       "why": "qamar means moon."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Word cards",
+    "time": "15 min",
+    "materials": [
+     "Card or paper",
+     "Pens"
+    ],
+    "steps": [
+     "Write أَسَد, قَلَم and جَمَل on cards with your grown-up.",
+     "Draw the picture on the back.",
+     "Read the word, then flip to check.",
+     "Hide the cards and find them!"
+    ]
+   },
+   "remember": "To read a word, read each letter with its vowel from right to left, then join them."
+  },
+  {
+   "id": "arabic-1-21",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "Hello and goodbye",
+   "goal": "I can greet people in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic KG – listening and speaking: greetings, family, colours, classroom words",
+    "uk": "Languages – greetings and simple everyday words",
+    "us": "ACTFL Novice Low – interpersonal: greet, thank, name things",
+    "cbse": "Arabic (optional) – everyday words",
+    "ib": "PYP language acquisition, Phase 1 – speaking and listening"
+   },
+   "story": [
+    [
+     "jamal",
+     "When we meet someone in the UAE, we often say: As-salaamu alaykum! It means \"Peace be upon you.\""
+    ],
+    [
+     "jamal",
+     "They answer: Wa alaykum as-salaam! \"And upon you, peace.\""
+    ],
+    [
+     "buddy",
+     "What about good morning?"
+    ],
+    [
+     "jamal",
+     "Sabaah al-khayr! And the answer is sabaah an-noor: \"morning of light\"!"
+    ]
+   ],
+   "scene": "🐪👋☀️",
+   "activity": {
+    "type": "match",
+    "say": "Match each greeting to its reply.",
+    "pairs": [
+     [
+      "السلام عليكم (as-salaamu alaykum)",
+      "وعليكم السلام (wa alaykum as-salaam)"
+     ],
+     [
+      "صباح الخير (sabaah al-khayr)",
+      "صباح النور (sabaah an-noor)"
+     ],
+     [
+      "مساء الخير (masaa al-khayr)",
+      "مساء النور (masaa an-noor)"
+     ],
+     [
+      "كيف حالك؟ (kayfa haaluk?)",
+      "بخير، الحمد لله (bikhayr, al-hamdu lillaah)"
+     ]
+    ],
+    "explain": "Each greeting has its own kind reply."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "It is morning. What do you say?",
+     "choices": [
+      {
+       "t": "صباح الخير (sabaah al-khayr)",
+       "ok": true,
+       "why": "Good morning!"
+      },
+      {
+       "t": "مساء الخير (masaa al-khayr)",
+       "why": "That is for the evening."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Someone says \"kayfa haaluk?\" What are they asking?",
+     "choices": [
+      {
+       "t": "How are you?",
+       "ok": true,
+       "why": "kayfa haaluk means \"How are you?\""
+      },
+      {
+       "t": "What is your name?",
+       "why": "That is \"maa ismuk?\""
+      },
+      {
+       "t": "Where are you going?",
+       "why": "Not this time."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you say goodbye?",
+     "choices": [
+      {
+       "t": "مع السلامة (ma'a as-salaama)",
+       "ok": true,
+       "why": "Goodbye! It means \"go with safety\"."
+      },
+      {
+       "t": "شكرا (shukran)",
+       "why": "shukran means thank you."
+      },
+      {
+       "t": "نعم (na'am)",
+       "why": "na'am means yes."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Greeting day",
+    "time": "All day",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Greet every family member in Arabic today.",
+     "Say sabaah al-khayr in the morning and masaa al-khayr in the evening.",
+     "Teach one greeting to a friend."
+    ]
+   },
+   "remember": "As-salaamu alaykum: peace be upon you. Sabaah al-khayr: good morning."
+  },
+  {
+   "id": "arabic-1-22",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "Please and thank you",
+   "goal": "I can use kind words in Arabic: please, thank you, you're welcome.",
+   "tags": {
+    "uae": "MoE Arabic KG – listening and speaking: greetings, family, colours, classroom words",
+    "uk": "Languages – greetings and simple everyday words",
+    "us": "ACTFL Novice Low – interpersonal: greet, thank, name things",
+    "cbse": "Arabic (optional) – everyday words",
+    "ib": "PYP language acquisition, Phase 1 – speaking and listening"
+   },
+   "story": [
+    [
+     "jamal",
+     "Kind words open every door!"
+    ],
+    [
+     "jamal",
+     "Please is min faDlak (to a boy or man) or min faDlik (to a girl or woman)."
+    ],
+    [
+     "jamal",
+     "Thank you is shukran. The reply is afwan: \"you're welcome\"."
+    ],
+    [
+     "buddy",
+     "And yes is na'am, no is laa!"
+    ]
+   ],
+   "scene": "🐪🙏💛",
+   "activity": {
+    "type": "scenario",
+    "say": "Which kind words fit?",
+    "scenes": [
+     {
+      "em": "🧃",
+      "text": "You want some juice from Mama.",
+      "options": [
+       {
+        "t": "Juice, min faDlik!",
+        "good": true,
+        "result": "Lovely manners!"
+       },
+       {
+        "t": "Juice! Now!",
+        "good": false,
+        "result": "Add min faDlik (please)."
+       }
+      ]
+     },
+     {
+      "em": "🎁",
+      "text": "Your friend gives you a sticker.",
+      "options": [
+       {
+        "t": "Shukran!",
+        "good": true,
+        "result": "Thank you!"
+       },
+       {
+        "t": "Afwan!",
+        "good": false,
+        "result": "Afwan is the reply to thank you. Say shukran first."
+       }
+      ]
+     },
+     {
+      "em": "🙏",
+      "text": "Your brother says \"shukran\" to you.",
+      "options": [
+       {
+        "t": "Afwan!",
+        "good": true,
+        "result": "You're welcome!"
+       },
+       {
+        "t": "Laa!",
+        "good": false,
+        "result": "Laa means no."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say \"thank you\"?",
+     "choices": [
+      {
+       "t": "شكرا (shukran)",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "عفوا (afwan)",
+       "why": "afwan means you're welcome."
+      },
+      {
+       "t": "نعم (na'am)",
+       "why": "na'am means yes."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does \"laa\" mean?",
+     "choices": [
+      {
+       "t": "No",
+       "ok": true,
+       "why": "لا (laa) means no."
+      },
+      {
+       "t": "Yes",
+       "why": "Yes is na'am."
+      },
+      {
+       "t": "Please",
+       "why": "Please is min faDlak."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Match the Arabic to the English.",
+     "pairs": [
+      [
+       "شكرا",
+       "thank you"
+      ],
+      [
+       "عفوا",
+       "you're welcome"
+      ],
+      [
+       "نعم",
+       "yes"
+      ],
+      [
+       "لا",
+       "no"
+      ]
+     ],
+     "explain": "shukran, afwan, na'am, laa."
+    }
+   ],
+   "home": {
+    "title": "Kind word jar",
+    "time": "1 week",
+    "materials": [
+     "A jar",
+     "Beads or buttons"
+    ],
+    "steps": [
+     "Each time someone in the family says shukran or min faDlak, add a bead.",
+     "Count the beads at the end of the week.",
+     "Celebrate with a family treat!"
+    ]
+   },
+   "remember": "Shukran = thank you. Afwan = you're welcome. Min faDlak = please."
+  },
+  {
+   "id": "arabic-1-23",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "My family",
+   "goal": "I can name my family members in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic KG – listening and speaking: greetings, family, colours, classroom words",
+    "uk": "Languages – greetings and simple everyday words",
+    "us": "ACTFL Novice Low – interpersonal: greet, thank, name things",
+    "cbse": "Arabic (optional) – everyday words",
+    "ib": "PYP language acquisition, Phase 1 – speaking and listening"
+   },
+   "story": [
+    [
+     "jamal",
+     "This is my family! Ab is father, umm is mother."
+    ],
+    [
+     "jamal",
+     "Akh is brother, ukht is sister."
+    ],
+    [
+     "jamal",
+     "Jadd is grandfather, jadda is grandmother."
+    ],
+    [
+     "buddy",
+     "I will say \"hadhihi ummi\": this is my mum!"
+    ]
+   ],
+   "scene": "🐪👨‍👩‍👧‍👦🏠",
+   "activity": {
+    "type": "match",
+    "say": "Match each family word to its picture.",
+    "pairs": [
+     [
+      "أب (ab)",
+      "👨 father"
+     ],
+     [
+      "أم (umm)",
+      "👩 mother"
+     ],
+     [
+      "أخ (akh)",
+      "👦 brother"
+     ],
+     [
+      "أخت (ukht)",
+      "👧 sister"
+     ],
+     [
+      "جد (jadd)",
+      "👴 grandfather"
+     ],
+     [
+      "جدة (jadda)",
+      "👵 grandmother"
+     ]
+    ],
+    "explain": "ab, umm, akh, ukht, jadd, jadda."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is \"umm\"?",
+     "choices": [
+      {
+       "t": "👩 mother",
+       "ok": true,
+       "why": "أم (umm) is mother."
+      },
+      {
+       "t": "👨 father",
+       "why": "Father is ab."
+      },
+      {
+       "t": "👧 sister",
+       "why": "Sister is ukht."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is \"jadda\"?",
+     "choices": [
+      {
+       "t": "👵 grandmother",
+       "ok": true,
+       "why": "جدة (jadda)."
+      },
+      {
+       "t": "👴 grandfather",
+       "why": "Grandfather is jadd."
+      },
+      {
+       "t": "👦 brother",
+       "why": "Brother is akh."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Many family words for girls and women end with ة. Which one?",
+     "choices": [
+      {
+       "t": "جدة (jadda)",
+       "ok": true,
+       "why": "The ة shows it is a girl or woman word."
+      },
+      {
+       "t": "جد (jadd)",
+       "why": "jadd is grandfather."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family tree",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Family photos (optional)"
+    ],
+    "steps": [
+     "Draw your family as a tree.",
+     "Label each person with the Arabic word: ab, umm, akh, ukht…",
+     "Say \"hadha abi\" (this is my dad) as you point."
+    ]
+   },
+   "remember": "Ab = father, umm = mother, akh = brother, ukht = sister."
+  },
+  {
+   "id": "arabic-1-24",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "Colours",
+   "goal": "I can name colours in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic KG – listening and speaking: greetings, family, colours, classroom words",
+    "uk": "Languages – greetings and simple everyday words",
+    "us": "ACTFL Novice Low – interpersonal: greet, thank, name things",
+    "cbse": "Arabic (optional) – everyday words",
+    "ib": "PYP language acquisition, Phase 1 – speaking and listening"
+   },
+   "story": [
+    [
+     "jamal",
+     "The UAE flag has four colours. Let's learn them in Arabic!"
+    ],
+    [
+     "jamal",
+     "Red is aHmar, green is akhDar, white is abyaD, black is aswad."
+    ],
+    [
+     "buddy",
+     "And the sky?"
+    ],
+    [
+     "jamal",
+     "Blue is azraq, and the sun is yellow: aSfar!"
+    ]
+   ],
+   "scene": "🐪🇦🇪🎨",
+   "activity": {
+    "type": "match",
+    "say": "Match each colour word to its colour.",
+    "pairs": [
+     [
+      "أحمر (aHmar)",
+      "🟥 red"
+     ],
+     [
+      "أخضر (akhDar)",
+      "🟩 green"
+     ],
+     [
+      "أبيض (abyaD)",
+      "⬜ white"
+     ],
+     [
+      "أسود (aswad)",
+      "⬛ black"
+     ],
+     [
+      "أزرق (azraq)",
+      "🟦 blue"
+     ],
+     [
+      "أصفر (aSfar)",
+      "🟨 yellow"
+     ]
+    ],
+    "explain": "aHmar, akhDar, abyaD, aswad, azraq, aSfar."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What colour is a banana? 🍌",
+     "choices": [
+      {
+       "t": "أصفر (aSfar)",
+       "ok": true,
+       "why": "Yellow!"
+      },
+      {
+       "t": "أزرق (azraq)",
+       "why": "azraq is blue."
+      },
+      {
+       "t": "أحمر (aHmar)",
+       "why": "aHmar is red."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which colour is NOT on the UAE flag?",
+     "choices": [
+      {
+       "t": "أزرق (azraq) blue",
+       "ok": true,
+       "why": "The flag is red, green, white and black."
+      },
+      {
+       "t": "أخضر (akhDar) green",
+       "why": "Green is on the flag."
+      },
+      {
+       "t": "أسود (aswad) black",
+       "why": "Black is on the flag."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What colour is the sea? 🌊",
+     "choices": [
+      {
+       "t": "أزرق (azraq)",
+       "ok": true,
+       "why": "Blue!"
+      },
+      {
+       "t": "أبيض (abyaD)",
+       "why": "abyaD is white."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Colour hunt",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Your grown-up says a colour in Arabic.",
+     "Run and touch something that colour!",
+     "Swap turns.",
+     "Find all four flag colours in your home."
+    ]
+   },
+   "remember": "aHmar red, akhDar green, abyaD white, aswad black, azraq blue, aSfar yellow."
+  },
+  {
+   "id": "arabic-1-25",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "In my classroom",
+   "goal": "I can say \"What is your name?\" and name classroom things.",
+   "tags": {
+    "uae": "MoE Arabic KG – listening and speaking: greetings, family, colours, classroom words",
+    "uk": "Languages – greetings and simple everyday words",
+    "us": "ACTFL Novice Low – interpersonal: greet, thank, name things",
+    "cbse": "Arabic (optional) – everyday words",
+    "ib": "PYP language acquisition, Phase 1 – speaking and listening"
+   },
+   "story": [
+    [
+     "jamal",
+     "At school we say: maa ismuk? (What is your name?) Answer: ismi {name}."
+    ],
+    [
+     "jamal",
+     "In the classroom we have a kitaab (book), a qalam (pencil), a baab (door) and a kursi (chair)."
+    ],
+    [
+     "buddy",
+     "And my teacher is mu'allim or mu'allima!"
+    ]
+   ],
+   "scene": "🐪🏫✏️",
+   "activity": {
+    "type": "match",
+    "say": "Match each classroom word to its picture.",
+    "pairs": [
+     [
+      "كتاب (kitaab)",
+      "📖 book"
+     ],
+     [
+      "قلم (qalam)",
+      "✏️ pencil"
+     ],
+     [
+      "باب (baab)",
+      "🚪 door"
+     ],
+     [
+      "كرسي (kursi)",
+      "🪑 chair"
+     ],
+     [
+      "حقيبة (Haqeeba)",
+      "🎒 bag"
+     ]
+    ],
+    "explain": "kitaab, qalam, baab, kursi, Haqeeba."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Someone asks \"maa ismuk?\" What do you say?",
+     "choices": [
+      {
+       "t": "ismi … (my name is…)",
+       "ok": true,
+       "why": "ismi means \"my name is\"."
+      },
+      {
+       "t": "shukran",
+       "why": "That means thank you."
+      },
+      {
+       "t": "na'am",
+       "why": "That means yes."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is a \"qalam\"?",
+     "choices": [
+      {
+       "t": "✏️ pencil",
+       "ok": true,
+       "why": "qalam is a pen or pencil."
+      },
+      {
+       "t": "📖 book",
+       "why": "Book is kitaab."
+      },
+      {
+       "t": "🪑 chair",
+       "why": "Chair is kursi."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is a \"kursi\"?",
+     "choices": [
+      {
+       "t": "🪑 chair",
+       "ok": true,
+       "why": "kursi is a chair."
+      },
+      {
+       "t": "🚪 door",
+       "why": "Door is baab."
+      },
+      {
+       "t": "🎒 bag",
+       "why": "Bag is Haqeeba."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Label the room",
+    "time": "15 min",
+    "materials": [
+     "Sticky notes"
+    ],
+    "steps": [
+     "Write kitaab, qalam, baab and kursi on sticky notes with your grown-up.",
+     "Stick them on the right things.",
+     "Say each word when you walk past today."
+    ]
+   },
+   "remember": "maa ismuk? = What is your name? ismi… = My name is…"
+  },
+  {
+   "id": "arabic-1-26",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Counting 1 to 5",
+   "goal": "I can count from 1 to 5 in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics KG – number words 1–10 and Arabic-Indic digits ١–١٠",
+    "uk": "Languages – numbers in another language",
+    "us": "ACTFL Novice Low – numbers 1–10",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 1 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "Let's count camels! واحد waaHid, اثنان ithnaan, ثلاثة thalaatha, أربعة arba'a, خمسة khamsa."
+    ],
+    [
+     "buddy",
+     "I have khamsa fingers on one hand!"
+    ],
+    [
+     "jamal",
+     "Yes! Five is khamsa. 🖐️"
+    ]
+   ],
+   "scene": "🐪🐪🐪🖐️",
+   "activity": {
+    "type": "match",
+    "say": "Match each number word to the right number of camels.",
+    "pairs": [
+     [
+      "واحد (waaHid)",
+      "🐪"
+     ],
+     [
+      "اثنان (ithnaan)",
+      "🐪🐪"
+     ],
+     [
+      "ثلاثة (thalaatha)",
+      "🐪🐪🐪"
+     ],
+     [
+      "أربعة (arba'a)",
+      "🐪🐪🐪🐪"
+     ],
+     [
+      "خمسة (khamsa)",
+      "🐪🐪🐪🐪🐪"
+     ]
+    ],
+    "explain": "waaHid 1, ithnaan 2, thalaatha 3, arba'a 4, khamsa 5."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say 3?",
+     "choices": [
+      {
+       "t": "ثلاثة (thalaatha)",
+       "ok": true,
+       "why": "Three!"
+      },
+      {
+       "t": "اثنان (ithnaan)",
+       "why": "That is 2."
+      },
+      {
+       "t": "خمسة (khamsa)",
+       "why": "That is 5."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "khamsa means which number?",
+     "answer": 5,
+     "explain": "خمسة khamsa = 5."
+    },
+    {
+     "type": "order",
+     "q": "Put the numbers in order, smallest first.",
+     "items": [
+      "واحد (waaHid)",
+      "اثنان (ithnaan)",
+      "ثلاثة (thalaatha)",
+      "أربعة (arba'a)",
+      "خمسة (khamsa)"
+     ],
+     "explain": "1 waaHid, 2 ithnaan, 3 thalaatha, 4 arba'a, 5 khamsa."
+    }
+   ],
+   "home": {
+    "title": "Count the stairs",
+    "time": "5 min",
+    "materials": [
+     "Stairs or steps"
+    ],
+    "steps": [
+     "Count each step in Arabic as you climb.",
+     "Count your fingers in Arabic.",
+     "Count 5 toys in Arabic."
+    ]
+   },
+   "remember": "waaHid, ithnaan, thalaatha, arba'a, khamsa: 1 to 5."
+  },
+  {
+   "id": "arabic-1-27",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Counting 6 to 10",
+   "goal": "I can count from 6 to 10 in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics KG – number words 1–10 and Arabic-Indic digits ١–١٠",
+    "uk": "Languages – numbers in another language",
+    "us": "ACTFL Novice Low – numbers 1–10",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 1 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "Now the big numbers! ستة sitta, سبعة sab'a, ثمانية thamaaniya, تسعة tis'a, عشرة ashara."
+    ],
+    [
+     "buddy",
+     "Ashara is all my fingers! 🙌"
+    ]
+   ],
+   "scene": "🐪🔟🙌",
+   "activity": {
+    "type": "match",
+    "say": "Match each number word to its number.",
+    "pairs": [
+     [
+      "ستة (sitta)",
+      "6"
+     ],
+     [
+      "سبعة (sab'a)",
+      "7"
+     ],
+     [
+      "ثمانية (thamaaniya)",
+      "8"
+     ],
+     [
+      "تسعة (tis'a)",
+      "9"
+     ],
+     [
+      "عشرة (ashara)",
+      "10"
+     ]
+    ],
+    "explain": "sitta 6, sab'a 7, thamaaniya 8, tis'a 9, ashara 10."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say 10?",
+     "choices": [
+      {
+       "t": "عشرة (ashara)",
+       "ok": true,
+       "why": "Ten!"
+      },
+      {
+       "t": "تسعة (tis'a)",
+       "why": "That is 9."
+      },
+      {
+       "t": "ستة (sitta)",
+       "why": "That is 6."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "sab'a means which number?",
+     "answer": 7,
+     "explain": "سبعة sab'a = 7."
+    },
+    {
+     "type": "order",
+     "q": "Put in order, smallest first.",
+     "items": [
+      "ستة (sitta)",
+      "سبعة (sab'a)",
+      "ثمانية (thamaaniya)",
+      "تسعة (tis'a)",
+      "عشرة (ashara)"
+     ],
+     "explain": "sitta, sab'a, thamaaniya, tis'a, ashara."
+    },
+    {
+     "type": "number",
+     "q": "khamsa + khamsa = ?",
+     "answer": 10,
+     "explain": "5 + 5 = 10, ashara!"
+    }
+   ],
+   "home": {
+    "title": "Jumping count",
+    "time": "5 min",
+    "materials": [
+     "Some space"
+    ],
+    "steps": [
+     "Do 10 jumps, counting in Arabic.",
+     "Count down from ashara to waaHid, then shout \"Yalla!\"",
+     "Count 10 grapes or raisins at snack time in Arabic."
+    ]
+   },
+   "remember": "sitta, sab'a, thamaaniya, tis'a, ashara: 6 to 10."
+  },
+  {
+   "id": "arabic-1-28",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Arabic digits ١ ٢ ٣",
+   "goal": "I can read the digits used in Arabic writing: ١ ٢ ٣ ٤ ٥.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics KG – number words 1–10 and Arabic-Indic digits ١–١٠",
+    "uk": "Languages – numbers in another language",
+    "us": "ACTFL Novice Low – numbers 1–10",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 1 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "In the UAE you can see numbers written two ways: 1 2 3 and ١ ٢ ٣."
+    ],
+    [
+     "jamal",
+     "Look at car number plates, money and clocks!"
+    ],
+    [
+     "buddy",
+     "٥ looks like a little circle!"
+    ],
+    [
+     "jamal",
+     "Yes, ٥ is 5. And ٠ is a tiny dot for zero."
+    ]
+   ],
+   "scene": "🐪🔢🚗",
+   "activity": {
+    "type": "match",
+    "say": "Match each Arabic digit to its number.",
+    "pairs": [
+     [
+      "١",
+      "1"
+     ],
+     [
+      "٢",
+      "2"
+     ],
+     [
+      "٣",
+      "3"
+     ],
+     [
+      "٤",
+      "4"
+     ],
+     [
+      "٥",
+      "5"
+     ]
+    ],
+    "explain": "١ 1, ٢ 2, ٣ 3, ٤ 4, ٥ 5."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which digit is 3?",
+     "choices": [
+      {
+       "t": "٣",
+       "ok": true,
+       "why": "٣ is 3."
+      },
+      {
+       "t": "٢",
+       "why": "٢ is 2."
+      },
+      {
+       "t": "٤",
+       "why": "٤ is 4."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "What number is ٥?",
+     "answer": 5,
+     "explain": "٥ is 5."
+    },
+    {
+     "type": "choice",
+     "q": "What does ٠ mean?",
+     "choices": [
+      {
+       "t": "0 zero",
+       "ok": true,
+       "why": "٠ is zero."
+      },
+      {
+       "t": "5 five",
+       "why": "Five is ٥."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Digit spotting",
+    "time": "15 min",
+    "materials": [
+     "A coin, note or receipt (UAE dirham notes show both!)"
+    ],
+    "steps": [
+     "Look at a dirham note with your grown-up.",
+     "Find the Arabic digits.",
+     "Read them out in Arabic: khamsa, ashara…"
+    ]
+   },
+   "remember": "١ ٢ ٣ ٤ ٥ are 1 2 3 4 5. ٠ is zero."
+  },
+  {
+   "id": "arabic-1-29",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Arabic digits ٦ to ١٠",
+   "goal": "I can read ٦ ٧ ٨ ٩ ١٠.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics KG – number words 1–10 and Arabic-Indic digits ١–١٠",
+    "uk": "Languages – numbers in another language",
+    "us": "ACTFL Novice Low – numbers 1–10",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 1 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "More digits! ٦ is 6, ٧ is 7 (like a V), ٨ is 8 (like an upside-down V)."
+    ],
+    [
+     "jamal",
+     "٩ is 9, and ١٠ is 10: one and zero."
+    ],
+    [
+     "buddy",
+     "٧ and ٨ are like mirror pictures!"
+    ]
+   ],
+   "scene": "🐪✌️🔢",
+   "activity": {
+    "type": "match",
+    "say": "Match each digit to its number word.",
+    "pairs": [
+     [
+      "٦",
+      "ستة sitta"
+     ],
+     [
+      "٧",
+      "سبعة sab'a"
+     ],
+     [
+      "٨",
+      "ثمانية thamaaniya"
+     ],
+     [
+      "٩",
+      "تسعة tis'a"
+     ],
+     [
+      "١٠",
+      "عشرة ashara"
+     ]
+    ],
+    "explain": "٦ sitta, ٧ sab'a, ٨ thamaaniya, ٩ tis'a, ١٠ ashara."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which digit looks like a V?",
+     "choices": [
+      {
+       "t": "٧",
+       "ok": true,
+       "why": "٧ is 7."
+      },
+      {
+       "t": "٨",
+       "why": "٨ is 8, upside down."
+      },
+      {
+       "t": "٦",
+       "why": "٦ is 6."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "What number is ٨?",
+     "answer": 8,
+     "explain": "٨ is 8.",
+     "traps": {
+      "7": "٧ (V shape) is 7. ٨ (upside-down V) is 8."
+     }
+    },
+    {
+     "type": "number",
+     "q": "What number is ٩ + ١?",
+     "answer": 10,
+     "explain": "9 + 1 = 10, ١٠."
+    }
+   ],
+   "home": {
+    "title": "Clock check",
+    "time": "5 min",
+    "materials": [
+     "A clock or phone set to Arabic, with a grown-up"
+    ],
+    "steps": [
+     "Find a clock or phone showing Arabic digits.",
+     "Read the time digits.",
+     "Write your age in Arabic digits."
+    ]
+   },
+   "remember": "٦ ٧ ٨ ٩ ١٠ are 6, 7, 8, 9, 10."
+  },
+  {
+   "id": "arabic-1-30",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Camel market count",
+   "goal": "I can count and match things using Arabic numbers.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics KG – number words 1–10 and Arabic-Indic digits ١–١٠",
+    "uk": "Languages – numbers in another language",
+    "us": "ACTFL Novice Low – numbers 1–10",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 1 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "Welcome to the camel market! Let's count everything in Arabic."
+    ],
+    [
+     "buddy",
+     "How many dates? How many camels?"
+    ],
+    [
+     "jamal",
+     "Use number words and digits together."
+    ]
+   ],
+   "scene": "🐪🌴🏜️",
+   "activity": {
+    "type": "order",
+    "say": "Put the digits in order from smallest to biggest.",
+    "items": [
+     "١",
+     "٣",
+     "٤",
+     "٦",
+     "٨",
+     "١٠"
+    ],
+    "explain": "١ ٣ ٤ ٦ ٨ ١٠: 1, 3, 4, 6, 8, 10."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "Count the dates: 🌴🌴🌴🌴🌴🌴. Type the number.",
+     "answer": 6,
+     "explain": "sitta: 6."
+    },
+    {
+     "type": "choice",
+     "q": "Which says the same as 4?",
+     "choices": [
+      {
+       "t": "٤ arba'a",
+       "ok": true,
+       "why": "Both mean 4."
+      },
+      {
+       "t": "٦ sitta",
+       "why": "That is 6."
+      },
+      {
+       "t": "٢ ithnaan",
+       "why": "That is 2."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "thalaatha camels and ithnaan camels. How many?",
+     "answer": 5,
+     "explain": "3 + 2 = 5, khamsa."
+    },
+    {
+     "type": "match",
+     "q": "Match digits and words.",
+     "pairs": [
+      [
+       "٣",
+       "thalaatha"
+      ],
+      [
+       "٧",
+       "sab'a"
+      ],
+      [
+       "٩",
+       "tis'a"
+      ],
+      [
+       "٢",
+       "ithnaan"
+      ]
+     ],
+     "explain": "٣ 3, ٧ 7, ٩ 9, ٢ 2."
+    }
+   ],
+   "home": {
+    "title": "Shop game",
+    "time": "15 min",
+    "materials": [
+     "Toys",
+     "Paper price tags"
+    ],
+    "steps": [
+     "Make price tags with Arabic digits (١ to ١٠).",
+     "Play shop: say the price in Arabic.",
+     "Pay with buttons or paper coins."
+    ]
+   },
+   "remember": "I can count to ten in Arabic words and digits."
+  }
+ ]
+}

@@ -1,0 +1,4648 @@
+{
+ "module": "english",
+ "band": 1,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Sounds all around",
+   "skill": "phonics"
+  },
+  {
+   "id": "u2",
+   "title": "Letters and their sounds",
+   "skill": "phonics"
+  },
+  {
+   "id": "u3",
+   "title": "Blending and reading words",
+   "skill": "reading"
+  },
+  {
+   "id": "u4",
+   "title": "Stories and understanding",
+   "skill": "comprehension"
+  },
+  {
+   "id": "u5",
+   "title": "Words and sentences",
+   "skill": "grammar"
+  },
+  {
+   "id": "u6",
+   "title": "My first writing",
+   "skill": "writing"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "english-1-01",
+   "unit": "u1",
+   "skill": "phonics",
+   "title": "Rhyme time",
+   "goal": "I can hear words that rhyme, like cat and hat.",
+   "tags": {
+    "uae": "MoE KG English – phonemic awareness: rhyme, syllables, first sounds, oral blending",
+    "uk": "Reception phonics (DfE-validated SSP), phase 1–2: hear rhyme, syllables and sounds",
+    "us": "CCSS RF.K.2 – phonological awareness (rhyme, syllables, onset, blending)",
+    "cbse": "Balvatika – NCF-FS literacy: sound play and rhymes",
+    "ib": "PYP Early Years – oral language: phonological awareness"
+   },
+   "story": [
+    [
+     "inky",
+     "Hello, I'm Inky! I love words, and I have eight arms to hold books."
+    ],
+    [
+     "buddy",
+     "Inky, why does cat sound like hat?"
+    ],
+    [
+     "inky",
+     "They rhyme! The ends sound the same: c-at, h-at. Let's be rhyme detectives."
+    ]
+   ],
+   "scene": "🐙📚🐱🎩",
+   "activity": {
+    "type": "match",
+    "say": "Match each picture to the word that rhymes with it.",
+    "pairs": [
+     [
+      "🐱 cat",
+      "🎩 hat"
+     ],
+     [
+      "🐝 bee",
+      "🌳 tree"
+     ],
+     [
+      "🦊 fox",
+      "📦 box"
+     ],
+     [
+      "🐌 snail",
+      "🐳 whale"
+     ],
+     [
+      "☀️ sun",
+      "🏃 run"
+     ]
+    ],
+    "explain": "Rhyming words end with the same sound: cat, hat; bee, tree; fox, box."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which word rhymes with cat?",
+     "choices": [
+      {
+       "t": "🎩 hat",
+       "ok": true,
+       "why": "Yes! c-at, h-at."
+      },
+      {
+       "t": "🐶 dog",
+       "why": "Dog ends with -og, not -at."
+      },
+      {
+       "t": "☀️ sun",
+       "why": "Sun ends with -un."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word rhymes with bee?",
+     "choices": [
+      {
+       "t": "🌳 tree",
+       "ok": true,
+       "why": "Bee, tree: both end with -ee."
+      },
+      {
+       "t": "🐝 buzz",
+       "why": "Buzz ends with -uzz."
+      },
+      {
+       "t": "🍯 honey",
+       "why": "Honey ends differently."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Do pig and wig rhyme?",
+     "choices": [
+      {
+       "t": "👍 Yes",
+       "ok": true,
+       "why": "p-ig, w-ig. Same ending!"
+      },
+      {
+       "t": "👎 No",
+       "why": "Listen again: p-ig, w-ig. They end the same."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which one does NOT rhyme with fox?",
+     "choices": [
+      {
+       "t": "🐟 fish",
+       "ok": true,
+       "why": "Fish does not end with -ox."
+      },
+      {
+       "t": "📦 box",
+       "why": "Box rhymes with fox."
+      },
+      {
+       "t": "🧦 socks",
+       "why": "Socks rhymes with fox."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rhyme bag",
+    "time": "10 min",
+    "materials": [
+     "A bag",
+     "6 small things from home"
+    ],
+    "steps": [
+     "Put things in a bag: a sock, a spoon, a key, a cup…",
+     "Pull one out and say its name.",
+     "Your grown-up says a word. Does it rhyme? Sock… rock!",
+     "Make up a silly rhyme: \"A pup in a cup!\""
+    ]
+   },
+   "remember": "Rhyming words have the same ending sound: cat, hat, mat."
+  },
+  {
+   "id": "english-1-02",
+   "unit": "u1",
+   "skill": "phonics",
+   "title": "Clap the beats",
+   "goal": "I can clap the syllables (beats) in a word.",
+   "tags": {
+    "uae": "MoE KG English – phonemic awareness: rhyme, syllables, first sounds, oral blending",
+    "uk": "Reception phonics (DfE-validated SSP), phase 1–2: hear rhyme, syllables and sounds",
+    "us": "CCSS RF.K.2 – phonological awareness (rhyme, syllables, onset, blending)",
+    "cbse": "Balvatika – NCF-FS literacy: sound play and rhymes",
+    "ib": "PYP Early Years – oral language: phonological awareness"
+   },
+   "story": [
+    [
+     "inky",
+     "Listen to my name: In-ky. Two claps!"
+    ],
+    [
+     "buddy",
+     "My name is {buddy}. How many claps is that?"
+    ],
+    [
+     "inky",
+     "Every word has beats called syllables. Clap and count them."
+    ]
+   ],
+   "scene": "🐙👏🥁",
+   "activity": {
+    "type": "sort",
+    "say": "Clap each word. Does it have one beat or two beats?",
+    "bins": [
+     {
+      "name": "One clap",
+      "em": "👏"
+     },
+     {
+      "name": "Two claps",
+      "em": "👏👏"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐱 cat",
+      "bin": 0,
+      "why": "cat: one beat."
+     },
+     {
+      "t": "🐶 dog",
+      "bin": 0,
+      "why": "dog: one beat."
+     },
+     {
+      "t": "☀️ sun",
+      "bin": 0,
+      "why": "sun: one beat."
+     },
+     {
+      "t": "🐵 mon-key",
+      "bin": 1,
+      "why": "mon-key: two beats."
+     },
+     {
+      "t": "🐯 ti-ger",
+      "bin": 1,
+      "why": "ti-ger: two beats."
+     },
+     {
+      "t": "🍋 le-mon",
+      "bin": 1,
+      "why": "le-mon: two beats."
+     },
+     {
+      "t": "🐄 cow",
+      "bin": 0,
+      "why": "cow: one beat."
+     },
+     {
+      "t": "🐼 pan-da",
+      "bin": 1,
+      "why": "pan-da: two beats."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many claps in \"ba-na-na\"? 🍌",
+     "answer": 3,
+     "explain": "ba-na-na: three beats.",
+     "traps": {
+      "2": "Clap slowly: ba (1) na (2) na (3)."
+     }
+    },
+    {
+     "type": "number",
+     "q": "How many claps in \"fish\"? 🐟",
+     "answer": 1,
+     "explain": "fish has just one beat."
+    },
+    {
+     "type": "choice",
+     "q": "Which word has two beats?",
+     "choices": [
+      {
+       "t": "🐰 rab-bit",
+       "ok": true,
+       "why": "rab-bit: two claps."
+      },
+      {
+       "t": "🐝 bee",
+       "why": "bee is one clap."
+      },
+      {
+       "t": "🦆 duck",
+       "why": "duck is one clap."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many claps in \"el-e-phant\"? 🐘",
+     "answer": 3,
+     "explain": "el-e-phant: three beats."
+    }
+   ],
+   "home": {
+    "title": "Name claps",
+    "time": "5 min",
+    "materials": [
+     "Your family"
+    ],
+    "steps": [
+     "Clap your own name.",
+     "Clap the names of everyone in your family.",
+     "Who has the most claps?",
+     "Clap the names of 3 foods at dinner."
+    ]
+   },
+   "remember": "Words have beats called syllables. I can clap them."
+  },
+  {
+   "id": "english-1-03",
+   "unit": "u1",
+   "skill": "phonics",
+   "title": "First sounds",
+   "goal": "I can hear the first sound in a word.",
+   "tags": {
+    "uae": "MoE KG English – phonemic awareness: rhyme, syllables, first sounds, oral blending",
+    "uk": "Reception phonics (DfE-validated SSP), phase 1–2: hear rhyme, syllables and sounds",
+    "us": "CCSS RF.K.2 – phonological awareness (rhyme, syllables, onset, blending)",
+    "cbse": "Balvatika – NCF-FS literacy: sound play and rhymes",
+    "ib": "PYP Early Years – oral language: phonological awareness"
+   },
+   "story": [
+    [
+     "inky",
+     "I spy with my little eye something beginning with sss…"
+    ],
+    [
+     "buddy",
+     "A snake! Sss-snake!"
+    ],
+    [
+     "inky",
+     "Yes! The first sound helps us read and spell. Listen to the start of each word."
+    ]
+   ],
+   "scene": "🐙🔍🐍",
+   "activity": {
+    "type": "sort",
+    "say": "Say each word. Does it start with s or m?",
+    "bins": [
+     {
+      "name": "s",
+      "em": "🐍"
+     },
+     {
+      "name": "m",
+      "em": "🐒"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐍 snake",
+      "bin": 0,
+      "why": "sss-snake starts with s."
+     },
+     {
+      "t": "☀️ sun",
+      "bin": 0,
+      "why": "sss-sun starts with s."
+     },
+     {
+      "t": "🧦 sock",
+      "bin": 0,
+      "why": "sss-sock starts with s."
+     },
+     {
+      "t": "🐒 monkey",
+      "bin": 1,
+      "why": "mmm-monkey starts with m."
+     },
+     {
+      "t": "🌙 moon",
+      "bin": 1,
+      "why": "mmm-moon starts with m."
+     },
+     {
+      "t": "🥭 mango",
+      "bin": 1,
+      "why": "mmm-mango starts with m."
+     },
+     {
+      "t": "⭐ star",
+      "bin": 0,
+      "why": "sss-star starts with s."
+     },
+     {
+      "t": "🗺️ map",
+      "bin": 1,
+      "why": "mmm-map starts with m."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which starts with the same sound as sun?",
+     "choices": [
+      {
+       "t": "🧦 sock",
+       "ok": true,
+       "why": "s-ock, s-un: both start with s."
+      },
+      {
+       "t": "🌙 moon",
+       "why": "moon starts with m."
+      },
+      {
+       "t": "🐟 fish",
+       "why": "fish starts with f."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is the first sound in dog?",
+     "choices": [
+      {
+       "t": "d",
+       "ok": true,
+       "why": "d-og."
+      },
+      {
+       "t": "o",
+       "why": "o is in the middle."
+      },
+      {
+       "t": "g",
+       "why": "g is the last sound."
+      }
+     ],
+     "pic": "🐶"
+    },
+    {
+     "type": "choice",
+     "q": "Which picture starts with b?",
+     "choices": [
+      {
+       "t": "⚽ ball",
+       "ok": true,
+       "why": "b-all."
+      },
+      {
+       "t": "🐱 cat",
+       "why": "cat starts with c."
+      },
+      {
+       "t": "🍎 apple",
+       "why": "apple starts with a."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Do pen and pig start with the same sound?",
+     "choices": [
+      {
+       "t": "👍 Yes",
+       "ok": true,
+       "why": "p-en, p-ig: both start with p."
+      },
+      {
+       "t": "👎 No",
+       "why": "Listen: p-en, p-ig. Same first sound."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "I spy sounds",
+    "time": "10 min",
+    "materials": [
+     "A room full of things"
+    ],
+    "steps": [
+     "Play I spy using sounds: \"I spy something beginning with t.\"",
+     "Take turns.",
+     "Find 3 things that start with your name's first sound."
+    ]
+   },
+   "remember": "The first sound is the start of a word: s-un, m-oon."
+  },
+  {
+   "id": "english-1-04",
+   "unit": "u1",
+   "skill": "phonics",
+   "title": "Robot talk",
+   "goal": "I can blend sounds to make a word: c-a-t, cat!",
+   "tags": {
+    "uae": "MoE KG English – phonemic awareness: rhyme, syllables, first sounds, oral blending",
+    "uk": "Reception phonics (DfE-validated SSP), phase 1–2: hear rhyme, syllables and sounds",
+    "us": "CCSS RF.K.2 – phonological awareness (rhyme, syllables, onset, blending)",
+    "cbse": "Balvatika – NCF-FS literacy: sound play and rhymes",
+    "ib": "PYP Early Years – oral language: phonological awareness"
+   },
+   "story": [
+    [
+     "buddy",
+     "Beep! I am a ro-bot. I talk in s-ou-n-d-s."
+    ],
+    [
+     "inky",
+     "Robots say words in pieces. We push the pieces together. That is called blending."
+    ],
+    [
+     "inky",
+     "p-i-g… pig! Let's help {buddy} the robot."
+    ]
+   ],
+   "scene": "🐙🤖🔊",
+   "activity": {
+    "type": "match",
+    "say": "Robot says the sounds. Which word is it?",
+    "pairs": [
+     [
+      "c-a-t",
+      "🐱 cat"
+     ],
+     [
+      "d-o-g",
+      "🐶 dog"
+     ],
+     [
+      "s-u-n",
+      "☀️ sun"
+     ],
+     [
+      "p-i-g",
+      "🐷 pig"
+     ],
+     [
+      "h-a-t",
+      "🎩 hat"
+     ]
+    ],
+    "explain": "Push the sounds together quickly and you hear the word!"
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Robot says b-u-s. What is it?",
+     "choices": [
+      {
+       "t": "🚌 bus",
+       "ok": true,
+       "why": "b-u-s, bus!"
+      },
+      {
+       "t": "🛏️ bed",
+       "why": "bed is b-e-d."
+      },
+      {
+       "t": "🦇 bat",
+       "why": "bat is b-a-t."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Robot says f-o-x. What is it?",
+     "choices": [
+      {
+       "t": "🦊 fox",
+       "ok": true,
+       "why": "f-o-x, fox!"
+      },
+      {
+       "t": "🐟 fish",
+       "why": "fish is f-i-sh."
+      },
+      {
+       "t": "🐸 frog",
+       "why": "frog is f-r-o-g."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Robot says h-e-n. What is it?",
+     "choices": [
+      {
+       "t": "🐔 hen",
+       "ok": true,
+       "why": "h-e-n, hen!"
+      },
+      {
+       "t": "🎩 hat",
+       "why": "hat is h-a-t."
+      },
+      {
+       "t": "🐴 horse",
+       "why": "horse has more sounds."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Robot says m-a-p. What is it?",
+     "choices": [
+      {
+       "t": "🗺️ map",
+       "ok": true,
+       "why": "m-a-p, map!"
+      },
+      {
+       "t": "🧹 mop",
+       "why": "mop is m-o-p."
+      },
+      {
+       "t": "🥭 mango",
+       "why": "mango is longer."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Robot game",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Say a short word in robot talk: \"Get your c-oa-t.\"",
+     "Your child blends it and does the action.",
+     "Swap: your child is the robot!",
+     "Try body words: h-ea-d, l-e-g, n-o-se."
+    ]
+   },
+   "remember": "Push the sounds together to read a word: c-a-t, cat."
+  },
+  {
+   "id": "english-1-05",
+   "unit": "u1",
+   "skill": "phonics",
+   "title": "Sound walk",
+   "goal": "I can listen closely and talk about sounds I hear.",
+   "tags": {
+    "uae": "MoE KG English – phonemic awareness: rhyme, syllables, first sounds, oral blending",
+    "uk": "Reception phonics (DfE-validated SSP), phase 1–2: hear rhyme, syllables and sounds",
+    "us": "CCSS RF.K.2 – phonological awareness (rhyme, syllables, onset, blending)",
+    "cbse": "Balvatika – NCF-FS literacy: sound play and rhymes",
+    "ib": "PYP Early Years – oral language: phonological awareness"
+   },
+   "story": [
+    [
+     "inky",
+     "Shh! Close your eyes and listen. What can you hear?"
+    ],
+    [
+     "buddy",
+     "A bird… a car… my tummy!"
+    ],
+    [
+     "inky",
+     "Good listeners hear lots. Listening is the first step to reading."
+    ]
+   ],
+   "scene": "🐙👂🐦",
+   "activity": {
+    "type": "sort",
+    "say": "Where would you hear each sound?",
+    "bins": [
+     {
+      "name": "At home",
+      "em": "🏠"
+     },
+     {
+      "name": "Outside",
+      "em": "🌳"
+     }
+    ],
+    "items": [
+     {
+      "t": "🚿 the shower",
+      "bin": 0,
+      "why": "Showers are at home."
+     },
+     {
+      "t": "🍳 frying pan sizzle",
+      "bin": 0,
+      "why": "Cooking sounds come from the kitchen."
+     },
+     {
+      "t": "📺 the TV",
+      "bin": 0,
+      "why": "TVs are at home."
+     },
+     {
+      "t": "🐦 birds singing",
+      "bin": 1,
+      "why": "Birds sing outside in the trees."
+     },
+     {
+      "t": "🚗 cars",
+      "bin": 1,
+      "why": "Cars drive on the road outside."
+     },
+     {
+      "t": "🌊 waves",
+      "bin": 1,
+      "why": "Waves are at the beach."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a LOUD sound?",
+     "choices": [
+      {
+       "t": "🚒 fire engine",
+       "ok": true,
+       "why": "Nee-naw! Very loud."
+      },
+      {
+       "t": "🐁 a mouse",
+       "why": "Mice are quiet."
+      },
+      {
+       "t": "🍃 a leaf falling",
+       "why": "Leaves are very quiet."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a QUIET sound?",
+     "choices": [
+      {
+       "t": "🤫 a whisper",
+       "ok": true,
+       "why": "A whisper is soft and quiet."
+      },
+      {
+       "t": "🥁 a drum",
+       "why": "Drums are loud."
+      },
+      {
+       "t": "📢 shouting",
+       "why": "Shouting is loud."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What makes this sound: \"moo\"?",
+     "choices": [
+      {
+       "t": "🐄 a cow",
+       "ok": true,
+       "why": "Cows say moo."
+      },
+      {
+       "t": "🐑 a sheep",
+       "why": "Sheep say baa."
+      },
+      {
+       "t": "🦆 a duck",
+       "why": "Ducks say quack."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put these from quietest to loudest.",
+     "items": [
+      "🤫 whisper",
+      "🗣️ talking",
+      "📢 shouting"
+     ],
+     "explain": "A whisper is quietest, shouting is loudest."
+    }
+   ],
+   "home": {
+    "title": "Sound walk",
+    "time": "15 min",
+    "materials": [
+     "Shoes for a short walk"
+    ],
+    "steps": [
+     "Go for a short walk or sit by a window.",
+     "Stop three times and listen for 10 seconds.",
+     "Name every sound you heard.",
+     "Which was loudest? Which was quietest?"
+    ]
+   },
+   "remember": "Good readers are good listeners. I listen closely."
+  },
+  {
+   "id": "english-1-06",
+   "unit": "u2",
+   "skill": "phonics",
+   "title": "s, a, t, p",
+   "goal": "I can match the sounds s, a, t, p to their letters.",
+   "tags": {
+    "uae": "MoE KG English phonics – the sound of every single letter",
+    "uk": "Reception phonics – grapheme-phoneme correspondences for single letters",
+    "us": "CCSS RF.K.3a – one-to-one letter-sound correspondences",
+    "cbse": "Balvatika / Class 1 – letter sounds (NIPUN Bharat literacy goals)",
+    "ib": "PYP Phase 1 – reading: letter-sound relationships"
+   },
+   "story": [
+    [
+     "inky",
+     "These four letters are super friends: s, a, t and p."
+    ],
+    [
+     "buddy",
+     "With just those I can make… sat! pat! tap!"
+    ],
+    [
+     "inky",
+     "Yes! Let's learn their sounds. s like a snake hiss, a like an ant, t like a tick-tock, p like popping."
+    ]
+   ],
+   "scene": "🐙🐍🐜🐯🐷",
+   "activity": {
+    "type": "sort",
+    "say": "Which letter does each word start with?",
+    "bins": [
+     {
+      "name": "s",
+      "em": "🐍"
+     },
+     {
+      "name": "a",
+      "em": "🐜"
+     },
+     {
+      "name": "t",
+      "em": "🐯"
+     },
+     {
+      "name": "p",
+      "em": "🐷"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐍 snake",
+      "bin": 0,
+      "why": "snake starts with s."
+     },
+     {
+      "t": "🧦 sock",
+      "bin": 0,
+      "why": "sock starts with s."
+     },
+     {
+      "t": "🐜 ant",
+      "bin": 1,
+      "why": "ant starts with a."
+     },
+     {
+      "t": "🍎 apple",
+      "bin": 1,
+      "why": "apple starts with a."
+     },
+     {
+      "t": "🐯 tiger",
+      "bin": 2,
+      "why": "tiger starts with t."
+     },
+     {
+      "t": "⛺ tent",
+      "bin": 2,
+      "why": "tent starts with t."
+     },
+     {
+      "t": "🐷 pig",
+      "bin": 3,
+      "why": "pig starts with p."
+     },
+     {
+      "t": "🍕 pizza",
+      "bin": 3,
+      "why": "pizza starts with p."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter makes the first sound in snake?",
+     "choices": [
+      {
+       "t": "s",
+       "ok": true,
+       "why": "sss-snake."
+      },
+      {
+       "t": "a",
+       "why": "a is the first sound in ant."
+      },
+      {
+       "t": "p",
+       "why": "p is the first sound in pig."
+      }
+     ],
+     "pic": "🐍"
+    },
+    {
+     "type": "choice",
+     "q": "Read this word: sat. Which picture?",
+     "choices": [
+      {
+       "t": "🪑 someone sat on a chair",
+       "ok": true,
+       "why": "s-a-t, sat!"
+      },
+      {
+       "t": "🐷 a pig",
+       "why": "pig is p-i-g."
+      },
+      {
+       "t": "⛺ a tent",
+       "why": "tent is t-e-n-t."
+      }
+     ],
+     "pic": "sat"
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with t?",
+     "choices": [
+      {
+       "t": "🐯 tiger",
+       "ok": true,
+       "why": "t-iger."
+      },
+      {
+       "t": "🐷 pig",
+       "why": "pig starts with p."
+      },
+      {
+       "t": "🐜 ant",
+       "why": "ant starts with a."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: tap. Which picture?",
+     "choices": [
+      {
+       "t": "🚰 a tap",
+       "ok": true,
+       "why": "t-a-p, tap!"
+      },
+      {
+       "t": "🐍 a snake",
+       "why": "snake starts with s."
+      },
+      {
+       "t": "🍕 pizza",
+       "why": "pizza starts with p."
+      }
+     ],
+     "pic": "tap"
+    }
+   ],
+   "home": {
+    "title": "Letter hunt",
+    "time": "10 min",
+    "materials": [
+     "Paper and crayon",
+     "Old magazine (optional)"
+    ],
+    "steps": [
+     "Write big letters: s a t p.",
+     "Find something at home that starts with each sound.",
+     "Trace each letter with your finger while saying its sound.",
+     "Make words with the letters: sat, pat, tap, at."
+    ]
+   },
+   "remember": "s, a, t, p are my first four letters. I can read sat and tap!"
+  },
+  {
+   "id": "english-1-07",
+   "unit": "u2",
+   "skill": "phonics",
+   "title": "i, n, m, d",
+   "goal": "I can match the sounds i, n, m, d to their letters.",
+   "tags": {
+    "uae": "MoE KG English phonics – the sound of every single letter",
+    "uk": "Reception phonics – grapheme-phoneme correspondences for single letters",
+    "us": "CCSS RF.K.3a – one-to-one letter-sound correspondences",
+    "cbse": "Balvatika / Class 1 – letter sounds (NIPUN Bharat literacy goals)",
+    "ib": "PYP Phase 1 – reading: letter-sound relationships"
+   },
+   "story": [
+    [
+     "inky",
+     "Four new letters today: i, n, m, d."
+    ],
+    [
+     "buddy",
+     "Now we can read pin, tin, man and dad!"
+    ],
+    [
+     "inky",
+     "Every new letter opens more words. Let's go!"
+    ]
+   ],
+   "scene": "🐙🐛👃🐒🐶",
+   "activity": {
+    "type": "sort",
+    "say": "Which letter does each word start with?",
+    "bins": [
+     {
+      "name": "i",
+      "em": "🐛"
+     },
+     {
+      "name": "n",
+      "em": "👃"
+     },
+     {
+      "name": "m",
+      "em": "🐒"
+     },
+     {
+      "name": "d",
+      "em": "🐶"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐛 insect",
+      "bin": 0,
+      "why": "insect starts with i."
+     },
+     {
+      "t": "🦎 iguana",
+      "bin": 0,
+      "why": "iguana starts with i."
+     },
+     {
+      "t": "👃 nose",
+      "bin": 1,
+      "why": "nose starts with n."
+     },
+     {
+      "t": "🥅 net",
+      "bin": 1,
+      "why": "net starts with n."
+     },
+     {
+      "t": "🐒 monkey",
+      "bin": 2,
+      "why": "monkey starts with m."
+     },
+     {
+      "t": "🌙 moon",
+      "bin": 2,
+      "why": "moon starts with m."
+     },
+     {
+      "t": "🐶 dog",
+      "bin": 3,
+      "why": "dog starts with d."
+     },
+     {
+      "t": "🦆 duck",
+      "bin": 3,
+      "why": "duck starts with d."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter starts monkey?",
+     "choices": [
+      {
+       "t": "m",
+       "ok": true,
+       "why": "mmm-monkey."
+      },
+      {
+       "t": "n",
+       "why": "n starts nose."
+      },
+      {
+       "t": "d",
+       "why": "d starts dog."
+      }
+     ],
+     "pic": "🐒"
+    },
+    {
+     "type": "choice",
+     "q": "Read: pin. Which picture?",
+     "choices": [
+      {
+       "t": "📌 a pin",
+       "ok": true,
+       "why": "p-i-n, pin!"
+      },
+      {
+       "t": "🥅 a net",
+       "why": "net is n-e-t."
+      },
+      {
+       "t": "🐶 a dog",
+       "why": "dog is d-o-g."
+      }
+     ],
+     "pic": "pin"
+    },
+    {
+     "type": "choice",
+     "q": "Read: dad. Who is it?",
+     "choices": [
+      {
+       "t": "👨 Dad",
+       "ok": true,
+       "why": "d-a-d, Dad!"
+      },
+      {
+       "t": "🐒 a monkey",
+       "why": "monkey starts with m."
+      },
+      {
+       "t": "🌙 the moon",
+       "why": "moon starts with m."
+      }
+     ],
+     "pic": "dad"
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with n?",
+     "choices": [
+      {
+       "t": "👃 nose",
+       "ok": true,
+       "why": "n-ose."
+      },
+      {
+       "t": "🌙 moon",
+       "why": "moon starts with m."
+      },
+      {
+       "t": "🦆 duck",
+       "why": "duck starts with d."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sound basket",
+    "time": "10 min",
+    "materials": [
+     "A basket",
+     "Things from home"
+    ],
+    "steps": [
+     "Find things that start with i, n, m and d.",
+     "Put them in the basket, saying each first sound.",
+     "Write the 4 letters on paper and put each thing next to its letter."
+    ]
+   },
+   "remember": "i, n, m, d: now I can read man, pin and dad."
+  },
+  {
+   "id": "english-1-08",
+   "unit": "u2",
+   "skill": "phonics",
+   "title": "g, o, c, k",
+   "goal": "I can match the sounds g, o, c, k to their letters.",
+   "tags": {
+    "uae": "MoE KG English phonics – the sound of every single letter",
+    "uk": "Reception phonics – grapheme-phoneme correspondences for single letters",
+    "us": "CCSS RF.K.3a – one-to-one letter-sound correspondences",
+    "cbse": "Balvatika / Class 1 – letter sounds (NIPUN Bharat literacy goals)",
+    "ib": "PYP Phase 1 – reading: letter-sound relationships"
+   },
+   "story": [
+    [
+     "inky",
+     "Look, I start with o: o-ctopus!"
+    ],
+    [
+     "buddy",
+     "c and k sound the same! c-at, k-ite."
+    ],
+    [
+     "inky",
+     "Clever! Two letters can make the same sound. Let's practise both."
+    ]
+   ],
+   "scene": "🐙🐐🐱🪁",
+   "activity": {
+    "type": "sort",
+    "say": "Which letter does each word start with?",
+    "bins": [
+     {
+      "name": "g",
+      "em": "🐐"
+     },
+     {
+      "name": "o",
+      "em": "🐙"
+     },
+     {
+      "name": "c",
+      "em": "🐱"
+     },
+     {
+      "name": "k",
+      "em": "🪁"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐐 goat",
+      "bin": 0,
+      "why": "goat starts with g."
+     },
+     {
+      "t": "🎸 guitar",
+      "bin": 0,
+      "why": "guitar starts with g."
+     },
+     {
+      "t": "🐙 octopus",
+      "bin": 1,
+      "why": "octopus starts with o."
+     },
+     {
+      "t": "🦦 otter",
+      "bin": 1,
+      "why": "otter starts with o."
+     },
+     {
+      "t": "🐱 cat",
+      "bin": 2,
+      "why": "cat starts with c."
+     },
+     {
+      "t": "🥕 carrot",
+      "bin": 2,
+      "why": "carrot starts with c."
+     },
+     {
+      "t": "🪁 kite",
+      "bin": 3,
+      "why": "kite starts with k."
+     },
+     {
+      "t": "🔑 key",
+      "bin": 3,
+      "why": "key starts with k."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter starts octopus?",
+     "choices": [
+      {
+       "t": "o",
+       "ok": true,
+       "why": "o-ctopus."
+      },
+      {
+       "t": "c",
+       "why": "c starts cat."
+      },
+      {
+       "t": "g",
+       "why": "g starts goat."
+      }
+     ],
+     "pic": "🐙"
+    },
+    {
+     "type": "choice",
+     "q": "Read: dog. Which picture?",
+     "choices": [
+      {
+       "t": "🐶 dog",
+       "ok": true,
+       "why": "d-o-g, dog!"
+      },
+      {
+       "t": "🐐 goat",
+       "why": "goat is g-oa-t."
+      },
+      {
+       "t": "🐱 cat",
+       "why": "cat is c-a-t."
+      }
+     ],
+     "pic": "dog"
+    },
+    {
+     "type": "choice",
+     "q": "Which two letters can make the same sound?",
+     "choices": [
+      {
+       "t": "c and k",
+       "ok": true,
+       "why": "cat and kite both start with the same sound."
+      },
+      {
+       "t": "g and o",
+       "why": "g and o sound different."
+      },
+      {
+       "t": "m and d",
+       "why": "m and d sound different."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: cot. Which picture?",
+     "choices": [
+      {
+       "t": "🛏️ a baby's cot",
+       "ok": true,
+       "why": "c-o-t, cot!"
+      },
+      {
+       "t": "🐱 a cat",
+       "why": "cat is c-a-t."
+      },
+      {
+       "t": "🪁 a kite",
+       "why": "kite has different sounds."
+      }
+     ],
+     "pic": "cot"
+    }
+   ],
+   "home": {
+    "title": "Kitchen sounds",
+    "time": "10 min",
+    "materials": [
+     "Kitchen things"
+    ],
+    "steps": [
+     "Find a cup, a cooker and a cake tin: c!",
+     "Find something for g, o and k.",
+     "Write one word together: cot, dog or got."
+    ]
+   },
+   "remember": "c and k make the same sound. o is for octopus, like me!"
+  },
+  {
+   "id": "english-1-09",
+   "unit": "u2",
+   "skill": "phonics",
+   "title": "e, u, r, h",
+   "goal": "I can match the sounds e, u, r, h to their letters.",
+   "tags": {
+    "uae": "MoE KG English phonics – the sound of every single letter",
+    "uk": "Reception phonics – grapheme-phoneme correspondences for single letters",
+    "us": "CCSS RF.K.3a – one-to-one letter-sound correspondences",
+    "cbse": "Balvatika / Class 1 – letter sounds (NIPUN Bharat literacy goals)",
+    "ib": "PYP Phase 1 – reading: letter-sound relationships"
+   },
+   "story": [
+    [
+     "inky",
+     "Four more: e, u, r and h."
+    ],
+    [
+     "buddy",
+     "h sounds like a puff: h-h-h. Like when I'm out of breath!"
+    ],
+    [
+     "inky",
+     "Ha! Yes. Put your hand in front of your mouth and feel the h."
+    ]
+   ],
+   "scene": "🐙🥚☂️🐇🐴",
+   "activity": {
+    "type": "sort",
+    "say": "Which letter does each word start with?",
+    "bins": [
+     {
+      "name": "e",
+      "em": "🥚"
+     },
+     {
+      "name": "u",
+      "em": "☂️"
+     },
+     {
+      "name": "r",
+      "em": "🐇"
+     },
+     {
+      "name": "h",
+      "em": "🐴"
+     }
+    ],
+    "items": [
+     {
+      "t": "🥚 egg",
+      "bin": 0,
+      "why": "egg starts with e."
+     },
+     {
+      "t": "🐘 elephant",
+      "bin": 0,
+      "why": "elephant starts with e."
+     },
+     {
+      "t": "☂️ umbrella",
+      "bin": 1,
+      "why": "umbrella starts with u."
+     },
+     {
+      "t": "⬆️ up",
+      "bin": 1,
+      "why": "up starts with u."
+     },
+     {
+      "t": "🐇 rabbit",
+      "bin": 2,
+      "why": "rabbit starts with r."
+     },
+     {
+      "t": "🚀 rocket",
+      "bin": 2,
+      "why": "rocket starts with r."
+     },
+     {
+      "t": "🐴 horse",
+      "bin": 3,
+      "why": "horse starts with h."
+     },
+     {
+      "t": "🎩 hat",
+      "bin": 3,
+      "why": "hat starts with h."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter starts umbrella?",
+     "choices": [
+      {
+       "t": "u",
+       "ok": true,
+       "why": "u-mbrella."
+      },
+      {
+       "t": "e",
+       "why": "e starts egg."
+      },
+      {
+       "t": "r",
+       "why": "r starts rabbit."
+      }
+     ],
+     "pic": "☂️"
+    },
+    {
+     "type": "choice",
+     "q": "Read: hen. Which picture?",
+     "choices": [
+      {
+       "t": "🐔 a hen",
+       "ok": true,
+       "why": "h-e-n, hen!"
+      },
+      {
+       "t": "🐴 a horse",
+       "why": "horse is longer."
+      },
+      {
+       "t": "🥚 an egg",
+       "why": "egg is e-gg."
+      }
+     ],
+     "pic": "hen"
+    },
+    {
+     "type": "choice",
+     "q": "Read: run. Which picture?",
+     "choices": [
+      {
+       "t": "🏃 running",
+       "ok": true,
+       "why": "r-u-n, run!"
+      },
+      {
+       "t": "🐇 a rabbit",
+       "why": "rabbit is longer."
+      },
+      {
+       "t": "☀️ the sun",
+       "why": "sun is s-u-n."
+      }
+     ],
+     "pic": "run"
+    },
+    {
+     "type": "choice",
+     "q": "Which word starts with h?",
+     "choices": [
+      {
+       "t": "🏠 house",
+       "ok": true,
+       "why": "h-ouse."
+      },
+      {
+       "t": "🥚 egg",
+       "why": "egg starts with e."
+      },
+      {
+       "t": "🚀 rocket",
+       "why": "rocket starts with r."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Letter feelings",
+    "time": "10 min",
+    "materials": [
+     "Sand, salt or rice on a tray"
+    ],
+    "steps": [
+     "Pour a thin layer of salt or sand on a tray.",
+     "Draw each letter with one finger and say its sound.",
+     "Shake gently to rub it out and try another.",
+     "Write hen, run and hut."
+    ]
+   },
+   "remember": "e for egg, u for umbrella, r for rabbit, h for horse."
+  },
+  {
+   "id": "english-1-10",
+   "unit": "u2",
+   "skill": "phonics",
+   "title": "b, f, l, j",
+   "goal": "I can match the sounds b, f, l, j to their letters.",
+   "tags": {
+    "uae": "MoE KG English phonics – the sound of every single letter",
+    "uk": "Reception phonics – grapheme-phoneme correspondences for single letters",
+    "us": "CCSS RF.K.3a – one-to-one letter-sound correspondences",
+    "cbse": "Balvatika / Class 1 – letter sounds (NIPUN Bharat literacy goals)",
+    "ib": "PYP Phase 1 – reading: letter-sound relationships"
+   },
+   "story": [
+    [
+     "inky",
+     "Today: b, f, l and j."
+    ],
+    [
+     "buddy",
+     "f sounds like a cat that is cross: fff!"
+    ],
+    [
+     "inky",
+     "And b bounces: b-b-ball! Let's sort words by their first letters."
+    ]
+   ],
+   "scene": "🐙🐻🐟🦁🧃",
+   "activity": {
+    "type": "sort",
+    "say": "Which letter does each word start with?",
+    "bins": [
+     {
+      "name": "b",
+      "em": "🐻"
+     },
+     {
+      "name": "f",
+      "em": "🐟"
+     },
+     {
+      "name": "l",
+      "em": "🦁"
+     },
+     {
+      "name": "j",
+      "em": "🧃"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐻 bear",
+      "bin": 0,
+      "why": "bear starts with b."
+     },
+     {
+      "t": "🍌 banana",
+      "bin": 0,
+      "why": "banana starts with b."
+     },
+     {
+      "t": "🐟 fish",
+      "bin": 1,
+      "why": "fish starts with f."
+     },
+     {
+      "t": "🦊 fox",
+      "bin": 1,
+      "why": "fox starts with f."
+     },
+     {
+      "t": "🦁 lion",
+      "bin": 2,
+      "why": "lion starts with l."
+     },
+     {
+      "t": "🍋 lemon",
+      "bin": 2,
+      "why": "lemon starts with l."
+     },
+     {
+      "t": "🧃 juice",
+      "bin": 3,
+      "why": "juice starts with j."
+     },
+     {
+      "t": "🧥 jacket",
+      "bin": 3,
+      "why": "jacket starts with j."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which letter starts fish?",
+     "choices": [
+      {
+       "t": "f",
+       "ok": true,
+       "why": "fff-ish."
+      },
+      {
+       "t": "b",
+       "why": "b starts bear."
+      },
+      {
+       "t": "l",
+       "why": "l starts lion."
+      }
+     ],
+     "pic": "🐟"
+    },
+    {
+     "type": "choice",
+     "q": "Read: bug. Which picture?",
+     "choices": [
+      {
+       "t": "🐛 a bug",
+       "ok": true,
+       "why": "b-u-g, bug!"
+      },
+      {
+       "t": "🐻 a bear",
+       "why": "bear is different."
+      },
+      {
+       "t": "🍌 a banana",
+       "why": "banana is longer."
+      }
+     ],
+     "pic": "bug"
+    },
+    {
+     "type": "choice",
+     "q": "Read: log. Which picture?",
+     "choices": [
+      {
+       "t": "🪵 a log",
+       "ok": true,
+       "why": "l-o-g, log!"
+      },
+      {
+       "t": "🦁 a lion",
+       "why": "lion is longer."
+      },
+      {
+       "t": "🐶 a dog",
+       "why": "dog is d-o-g."
+      }
+     ],
+     "pic": "log"
+    },
+    {
+     "type": "choice",
+     "q": "Read: jam. Which is it?",
+     "choices": [
+      {
+       "t": "🍓 strawberry jam",
+       "ok": true,
+       "why": "j-a-m, jam!"
+      },
+      {
+       "t": "🧃 juice",
+       "why": "juice is longer."
+      },
+      {
+       "t": "🧥 a jacket",
+       "why": "jacket is longer."
+      }
+     ],
+     "pic": "jam"
+    }
+   ],
+   "home": {
+    "title": "Breakfast letters",
+    "time": "10 min",
+    "materials": [
+     "Breakfast time"
+    ],
+    "steps": [
+     "At breakfast, find foods for b, f, l and j.",
+     "Bread? Banana? Juice?",
+     "Write the first letter of each food on a napkin or paper."
+    ]
+   },
+   "remember": "b for bear, f for fish, l for lion, j for juice."
+  },
+  {
+   "id": "english-1-11",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Reading three-sound words",
+   "goal": "I can blend sounds to read words like cat, pen and sun.",
+   "tags": {
+    "uae": "MoE KG English phonics – blend sounds to read CVC words; first digraphs",
+    "uk": "Reception/Y1 phonics – blend to read CVC words; sh, ch, th, ng; common exception words",
+    "us": "CCSS RF.K.3, RF.1.3 – decode CVC words, digraphs; read high-frequency words",
+    "cbse": "Class 1 English (Mridang) – reading simple words",
+    "ib": "PYP Phase 1 – reading: decoding simple words"
+   },
+   "story": [
+    [
+     "inky",
+     "Let's read real words now! Say each sound, then push them together."
+    ],
+    [
+     "buddy",
+     "s-u-n… sun! I read it!"
+    ],
+    [
+     "inky",
+     "You did! That is how every reader starts."
+    ]
+   ],
+   "scene": "🐙📖☀️",
+   "activity": {
+    "type": "match",
+    "say": "Read each word. Match it to its picture.",
+    "pairs": [
+     [
+      "sun",
+      "☀️"
+     ],
+     [
+      "pen",
+      "🖊️"
+     ],
+     [
+      "bus",
+      "🚌"
+     ],
+     [
+      "fox",
+      "🦊"
+     ],
+     [
+      "web",
+      "🕸️"
+     ],
+     [
+      "cup",
+      "🥤"
+     ]
+    ],
+    "explain": "Say each sound, then blend: s-u-n, sun!"
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "🛏️",
+       "ok": true,
+       "why": "b-e-d, bed!"
+      },
+      {
+       "t": "🚌",
+       "why": "bus is b-u-s."
+      },
+      {
+       "t": "🦇",
+       "why": "bat is b-a-t."
+      }
+     ],
+     "pic": "bed"
+    },
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "🐀",
+       "ok": true,
+       "why": "r-a-t, rat!"
+      },
+      {
+       "t": "🐱",
+       "why": "cat is c-a-t."
+      },
+      {
+       "t": "🐇",
+       "why": "rabbit is longer."
+      }
+     ],
+     "pic": "rat"
+    },
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "📦",
+       "ok": true,
+       "why": "b-o-x, box!"
+      },
+      {
+       "t": "🦊",
+       "why": "fox is f-o-x."
+      },
+      {
+       "t": "🎩",
+       "why": "hat is h-a-t."
+      }
+     ],
+     "pic": "box"
+    },
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "🥅",
+       "ok": true,
+       "why": "n-e-t, net!"
+      },
+      {
+       "t": "🖊️",
+       "why": "pen is p-e-n."
+      },
+      {
+       "t": "🐔",
+       "why": "hen is h-e-n."
+      }
+     ],
+     "pic": "net"
+    }
+   ],
+   "home": {
+    "title": "Word labels",
+    "time": "15 min",
+    "materials": [
+     "Sticky notes or paper",
+     "Tape"
+    ],
+    "steps": [
+     "Write short words on paper: cup, bed, mat, pan.",
+     "Your child reads each one by blending.",
+     "Stick it on the real thing!",
+     "Leave the labels up all week and read them every day."
+    ]
+   },
+   "remember": "Say each sound, then push them together to read the word."
+  },
+  {
+   "id": "english-1-12",
+   "unit": "u3",
+   "skill": "phonics",
+   "title": "Two letters, one sound: sh, ch, th",
+   "goal": "I can read words with sh, ch and th.",
+   "tags": {
+    "uae": "MoE KG English phonics – blend sounds to read CVC words; first digraphs",
+    "uk": "Reception/Y1 phonics – blend to read CVC words; sh, ch, th, ng; common exception words",
+    "us": "CCSS RF.K.3, RF.1.3 – decode CVC words, digraphs; read high-frequency words",
+    "cbse": "Class 1 English (Mridang) – reading simple words",
+    "ib": "PYP Phase 1 – reading: decoding simple words"
+   },
+   "story": [
+    [
+     "inky",
+     "Sometimes two letters hold hands and make ONE sound."
+    ],
+    [
+     "buddy",
+     "Like s and h make shhh?"
+    ],
+    [
+     "inky",
+     "Yes! sh like a quiet library, ch like a choo-choo train, th — put your tongue out a little."
+    ]
+   ],
+   "scene": "🐙🚢🐥🛁",
+   "activity": {
+    "type": "sort",
+    "say": "Which sound is in each word?",
+    "bins": [
+     {
+      "name": "sh",
+      "em": "🚢"
+     },
+     {
+      "name": "ch",
+      "em": "🐥"
+     },
+     {
+      "name": "th",
+      "em": "🛁"
+     }
+    ],
+    "items": [
+     {
+      "t": "🚢 ship",
+      "bin": 0,
+      "why": "sh-i-p."
+     },
+     {
+      "t": "🐟 fish",
+      "bin": 0,
+      "why": "f-i-sh."
+     },
+     {
+      "t": "🐚 shell",
+      "bin": 0,
+      "why": "sh-e-ll."
+     },
+     {
+      "t": "🐥 chick",
+      "bin": 1,
+      "why": "ch-i-ck."
+     },
+     {
+      "t": "🍟 chips",
+      "bin": 1,
+      "why": "ch-i-p-s."
+     },
+     {
+      "t": "🥪 lunch",
+      "bin": 1,
+      "why": "l-u-n-ch."
+     },
+     {
+      "t": "🛁 bath",
+      "bin": 2,
+      "why": "b-a-th."
+     },
+     {
+      "t": "👍 thumb",
+      "bin": 2,
+      "why": "th-u-m-b."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "🚢",
+       "ok": true,
+       "why": "sh-i-p, ship!"
+      },
+      {
+       "t": "🐥",
+       "why": "chick starts with ch."
+      },
+      {
+       "t": "🐟",
+       "why": "fish ends with sh."
+      }
+     ],
+     "pic": "ship"
+    },
+    {
+     "type": "choice",
+     "q": "Which two letters make the sound at the start of chips?",
+     "choices": [
+      {
+       "t": "ch",
+       "ok": true,
+       "why": "ch-i-p-s."
+      },
+      {
+       "t": "sh",
+       "why": "sh is in ship."
+      },
+      {
+       "t": "th",
+       "why": "th is in thumb."
+      }
+     ],
+     "pic": "🍟"
+    },
+    {
+     "type": "choice",
+     "q": "Read the word. Which picture?",
+     "choices": [
+      {
+       "t": "🐟",
+       "ok": true,
+       "why": "f-i-sh, fish!"
+      },
+      {
+       "t": "🐚",
+       "why": "shell starts with sh."
+      },
+      {
+       "t": "🛁",
+       "why": "bath ends with th."
+      }
+     ],
+     "pic": "fish"
+    },
+    {
+     "type": "choice",
+     "q": "How many sounds in \"ship\"?",
+     "choices": [
+      {
+       "t": "3: sh-i-p",
+       "ok": true,
+       "why": "sh is one sound, so ship has 3 sounds."
+      },
+      {
+       "t": "4: s-h-i-p",
+       "why": "s and h hold hands to make ONE sound: sh."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sound spotters",
+    "time": "10 min",
+    "materials": [
+     "A picture book"
+    ],
+    "steps": [
+     "Look through a picture book together.",
+     "Find words with sh, ch or th.",
+     "Read them with your finger under each sound.",
+     "Find something at home: a shoe, a chair, a toothbrush!"
+    ]
+   },
+   "remember": "Two letters can make one sound: sh, ch, th."
+  },
+  {
+   "id": "english-1-13",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Tricky words",
+   "goal": "I can read some tricky words straight away: the, I, to, said.",
+   "tags": {
+    "uae": "MoE KG English phonics – blend sounds to read CVC words; first digraphs",
+    "uk": "Reception/Y1 phonics – blend to read CVC words; sh, ch, th, ng; common exception words",
+    "us": "CCSS RF.K.3, RF.1.3 – decode CVC words, digraphs; read high-frequency words",
+    "cbse": "Class 1 English (Mridang) – reading simple words",
+    "ib": "PYP Phase 1 – reading: decoding simple words"
+   },
+   "story": [
+    [
+     "inky",
+     "Some words are tricky. They don't follow the rules!"
+    ],
+    [
+     "buddy",
+     "Like \"said\"! It doesn't sound like s-a-i-d."
+    ],
+    [
+     "inky",
+     "Right. We learn tricky words by heart, like a friend's face."
+    ]
+   ],
+   "scene": "🐙❗📖",
+   "activity": {
+    "type": "picker",
+    "say": "Find the tricky words: the, I, to, said, you, my.",
+    "groups": [
+     {
+      "name": "Tricky words",
+      "em": "⭐",
+      "need": 6
+     }
+    ],
+    "items": [
+     {
+      "t": "the",
+      "group": 0
+     },
+     {
+      "t": "I",
+      "group": 0
+     },
+     {
+      "t": "to",
+      "group": 0
+     },
+     {
+      "t": "said",
+      "group": 0
+     },
+     {
+      "t": "you",
+      "group": 0
+     },
+     {
+      "t": "my",
+      "group": 0
+     },
+     {
+      "t": "cat",
+      "group": -1,
+      "why": "cat is not tricky: c-a-t sounds just how it looks."
+     },
+     {
+      "t": "sun",
+      "group": -1,
+      "why": "sun follows the rules: s-u-n."
+     },
+     {
+      "t": "pig",
+      "group": -1,
+      "why": "pig sounds like it looks: p-i-g."
+     }
+    ],
+    "explain": "Tricky words are learnt by heart. Read them every day and they become easy.",
+    "max": 6
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Find the word \"the\".",
+     "choices": [
+      {
+       "t": "the",
+       "ok": true,
+       "why": "Yes! the."
+      },
+      {
+       "t": "to",
+       "why": "That is \"to\"."
+      },
+      {
+       "t": "he",
+       "why": "That is \"he\"."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Find the word \"said\".",
+     "choices": [
+      {
+       "t": "said",
+       "ok": true,
+       "why": "Yes! said."
+      },
+      {
+       "t": "sad",
+       "why": "That is \"sad\"."
+      },
+      {
+       "t": "sand",
+       "why": "That is \"sand\"."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Find the word \"you\".",
+     "choices": [
+      {
+       "t": "you",
+       "ok": true,
+       "why": "Yes! you."
+      },
+      {
+       "t": "yes",
+       "why": "That is \"yes\"."
+      },
+      {
+       "t": "your",
+       "why": "That is \"your\"."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word is tricky (does not sound like it looks)?",
+     "choices": [
+      {
+       "t": "was",
+       "ok": true,
+       "why": "w-a-s sounds like \"woz\": tricky!"
+      },
+      {
+       "t": "cat",
+       "why": "cat sounds just like it looks."
+      },
+      {
+       "t": "hop",
+       "why": "hop sounds just like it looks."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Tricky word treasure hunt",
+    "time": "10 min",
+    "materials": [
+     "6 cards or paper squares"
+    ],
+    "steps": [
+     "Write the, I, to, said, you, my on cards.",
+     "Hide them around the room.",
+     "Your child finds each card and reads it aloud.",
+     "Read them again tomorrow, and the day after: practice makes tricky words easy!"
+    ]
+   },
+   "remember": "Tricky words don't follow the rules. I learn them by heart."
+  },
+  {
+   "id": "english-1-14",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Reading a caption",
+   "goal": "I can read a short sentence and match it to a picture.",
+   "tags": {
+    "uae": "MoE KG English phonics – blend sounds to read CVC words; first digraphs",
+    "uk": "Reception/Y1 phonics – blend to read CVC words; sh, ch, th, ng; common exception words",
+    "us": "CCSS RF.K.3, RF.1.3 – decode CVC words, digraphs; read high-frequency words",
+    "cbse": "Class 1 English (Mridang) – reading simple words",
+    "ib": "PYP Phase 1 – reading: decoding simple words"
+   },
+   "story": [
+    [
+     "inky",
+     "Words make sentences. Sentences tell us things!"
+    ],
+    [
+     "buddy",
+     "Like \"a cat on a mat\"?"
+    ],
+    [
+     "inky",
+     "Exactly. Read each word, then think: what does it mean?"
+    ]
+   ],
+   "scene": "🐙🐱🟫",
+   "activity": {
+    "type": "match",
+    "say": "Read each sentence. Match it to its picture.",
+    "pairs": [
+     [
+      "a cat on a mat",
+      "🐱"
+     ],
+     [
+      "a fox in a box",
+      "🦊"
+     ],
+     [
+      "a big red bus",
+      "🚌"
+     ],
+     [
+      "a hen and an egg",
+      "🐔"
+     ],
+     [
+      "the sun is hot",
+      "☀️"
+     ]
+    ],
+    "explain": "Read every word, then picture it in your head."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Read: \"a pig in mud\". Which picture?",
+     "choices": [
+      {
+       "t": "🐷",
+       "ok": true,
+       "why": "A pig in the mud!"
+      },
+      {
+       "t": "🐶",
+       "why": "That is a dog."
+      },
+      {
+       "t": "🐟",
+       "why": "That is a fish."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: \"I can run\". What is happening?",
+     "choices": [
+      {
+       "t": "🏃",
+       "ok": true,
+       "why": "Running!"
+      },
+      {
+       "t": "😴",
+       "why": "That is sleeping."
+      },
+      {
+       "t": "🍽️",
+       "why": "That is eating."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: \"the dog is wet\". Which picture?",
+     "choices": [
+      {
+       "t": "🐶💧",
+       "ok": true,
+       "why": "A wet dog!"
+      },
+      {
+       "t": "🐱☀️",
+       "why": "That is a cat in the sun."
+      },
+      {
+       "t": "🐔🥚",
+       "why": "That is a hen and egg."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order to make a sentence.",
+     "items": [
+      "I",
+      "can",
+      "hop"
+     ],
+     "explain": "\"I can hop\" makes sense."
+    }
+   ],
+   "home": {
+    "title": "Picture captions",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Crayons"
+    ],
+    "steps": [
+     "Draw a picture: a cat, a sun, a bus…",
+     "Your grown-up writes a short caption under it.",
+     "Read the caption aloud.",
+     "Now you write one word of the caption yourself."
+    ]
+   },
+   "remember": "I read every word, then picture what it means."
+  },
+  {
+   "id": "english-1-15",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Reading with expression",
+   "goal": "I can read the same lines again to make them smooth.",
+   "tags": {
+    "uae": "MoE KG English phonics – blend sounds to read CVC words; first digraphs",
+    "uk": "Reception/Y1 phonics – blend to read CVC words; sh, ch, th, ng; common exception words",
+    "us": "CCSS RF.K.3, RF.1.3 – decode CVC words, digraphs; read high-frequency words",
+    "cbse": "Class 1 English (Mridang) – reading simple words",
+    "ib": "PYP Phase 1 – reading: decoding simple words"
+   },
+   "story": [
+    [
+     "inky",
+     "Good readers read a page more than once. Each time it gets smoother."
+    ],
+    [
+     "buddy",
+     "Like practising a song!"
+    ],
+    [
+     "inky",
+     "Exactly. Let's echo read: I read, then you read it back just like me."
+    ]
+   ],
+   "scene": "🐙🎭📖",
+   "activity": {
+    "type": "order",
+    "say": "Put the rhyme lines in order, then read it aloud with feeling.",
+    "items": [
+     "Hop, hop, hop!",
+     "I am a frog.",
+     "I sit on a log.",
+     "Then I jump in the bog!"
+    ],
+    "explain": "Read it three times: each time a little smoother and with more feeling."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you read a sentence that ends with \"!\"?",
+     "choices": [
+      {
+       "t": "😮 with excitement",
+       "ok": true,
+       "why": "! means say it with big feeling."
+      },
+      {
+       "t": "😐 flat and quiet",
+       "why": "! asks for big feeling."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you read a sentence that ends with \"?\"?",
+     "choices": [
+      {
+       "t": "🤔 like a question",
+       "ok": true,
+       "why": "Your voice goes up at the end."
+      },
+      {
+       "t": "😴 sleepily",
+       "why": "? means you are asking something."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why read the same page again?",
+     "choices": [
+      {
+       "t": "To read it smoother and faster",
+       "ok": true,
+       "why": "Re-reading builds fluency."
+      },
+      {
+       "t": "Because it is boring",
+       "why": "Re-reading makes reading easy and fun."
+      },
+      {
+       "t": "To forget it",
+       "why": "Re-reading helps you remember."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is echo reading?",
+     "choices": [
+      {
+       "t": "I read a line, then you read it the same way",
+       "ok": true,
+       "why": "Yes! Like an echo."
+      },
+      {
+       "t": "Nobody reads",
+       "why": "Echo reading means copying how a reader sounds."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Three-time read",
+    "time": "10 min each day",
+    "materials": [
+     "A short, easy book"
+    ],
+    "steps": [
+     "Day 1: your grown-up reads a page aloud with expression.",
+     "Your child echo-reads each line.",
+     "Day 2 and 3: read it together, then alone.",
+     "Notice how much smoother it gets!"
+    ]
+   },
+   "remember": "Reading it again makes it smooth. I read with feeling."
+  },
+  {
+   "id": "english-1-16",
+   "unit": "u4",
+   "skill": "comprehension",
+   "title": "Who is in the story?",
+   "goal": "I can name the characters in a story.",
+   "tags": {
+    "uae": "MoE KG reading readiness – retell in order, predict, name characters",
+    "uk": "Reception/Y1 English comprehension – retell, predict, talk about characters",
+    "us": "CCSS RL.K.1–3, RI.K.1 – key details, characters, settings; facts",
+    "cbse": "Class 1 English (Mridang) – listening to and talking about stories",
+    "ib": "PYP Phase 1 – reading: understanding stories and information"
+   },
+   "story": [
+    [
+     "inky",
+     "A story has characters: the people or animals in it."
+    ],
+    [
+     "buddy",
+     "In Goldilocks there's Goldilocks and three bears!"
+    ],
+    [
+     "inky",
+     "Yes! Let's find the characters in some stories."
+    ]
+   ],
+   "scene": "🐙👧🐻🐻🐻",
+   "activity": {
+    "type": "picker",
+    "say": "In \"The Three Little Pigs\", pick the characters.",
+    "groups": [
+     {
+      "name": "Characters",
+      "em": "🎭",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "🐷 first little pig",
+      "group": 0
+     },
+     {
+      "t": "🐷 second little pig",
+      "group": 0
+     },
+     {
+      "t": "🐷 third little pig",
+      "group": 0
+     },
+     {
+      "t": "🐺 big bad wolf",
+      "group": 0
+     },
+     {
+      "t": "🧱 bricks",
+      "group": -1,
+      "why": "Bricks are things in the story, not characters."
+     },
+     {
+      "t": "🏠 house",
+      "group": -1,
+      "why": "A house is a place, not a character."
+     },
+     {
+      "t": "🌾 straw",
+      "group": -1,
+      "why": "Straw is something the pig built with."
+     }
+    ],
+    "explain": "Characters are who the story is about. Things and places help tell the story.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Who is a character in \"Goldilocks\"?",
+     "choices": [
+      {
+       "t": "👧 Goldilocks",
+       "ok": true,
+       "why": "She is the main character!"
+      },
+      {
+       "t": "🥣 porridge",
+       "why": "Porridge is a thing in the story."
+      },
+      {
+       "t": "🪑 a chair",
+       "why": "A chair is a thing."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In \"Little Red Riding Hood\", who is the bad character?",
+     "choices": [
+      {
+       "t": "🐺 the wolf",
+       "ok": true,
+       "why": "The wolf tricks Red Riding Hood."
+      },
+      {
+       "t": "👵 Grandma",
+       "why": "Grandma is kind."
+      },
+      {
+       "t": "🪓 the woodcutter",
+       "why": "The woodcutter helps."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is a character?",
+     "choices": [
+      {
+       "t": "A person or animal in a story",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "The front of the book",
+       "why": "That is the cover."
+      },
+      {
+       "t": "The last page",
+       "why": "That is the end."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who is the main character in a story about you?",
+     "choices": [
+      {
+       "t": "Me!",
+       "ok": true,
+       "why": "You are the main character of your own story."
+      },
+      {
+       "t": "A chair",
+       "why": "A chair cannot be the star!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Story friends",
+    "time": "15 min",
+    "materials": [
+     "A favourite story book"
+    ],
+    "steps": [
+     "Read a favourite story together.",
+     "Point to each character: who is this? What are they like?",
+     "Which character would you like to be? Why?",
+     "Draw your favourite character."
+    ]
+   },
+   "remember": "Characters are the people and animals in a story."
+  },
+  {
+   "id": "english-1-17",
+   "unit": "u4",
+   "skill": "comprehension",
+   "title": "Beginning, middle, end",
+   "goal": "I can retell a story in the right order.",
+   "tags": {
+    "uae": "MoE KG reading readiness – retell in order, predict, name characters",
+    "uk": "Reception/Y1 English comprehension – retell, predict, talk about characters",
+    "us": "CCSS RL.K.1–3, RI.K.1 – key details, characters, settings; facts",
+    "cbse": "Class 1 English (Mridang) – listening to and talking about stories",
+    "ib": "PYP Phase 1 – reading: understanding stories and information"
+   },
+   "story": [
+    [
+     "inky",
+     "Every story has a beginning, a middle and an end."
+    ],
+    [
+     "buddy",
+     "Like a sandwich! Bread, filling, bread."
+    ],
+    [
+     "inky",
+     "A story sandwich! Let's put some stories in order."
+    ]
+   ],
+   "scene": "🐙🥪📖",
+   "activity": {
+    "type": "order",
+    "say": "Put \"The Very Hungry Caterpillar\"-style story in order.",
+    "items": [
+     "🥚 A tiny egg sits on a leaf.",
+     "🐛 A hungry caterpillar hatches out.",
+     "🍎 It eats and eats and grows big.",
+     "🛌 It makes a cosy cocoon and sleeps.",
+     "🦋 It comes out as a butterfly!"
+    ],
+    "explain": "Beginning: the egg. Middle: eating and the cocoon. End: a butterfly!"
+   },
+   "practice": [
+    {
+     "type": "order",
+     "q": "Put Goldilocks in order.",
+     "items": [
+      "🏠 Goldilocks goes into the bears' house.",
+      "🥣 She eats the porridge.",
+      "🛏️ She falls asleep in a bed.",
+      "🐻 The bears come home and find her!"
+     ],
+     "explain": "Beginning, middle, end: the house, the porridge and bed, the bears come back."
+    },
+    {
+     "type": "choice",
+     "q": "What comes at the END of a story?",
+     "choices": [
+      {
+       "t": "How it finishes",
+       "ok": true,
+       "why": "The end tells us how it all works out."
+      },
+      {
+       "t": "Who the characters are",
+       "why": "We meet characters at the beginning."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Story words: which word often starts a story?",
+     "choices": [
+      {
+       "t": "Once upon a time",
+       "ok": true,
+       "why": "A classic beginning!"
+      },
+      {
+       "t": "The end",
+       "why": "That finishes a story."
+      },
+      {
+       "t": "Goodbye",
+       "why": "That is not a story start."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word helps tell the order?",
+     "choices": [
+      {
+       "t": "Then",
+       "ok": true,
+       "why": "\"First… then… finally\" tells the order."
+      },
+      {
+       "t": "Blue",
+       "why": "Blue is a colour word."
+      },
+      {
+       "t": "Cat",
+       "why": "Cat is a thing word."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Story sandwich",
+    "time": "15 min",
+    "materials": [
+     "Paper folded in 3",
+     "Crayons"
+    ],
+    "steps": [
+     "Read or tell a short story.",
+     "Draw the beginning in box 1, middle in box 2, end in box 3.",
+     "Retell the story using your pictures: \"First… then… at the end…\""
+    ]
+   },
+   "remember": "Stories have a beginning, a middle and an end."
+  },
+  {
+   "id": "english-1-18",
+   "unit": "u4",
+   "skill": "comprehension",
+   "title": "What happens next?",
+   "goal": "I can use clues to predict what will happen next.",
+   "tags": {
+    "uae": "MoE KG reading readiness – retell in order, predict, name characters",
+    "uk": "Reception/Y1 English comprehension – retell, predict, talk about characters",
+    "us": "CCSS RL.K.1–3, RI.K.1 – key details, characters, settings; facts",
+    "cbse": "Class 1 English (Mridang) – listening to and talking about stories",
+    "ib": "PYP Phase 1 – reading: understanding stories and information"
+   },
+   "story": [
+    [
+     "inky",
+     "Good readers are detectives. They guess what will happen next."
+    ],
+    [
+     "buddy",
+     "That is called predicting!"
+    ],
+    [
+     "inky",
+     "Yes! We use clues from the pictures and words."
+    ]
+   ],
+   "scene": "🐙🔮🔍",
+   "activity": {
+    "type": "scenario",
+    "say": "Look at the clues. What will happen next?",
+    "scenes": [
+     {
+      "em": "🌧️☁️👧",
+      "text": "Dark clouds fill the sky. Maya is outside.",
+      "options": [
+       {
+        "t": "It will rain, so she gets an umbrella",
+        "good": true,
+        "result": "Great predicting! Dark clouds are a clue for rain."
+       },
+       {
+        "t": "It will snow ice cream",
+        "good": false,
+        "result": "Fun, but not likely! Dark clouds are a clue for rain."
+       }
+      ]
+     },
+     {
+      "em": "🎂🕯️🎈",
+      "text": "There is a cake with candles and balloons.",
+      "options": [
+       {
+        "t": "Someone is having a birthday party",
+        "good": true,
+        "result": "Yes! The cake and balloons are clues."
+       },
+       {
+        "t": "Everyone is going to sleep",
+        "good": false,
+        "result": "Look at the clues again: candles and balloons mean a party."
+       }
+      ]
+     },
+     {
+      "em": "🐶🦴🏃",
+      "text": "The dog sees a bone across the garden.",
+      "options": [
+       {
+        "t": "The dog will run to the bone",
+        "good": true,
+        "result": "Dogs love bones. Good prediction!"
+       },
+       {
+        "t": "The dog will read a book",
+        "good": false,
+        "result": "Dogs do not read! It will probably run for the bone."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A boy puts on his swimsuit and goggles. What next?",
+     "choices": [
+      {
+       "t": "🏊 He will go swimming",
+       "ok": true,
+       "why": "The swimsuit and goggles are clues."
+      },
+      {
+       "t": "🛌 He will go to bed",
+       "why": "Look at the clues again."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What do we use to predict?",
+     "choices": [
+      {
+       "t": "🔍 clues from words and pictures",
+       "ok": true,
+       "why": "Yes, like a detective!"
+      },
+      {
+       "t": "🎲 nothing, just luck",
+       "why": "Good guesses use clues."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The ice cream is in the hot sun. What will happen?",
+     "choices": [
+      {
+       "t": "🫠 It will melt",
+       "ok": true,
+       "why": "Heat melts ice cream."
+      },
+      {
+       "t": "🧊 It will freeze harder",
+       "why": "Sun makes it warm, not colder."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is it OK if your prediction is wrong?",
+     "choices": [
+      {
+       "t": "👍 Yes, we check and think again",
+       "ok": true,
+       "why": "Good readers check and change their guess."
+      },
+      {
+       "t": "👎 No, never",
+       "why": "Every reader guesses wrong sometimes. That is fine!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pause and predict",
+    "time": "15 min",
+    "materials": [
+     "A new picture book"
+    ],
+    "steps": [
+     "Read a new book together.",
+     "Stop before you turn a page: \"What do you think happens next?\"",
+     "Ask: \"What clue made you think that?\"",
+     "Turn the page and check!"
+    ]
+   },
+   "remember": "I use clues to predict what happens next, then I check."
+  },
+  {
+   "id": "english-1-19",
+   "unit": "u4",
+   "skill": "comprehension",
+   "title": "Story places",
+   "goal": "I can say where a story happens (the setting).",
+   "tags": {
+    "uae": "MoE KG reading readiness – retell in order, predict, name characters",
+    "uk": "Reception/Y1 English comprehension – retell, predict, talk about characters",
+    "us": "CCSS RL.K.1–3, RI.K.1 – key details, characters, settings; facts",
+    "cbse": "Class 1 English (Mridang) – listening to and talking about stories",
+    "ib": "PYP Phase 1 – reading: understanding stories and information"
+   },
+   "story": [
+    [
+     "inky",
+     "Every story happens somewhere. That is the setting."
+    ],
+    [
+     "buddy",
+     "Like a jungle, a castle or the beach!"
+    ],
+    [
+     "inky",
+     "Yes. The setting helps us picture the story."
+    ]
+   ],
+   "scene": "🐙🏰🏝️",
+   "activity": {
+    "type": "match",
+    "say": "Match each story to its setting.",
+    "pairs": [
+     [
+      "🧜 The Little Mermaid",
+      "🌊 under the sea"
+     ],
+     [
+      "🐺 Little Red Riding Hood",
+      "🌲 the forest"
+     ],
+     [
+      "🚀 A trip to the stars",
+      "🪐 space"
+     ],
+     [
+      "🐪 The desert caravan",
+      "🏜️ the desert"
+     ],
+     [
+      "👑 The Princess and the Pea",
+      "🏰 a castle"
+     ]
+    ],
+    "explain": "The setting is where and when the story happens."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is a setting?",
+     "choices": [
+      {
+       "t": "Where a story happens",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Who is in a story",
+       "why": "That is the characters."
+      },
+      {
+       "t": "How a story ends",
+       "why": "That is the ending."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A story about camels and sand dunes is set in…",
+     "choices": [
+      {
+       "t": "🏜️ the desert",
+       "ok": true,
+       "why": "Camels and dunes are desert clues."
+      },
+      {
+       "t": "❄️ the snow",
+       "why": "There is no snow in a sandy desert."
+      },
+      {
+       "t": "🌊 the sea",
+       "why": "Camels live on land."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which could be the setting for a story?",
+     "choices": [
+      {
+       "t": "🏫 a school",
+       "ok": true,
+       "why": "Many stories happen at school."
+      },
+      {
+       "t": "😀 a smile",
+       "why": "A smile is not a place."
+      },
+      {
+       "t": "🔵 blue",
+       "why": "Blue is a colour."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Story: \"The fish swam past the coral.\" Where is it?",
+     "choices": [
+      {
+       "t": "🐠 under the sea",
+       "ok": true,
+       "why": "Fish and coral live in the sea."
+      },
+      {
+       "t": "🌳 in a park",
+       "why": "Fish need water."
+      },
+      {
+       "t": "🚀 in space",
+       "why": "There is no coral in space."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Make a setting box",
+    "time": "20 min",
+    "materials": [
+     "A shoe box",
+     "Paper, crayons, toys"
+    ],
+    "steps": [
+     "Choose a setting: beach, desert, jungle or space.",
+     "Decorate the box to look like it.",
+     "Put toy characters inside.",
+     "Tell a story set in your box!"
+    ]
+   },
+   "remember": "The setting is where a story happens."
+  },
+  {
+   "id": "english-1-20",
+   "unit": "u4",
+   "skill": "comprehension",
+   "title": "Fact or story?",
+   "goal": "I can tell a fact book from a story book.",
+   "tags": {
+    "uae": "MoE KG reading readiness – retell in order, predict, name characters",
+    "uk": "Reception/Y1 English comprehension – retell, predict, talk about characters",
+    "us": "CCSS RL.K.1–3, RI.K.1 – key details, characters, settings; facts",
+    "cbse": "Class 1 English (Mridang) – listening to and talking about stories",
+    "ib": "PYP Phase 1 – reading: understanding stories and information"
+   },
+   "story": [
+    [
+     "inky",
+     "Some books tell stories. Some books tell true facts."
+    ],
+    [
+     "buddy",
+     "Like a book about real sharks!"
+    ],
+    [
+     "inky",
+     "Yes! That is non-fiction. Stories are fiction: made up."
+    ]
+   ],
+   "scene": "🐙📘🦈",
+   "activity": {
+    "type": "sort",
+    "say": "Is it from a story book or a fact book?",
+    "bins": [
+     {
+      "name": "Story (fiction)",
+      "em": "🧚"
+     },
+     {
+      "name": "Fact book (non-fiction)",
+      "em": "📘"
+     }
+    ],
+    "items": [
+     {
+      "t": "🐉 A dragon baked a cake for the king.",
+      "bin": 0,
+      "why": "Dragons and talking animals are made up: a story."
+     },
+     {
+      "t": "🐻 The bear wore a hat to the party.",
+      "bin": 0,
+      "why": "Bears do not wear party hats: a story."
+     },
+     {
+      "t": "🦄 The unicorn flew over the rainbow.",
+      "bin": 0,
+      "why": "Unicorns are made up."
+     },
+     {
+      "t": "🦈 Sharks have many rows of teeth.",
+      "bin": 1,
+      "why": "This is true: a fact."
+     },
+     {
+      "t": "🌵 Cactus plants can store water.",
+      "bin": 1,
+      "why": "True! A fact."
+     },
+     {
+      "t": "🐪 Camels can go days without drinking.",
+      "bin": 1,
+      "why": "True: a fact about camels."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A fact book about the Moon is…",
+     "choices": [
+      {
+       "t": "non-fiction",
+       "ok": true,
+       "why": "It tells true facts."
+      },
+      {
+       "t": "fiction",
+       "why": "Fiction is made-up stories."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which part of a fact book shows what is inside?",
+     "choices": [
+      {
+       "t": "📑 the contents page",
+       "ok": true,
+       "why": "It lists the topics and pages."
+      },
+      {
+       "t": "🎨 the cover picture only",
+       "why": "The contents page lists what is inside."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence is a fact?",
+     "choices": [
+      {
+       "t": "Fish live in water",
+       "ok": true,
+       "why": "True!"
+      },
+      {
+       "t": "Fish drive cars",
+       "why": "That is made up."
+      },
+      {
+       "t": "Fish wear shoes",
+       "why": "That is made up."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why read fact books?",
+     "choices": [
+      {
+       "t": "To learn true things",
+       "ok": true,
+       "why": "Yes, to find out about the world!"
+      },
+      {
+       "t": "To fall asleep",
+       "why": "Fact books help us learn."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Library sort",
+    "time": "15 min",
+    "materials": [
+     "Books at home or the library"
+    ],
+    "steps": [
+     "Pick 6 books.",
+     "Sort them: stories in one pile, fact books in the other.",
+     "Find a contents page in a fact book.",
+     "Read one fact you did not know!"
+    ]
+   },
+   "remember": "Stories are made up (fiction). Fact books are true (non-fiction)."
+  },
+  {
+   "id": "english-1-21",
+   "unit": "u5",
+   "skill": "grammar",
+   "title": "Big letters for names",
+   "goal": "I know names start with a capital letter.",
+   "tags": {
+    "uae": "MoE KG2 English – capital letters, full stops, question marks; joining with \"and\"",
+    "uk": "Y1 English grammar – capital letters, full stops, question and exclamation marks, \"and\"",
+    "us": "CCSS L.K.1–2 – sentences, capitals and end punctuation",
+    "cbse": "Class 1 English – simple sentences",
+    "ib": "PYP Phase 1 – writing: conventions of print"
+   },
+   "story": [
+    [
+     "inky",
+     "Look: Inky, {name}, Dubai. They all start with a BIG letter."
+    ],
+    [
+     "buddy",
+     "Why are they big?"
+    ],
+    [
+     "inky",
+     "Names are special, so they get a capital letter. And the word I is always a capital too!"
+    ]
+   ],
+   "scene": "🐙🔠✨",
+   "activity": {
+    "type": "sort",
+    "say": "Does it need a capital letter?",
+    "bins": [
+     {
+      "name": "Capital letter",
+      "em": "🔠"
+     },
+     {
+      "name": "Small letter",
+      "em": "🔡"
+     }
+    ],
+    "items": [
+     {
+      "t": "Sara (a name)",
+      "bin": 0,
+      "why": "Names start with a capital."
+     },
+     {
+      "t": "Dubai (a city)",
+      "bin": 0,
+      "why": "Place names start with a capital."
+     },
+     {
+      "t": "I (me)",
+      "bin": 0,
+      "why": "The word I is always a capital."
+     },
+     {
+      "t": "Monday (a day)",
+      "bin": 0,
+      "why": "Days of the week start with a capital."
+     },
+     {
+      "t": "cat",
+      "bin": 1,
+      "why": "cat is not a name, so it is small."
+     },
+     {
+      "t": "apple",
+      "bin": 1,
+      "why": "apple is not a name."
+     },
+     {
+      "t": "run",
+      "bin": 1,
+      "why": "run is a doing word, not a name."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is written correctly?",
+     "choices": [
+      {
+       "t": "Omar has a red bike.",
+       "ok": true,
+       "why": "Omar is a name, so capital O."
+      },
+      {
+       "t": "omar has a red bike.",
+       "why": "Names need a capital letter."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is right?",
+     "choices": [
+      {
+       "t": "I like milk.",
+       "ok": true,
+       "why": "I is always a capital."
+      },
+      {
+       "t": "i like milk.",
+       "why": "The word I is always big."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which needs a capital letter?",
+     "choices": [
+      {
+       "t": "london",
+       "ok": true,
+       "why": "London is a city name: capital L!"
+      },
+      {
+       "t": "table",
+       "why": "table is not a name."
+      },
+      {
+       "t": "jump",
+       "why": "jump is not a name."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where does a sentence start?",
+     "choices": [
+      {
+       "t": "With a capital letter",
+       "ok": true,
+       "why": "Every sentence starts with a capital."
+      },
+      {
+       "t": "With a full stop",
+       "why": "A full stop goes at the end."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Name cards",
+    "time": "10 min",
+    "materials": [
+     "Paper and pens"
+    ],
+    "steps": [
+     "Write the names of everyone in your family.",
+     "Check: does each one start with a capital letter?",
+     "Write your town or city name too."
+    ]
+   },
+   "remember": "Names and the word I start with a capital letter."
+  },
+  {
+   "id": "english-1-22",
+   "unit": "u5",
+   "skill": "grammar",
+   "title": "Full stop!",
+   "goal": "I know a sentence starts with a capital and ends with a full stop.",
+   "tags": {
+    "uae": "MoE KG2 English – capital letters, full stops, question marks; joining with \"and\"",
+    "uk": "Y1 English grammar – capital letters, full stops, question and exclamation marks, \"and\"",
+    "us": "CCSS L.K.1–2 – sentences, capitals and end punctuation",
+    "cbse": "Class 1 English – simple sentences",
+    "ib": "PYP Phase 1 – writing: conventions of print"
+   },
+   "story": [
+    [
+     "inky",
+     "A sentence is a complete idea. It starts big and ends with a dot."
+    ],
+    [
+     "buddy",
+     "The dot is a full stop. It says: stop and breathe!"
+    ],
+    [
+     "inky",
+     "Exactly. Let's fix some sentences."
+    ]
+   ],
+   "scene": "🐙⏺️📝",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the sentences that are written correctly.",
+    "groups": [
+     {
+      "name": "Correct sentences",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "The cat is fat.",
+      "group": 0
+     },
+     {
+      "t": "I can see a bus.",
+      "group": 0
+     },
+     {
+      "t": "We go to the park.",
+      "group": 0
+     },
+     {
+      "t": "the dog ran",
+      "group": -1,
+      "why": "It needs a capital T and a full stop."
+     },
+     {
+      "t": "Mum has a hat",
+      "group": -1,
+      "why": "It needs a full stop at the end."
+     },
+     {
+      "t": "i like jam.",
+      "group": -1,
+      "why": "I must be a capital."
+     }
+    ],
+    "explain": "Capital letter at the start, full stop at the end.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a full sentence?",
+     "choices": [
+      {
+       "t": "The sun is hot.",
+       "ok": true,
+       "why": "It has a capital and a full stop, and makes sense."
+      },
+      {
+       "t": "the sun",
+       "why": "That is not a full idea."
+      },
+      {
+       "t": "hot is.",
+       "why": "That does not make sense."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What goes at the end of a telling sentence?",
+     "choices": [
+      {
+       "t": ". a full stop",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": ", a comma",
+       "why": "A comma goes in the middle."
+      },
+      {
+       "t": "a capital letter",
+       "why": "Capitals go at the start."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order to make a sentence.",
+     "items": [
+      "The",
+      "fish",
+      "can",
+      "swim."
+     ],
+     "explain": "The fish can swim. Capital at the start, full stop at the end."
+    },
+    {
+     "type": "choice",
+     "q": "Which word needs fixing? \"we sat on the mat.\"",
+     "choices": [
+      {
+       "t": "we",
+       "ok": true,
+       "why": "It should be We, with a capital."
+      },
+      {
+       "t": "mat",
+       "why": "mat is fine."
+      },
+      {
+       "t": "sat",
+       "why": "sat is fine."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sentence fixer",
+    "time": "10 min",
+    "materials": [
+     "Paper and pencil"
+    ],
+    "steps": [
+     "Your grown-up writes 3 sentences with mistakes (no capitals or full stops).",
+     "You are the sentence doctor: fix them!",
+     "Read each fixed sentence aloud."
+    ]
+   },
+   "remember": "A sentence starts with a capital letter and ends with a full stop."
+  },
+  {
+   "id": "english-1-23",
+   "unit": "u5",
+   "skill": "grammar",
+   "title": "Asking questions",
+   "goal": "I know a question ends with a question mark ?",
+   "tags": {
+    "uae": "MoE KG2 English – capital letters, full stops, question marks; joining with \"and\"",
+    "uk": "Y1 English grammar – capital letters, full stops, question and exclamation marks, \"and\"",
+    "us": "CCSS L.K.1–2 – sentences, capitals and end punctuation",
+    "cbse": "Class 1 English – simple sentences",
+    "ib": "PYP Phase 1 – writing: conventions of print"
+   },
+   "story": [
+    [
+     "inky",
+     "Who? What? Where? When? Why? These are question words!"
+    ],
+    [
+     "buddy",
+     "Why is the sea salty?"
+    ],
+    [
+     "inky",
+     "Great question! Questions end with a question mark: ?"
+    ]
+   ],
+   "scene": "🐙❓🤔",
+   "activity": {
+    "type": "sort",
+    "say": "Is it a question or a telling sentence?",
+    "bins": [
+     {
+      "name": "Question ?",
+      "em": "❓"
+     },
+     {
+      "name": "Telling .",
+      "em": "⏺️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Where is my hat?",
+      "bin": 0,
+      "why": "It asks something."
+     },
+     {
+      "t": "Can you swim?",
+      "bin": 0,
+      "why": "It asks something."
+     },
+     {
+      "t": "What is your name?",
+      "bin": 0,
+      "why": "It asks for your name."
+     },
+     {
+      "t": "I have a red hat.",
+      "bin": 1,
+      "why": "It tells us something."
+     },
+     {
+      "t": "The bus is big.",
+      "bin": 1,
+      "why": "It tells us something."
+     },
+     {
+      "t": "We like to play.",
+      "bin": 1,
+      "why": "It tells something."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What goes at the end? \"Do you like cake__\"",
+     "choices": [
+      {
+       "t": "?",
+       "ok": true,
+       "why": "It is a question."
+      },
+      {
+       "t": ".",
+       "why": "A full stop is for telling sentences."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a question word?",
+     "choices": [
+      {
+       "t": "Where",
+       "ok": true,
+       "why": "Where asks about a place."
+      },
+      {
+       "t": "Table",
+       "why": "Table is a thing."
+      },
+      {
+       "t": "Happy",
+       "why": "Happy is a feeling."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence is a question?",
+     "choices": [
+      {
+       "t": "Who ate the cake?",
+       "ok": true,
+       "why": "It asks who."
+      },
+      {
+       "t": "Sam ate the cake.",
+       "why": "It tells who."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Finish the question: \"___ is your teacher?\"",
+     "choices": [
+      {
+       "t": "Who",
+       "ok": true,
+       "why": "Who asks about a person."
+      },
+      {
+       "t": "Blue",
+       "why": "Blue does not make a question."
+      },
+      {
+       "t": "Jump",
+       "why": "Jump does not ask anything."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Question jar",
+    "time": "10 min",
+    "materials": [
+     "A jar",
+     "Paper strips"
+    ],
+    "steps": [
+     "Write questions you wonder about on strips: Why do cats purr?",
+     "Put them in a jar.",
+     "Pull one out at dinner and talk about it.",
+     "Check each one ends with ?"
+    ]
+   },
+   "remember": "Questions end with a question mark. Who, what, where, when, why."
+  },
+  {
+   "id": "english-1-24",
+   "unit": "u5",
+   "skill": "grammar",
+   "title": "Joining with and",
+   "goal": "I can join two ideas with \"and\".",
+   "tags": {
+    "uae": "MoE KG2 English – capital letters, full stops, question marks; joining with \"and\"",
+    "uk": "Y1 English grammar – capital letters, full stops, question and exclamation marks, \"and\"",
+    "us": "CCSS L.K.1–2 – sentences, capitals and end punctuation",
+    "cbse": "Class 1 English – simple sentences",
+    "ib": "PYP Phase 1 – writing: conventions of print"
+   },
+   "story": [
+    [
+     "inky",
+     "I have a book. I have a pen. Two short sentences!"
+    ],
+    [
+     "buddy",
+     "You could say: I have a book and a pen!"
+    ],
+    [
+     "inky",
+     "Yes! \"and\" is a joining word. It glues ideas together."
+    ]
+   ],
+   "scene": "🐙🔗📚",
+   "activity": {
+    "type": "match",
+    "say": "Join the two ideas with \"and\".",
+    "pairs": [
+     [
+      "I like apples",
+      "and I like grapes."
+     ],
+     [
+      "The cat sat",
+      "and the dog ran."
+     ],
+     [
+      "We went to the beach",
+      "and we swam in the sea."
+     ],
+     [
+      "Dad cooked rice",
+      "and Mum made salad."
+     ]
+    ],
+    "explain": "\"and\" joins two ideas into one longer sentence."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which word joins these? \"I can hop ___ I can skip.\"",
+     "choices": [
+      {
+       "t": "and",
+       "ok": true,
+       "why": "\"and\" joins two ideas."
+      },
+      {
+       "t": "the",
+       "why": "\"the\" does not join ideas."
+      },
+      {
+       "t": "is",
+       "why": "\"is\" does not join ideas."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence uses \"and\" well?",
+     "choices": [
+      {
+       "t": "I have a cat and a dog.",
+       "ok": true,
+       "why": "Joins cat and dog together."
+      },
+      {
+       "t": "I have and a cat a dog.",
+       "why": "The words are mixed up."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Make a sentence.",
+     "items": [
+      "Sam",
+      "ran",
+      "and",
+      "jumped."
+     ],
+     "explain": "Sam ran and jumped."
+    },
+    {
+     "type": "choice",
+     "q": "What does \"and\" do?",
+     "choices": [
+      {
+       "t": "It joins words or ideas",
+       "ok": true,
+       "why": "Yes, it is a joining word."
+      },
+      {
+       "t": "It ends a sentence",
+       "why": "A full stop ends a sentence."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "And chains",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Take turns adding to a sentence with \"and\": \"I went to the shop and bought milk…\"",
+     "\"…and bread…\" \"…and a banana!\"",
+     "How long can your chain get?"
+    ]
+   },
+   "remember": "\"and\" joins two ideas together."
+  },
+  {
+   "id": "english-1-25",
+   "unit": "u5",
+   "skill": "grammar",
+   "title": "Describing words",
+   "goal": "I can use describing words (adjectives) like big, soft and shiny.",
+   "tags": {
+    "uae": "MoE KG2 English – capital letters, full stops, question marks; joining with \"and\"",
+    "uk": "Y1 English grammar – capital letters, full stops, question and exclamation marks, \"and\"",
+    "us": "CCSS L.K.1–2 – sentences, capitals and end punctuation",
+    "cbse": "Class 1 English – simple sentences",
+    "ib": "PYP Phase 1 – writing: conventions of print"
+   },
+   "story": [
+    [
+     "inky",
+     "\"A dog.\" Hmm, a bit boring."
+    ],
+    [
+     "buddy",
+     "\"A big, fluffy dog!\" Much better!"
+    ],
+    [
+     "inky",
+     "Describing words paint a picture in the reader's mind."
+    ]
+   ],
+   "scene": "🐙🎨🐶",
+   "activity": {
+    "type": "match",
+    "say": "Match each thing to a describing word that fits.",
+    "pairs": [
+     [
+      "🧸 teddy",
+      "soft"
+     ],
+     [
+      "🌶️ chilli",
+      "spicy"
+     ],
+     [
+      "🧊 ice",
+      "cold"
+     ],
+     [
+      "🐘 elephant",
+      "huge"
+     ],
+     [
+      "⭐ star",
+      "shiny"
+     ]
+    ],
+    "explain": "Describing words tell us more: how things look, feel, taste or sound."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a describing word?",
+     "choices": [
+      {
+       "t": "fluffy",
+       "ok": true,
+       "why": "fluffy describes how something feels."
+      },
+      {
+       "t": "jump",
+       "why": "jump is a doing word."
+      },
+      {
+       "t": "cat",
+       "why": "cat is a thing (noun)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Pick the best word: \"The ___ sun is hot.\"",
+     "choices": [
+      {
+       "t": "bright",
+       "ok": true,
+       "why": "bright describes the sun."
+      },
+      {
+       "t": "run",
+       "why": "run is a doing word."
+      },
+      {
+       "t": "table",
+       "why": "table does not fit."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence paints a better picture?",
+     "choices": [
+      {
+       "t": "The tiny brown mouse ran.",
+       "ok": true,
+       "why": "tiny and brown help us picture it."
+      },
+      {
+       "t": "The mouse ran.",
+       "why": "It is fine but tells us less."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A lemon tastes…",
+     "choices": [
+      {
+       "t": "sour",
+       "ok": true,
+       "why": "Lemons are sour."
+      },
+      {
+       "t": "sweet like honey",
+       "why": "Lemons are sour, not sweet."
+      },
+      {
+       "t": "furry",
+       "why": "Lemons are not furry."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Feely bag",
+    "time": "10 min",
+    "materials": [
+     "A bag",
+     "Things with different textures"
+    ],
+    "steps": [
+     "Put soft, rough, smooth and bumpy things in a bag.",
+     "Feel one without looking. Use 2 describing words for it.",
+     "Guess what it is, then look!"
+    ]
+   },
+   "remember": "Describing words help readers picture things."
+  },
+  {
+   "id": "english-1-26",
+   "unit": "u6",
+   "skill": "writing",
+   "title": "Writing my name",
+   "goal": "I can write my name starting with a capital letter.",
+   "tags": {
+    "uae": "MoE KG English writing – name, labels, CVC words; say a sentence then write it",
+    "uk": "Reception/Y1 writing – write labels, lists and simple sentences using known sounds",
+    "us": "CCSS W.K.2–3, L.K.2d – draw, dictate and write; spell simple words phonetically",
+    "cbse": "Class 1 English – early writing",
+    "ib": "PYP Phase 1 – writing: communicating with marks and words"
+   },
+   "story": [
+    [
+     "inky",
+     "Your name is the most important word you can write!"
+    ],
+    [
+     "buddy",
+     "{name} starts with a big letter."
+    ],
+    [
+     "inky",
+     "Yes. Start at the top, go down and round. Let's practise."
+    ]
+   ],
+   "scene": "🐙✏️📛",
+   "activity": {
+    "type": "order",
+    "say": "Put the steps for writing your name in order.",
+    "items": [
+     "✋ Sit up and hold the pencil with a tripod grip",
+     "🔠 Write the first letter as a capital",
+     "🔡 Write the rest in small letters",
+     "👀 Check it and smile!"
+    ],
+    "explain": "Good grip, capital first, small letters next, then check."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you hold a pencil?",
+     "choices": [
+      {
+       "t": "✍️ with thumb and two fingers (tripod)",
+       "ok": true,
+       "why": "The tripod grip gives good control."
+      },
+      {
+       "t": "✊ in a fist",
+       "why": "A fist grip is hard to control."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Your name starts with…",
+     "choices": [
+      {
+       "t": "a capital letter",
+       "ok": true,
+       "why": "Names start big!"
+      },
+      {
+       "t": "a full stop",
+       "why": "Full stops go at the end of sentences."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which name is written correctly?",
+     "choices": [
+      {
+       "t": "Layla",
+       "ok": true,
+       "why": "Capital L, then small letters."
+      },
+      {
+       "t": "layla",
+       "why": "Names need a capital."
+      },
+      {
+       "t": "LAYLA",
+       "why": "Use small letters after the first one."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where do most letters start?",
+     "choices": [
+      {
+       "t": "At the top",
+       "ok": true,
+       "why": "Most letters start at the top and go down."
+      },
+      {
+       "t": "At the bottom",
+       "why": "Most letters start at the top."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Name art",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Crayons or paint",
+     "Play dough (optional)"
+    ],
+    "steps": [
+     "Write your name big and colourful.",
+     "Make the letters out of play dough.",
+     "Sign your name on a drawing like an artist!"
+    ]
+   },
+   "remember": "My name starts with a capital letter. I write it with a tripod grip."
+  },
+  {
+   "id": "english-1-27",
+   "unit": "u6",
+   "skill": "spelling",
+   "title": "Labels",
+   "goal": "I can write labels using the sounds I hear.",
+   "tags": {
+    "uae": "MoE KG English writing – name, labels, CVC words; say a sentence then write it",
+    "uk": "Reception/Y1 writing – write labels, lists and simple sentences using known sounds",
+    "us": "CCSS W.K.2–3, L.K.2d – draw, dictate and write; spell simple words phonetically",
+    "cbse": "Class 1 English – early writing",
+    "ib": "PYP Phase 1 – writing: communicating with marks and words"
+   },
+   "story": [
+    [
+     "inky",
+     "Scientists and artists label pictures so others understand."
+    ],
+    [
+     "buddy",
+     "I can label my drawing of a cat: c-a-t!"
+    ],
+    [
+     "inky",
+     "Say the word slowly, hear each sound, and write a letter for it."
+    ]
+   ],
+   "scene": "🐙🏷️🖍️",
+   "activity": {
+    "type": "match",
+    "say": "Which label goes with each picture?",
+    "pairs": [
+     [
+      "🐱",
+      "cat"
+     ],
+     [
+      "☀️",
+      "sun"
+     ],
+     [
+      "🐷",
+      "pig"
+     ],
+     [
+      "🛏️",
+      "bed"
+     ],
+     [
+      "🎩",
+      "hat"
+     ]
+    ],
+    "explain": "Say the word slowly: each sound gets a letter."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which spelling is right for 🐶?",
+     "choices": [
+      {
+       "t": "dog",
+       "ok": true,
+       "why": "d-o-g."
+      },
+      {
+       "t": "dg",
+       "why": "You need a letter for the middle sound o."
+      },
+      {
+       "t": "bog",
+       "why": "The first sound is d, not b."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How many sounds in \"map\"?",
+     "choices": [
+      {
+       "t": "3",
+       "ok": true,
+       "why": "m-a-p."
+      },
+      {
+       "t": "2",
+       "why": "Say it slowly: m-a-p is 3 sounds."
+      },
+      {
+       "t": "4",
+       "why": "m-a-p is 3 sounds."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which label fits 🖊️?",
+     "choices": [
+      {
+       "t": "pen",
+       "ok": true,
+       "why": "p-e-n."
+      },
+      {
+       "t": "pin",
+       "why": "pin is a different thing."
+      },
+      {
+       "t": "pan",
+       "why": "pan is for cooking."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is the first step to spell a word?",
+     "choices": [
+      {
+       "t": "Say it slowly and listen",
+       "ok": true,
+       "why": "Then write a letter for each sound."
+      },
+      {
+       "t": "Guess any letters",
+       "why": "Listen to the sounds first."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Label the room",
+    "time": "15 min",
+    "materials": [
+     "Sticky notes",
+     "Pencil"
+    ],
+    "steps": [
+     "Choose 5 things: bed, cup, mat, box, pen.",
+     "Say each word slowly and write its sounds on a sticky note.",
+     "Stick the label on. It is OK if the spelling is not perfect yet: sounds first!"
+    ]
+   },
+   "remember": "I say the word slowly and write a letter for each sound."
+  },
+  {
+   "id": "english-1-28",
+   "unit": "u6",
+   "skill": "writing",
+   "title": "Say it, then write it",
+   "goal": "I can say a sentence out loud, then write it.",
+   "tags": {
+    "uae": "MoE KG English writing – name, labels, CVC words; say a sentence then write it",
+    "uk": "Reception/Y1 writing – write labels, lists and simple sentences using known sounds",
+    "us": "CCSS W.K.2–3, L.K.2d – draw, dictate and write; spell simple words phonetically",
+    "cbse": "Class 1 English – early writing",
+    "ib": "PYP Phase 1 – writing: communicating with marks and words"
+   },
+   "story": [
+    [
+     "inky",
+     "Writers say their sentence first, then write it."
+    ],
+    [
+     "buddy",
+     "Say it, count the words, write it, check it!"
+    ],
+    [
+     "inky",
+     "Perfect. Let's try with a sentence about a pet."
+    ]
+   ],
+   "scene": "🐙🗣️✍️",
+   "activity": {
+    "type": "order",
+    "say": "Put the writing steps in order.",
+    "items": [
+     "🗣️ Say the sentence out loud",
+     "✋ Count the words on your fingers",
+     "✍️ Write it, word by word",
+     "👀 Read it back and check"
+    ],
+    "explain": "Say it, count it, write it, check it!"
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many words in \"I can see a bus.\"?",
+     "answer": 5,
+     "explain": "I / can / see / a / bus: 5 words.",
+     "traps": {
+      "4": "Count again on your fingers: I, can, see, a, bus."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "What do you leave between words?",
+     "choices": [
+      {
+       "t": "A finger space",
+       "ok": true,
+       "why": "Spaces make words easy to read."
+      },
+      {
+       "t": "Nothing",
+       "why": "Words need spaces between them."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is easier to read?",
+     "choices": [
+      {
+       "t": "I like red jam.",
+       "ok": true,
+       "why": "Spaces between words!"
+      },
+      {
+       "t": "Ilikeredjam.",
+       "why": "With no spaces it is hard to read."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "After writing, what do you do?",
+     "choices": [
+      {
+       "t": "Read it back to check",
+       "ok": true,
+       "why": "Good writers always check."
+      },
+      {
+       "t": "Throw it away",
+       "why": "Read and check, then share it!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sentence of the day",
+    "time": "10 min a day",
+    "materials": [
+     "A small notebook"
+    ],
+    "steps": [
+     "Each day, say one sentence about your day.",
+     "Count the words on your fingers.",
+     "Write it with finger spaces (a grown-up can help).",
+     "Draw a picture to go with it."
+    ]
+   },
+   "remember": "Say it, count it, write it, check it."
+  },
+  {
+   "id": "english-1-29",
+   "unit": "u6",
+   "skill": "writing",
+   "title": "Making a list",
+   "goal": "I can write a list, one thing on each line.",
+   "tags": {
+    "uae": "MoE KG English writing – name, labels, CVC words; say a sentence then write it",
+    "uk": "Reception/Y1 writing – write labels, lists and simple sentences using known sounds",
+    "us": "CCSS W.K.2–3, L.K.2d – draw, dictate and write; spell simple words phonetically",
+    "cbse": "Class 1 English – early writing",
+    "ib": "PYP Phase 1 – writing: communicating with marks and words"
+   },
+   "story": [
+    [
+     "inky",
+     "We are going on a picnic! What shall we take?"
+    ],
+    [
+     "buddy",
+     "A list helps us remember!"
+    ],
+    [
+     "inky",
+     "Lists go down the page, one thing on each line."
+    ]
+   ],
+   "scene": "🐙📝🧺",
+   "activity": {
+    "type": "picker",
+    "say": "Pack the picnic list: pick 4 things we need for a picnic.",
+    "groups": [
+     {
+      "name": "Picnic things",
+      "em": "🧺",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "🥪 sandwiches",
+      "group": 0
+     },
+     {
+      "t": "💧 water",
+      "group": 0
+     },
+     {
+      "t": "🍎 fruit",
+      "group": 0
+     },
+     {
+      "t": "🧺 blanket",
+      "group": 0
+     },
+     {
+      "t": "🛁 bath",
+      "group": -1,
+      "why": "A bath is too big for a picnic!"
+     },
+     {
+      "t": "🛏️ bed",
+      "group": -1,
+      "why": "Beds stay at home."
+     },
+     {
+      "t": "📺 TV",
+      "group": -1,
+      "why": "We do not need a TV at a picnic."
+     }
+    ],
+    "explain": "A list keeps our ideas tidy: one thing on each line.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How is a list written?",
+     "choices": [
+      {
+       "t": "One thing on each line",
+       "ok": true,
+       "why": "Easy to read and tick off."
+      },
+      {
+       "t": "All squashed in one line",
+       "why": "Lists go down the page."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a good shopping list item?",
+     "choices": [
+      {
+       "t": "milk",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Once upon a time",
+       "why": "That is a story start."
+      },
+      {
+       "t": "The end",
+       "why": "That ends a story."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What can we do when we get each thing?",
+     "choices": [
+      {
+       "t": "✅ tick it off",
+       "ok": true,
+       "why": "Ticking helps us keep track."
+      },
+      {
+       "t": "🗑️ throw the list away",
+       "why": "Keep it until everything is ticked."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why write lists?",
+     "choices": [
+      {
+       "t": "To help us remember",
+       "ok": true,
+       "why": "Lists are reminders."
+      },
+      {
+       "t": "To make things messy",
+       "why": "Lists keep things tidy."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Real shopping list",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Pencil"
+    ],
+    "steps": [
+     "Before the next shopping trip, write the list together.",
+     "Your child writes 3 items using sounds.",
+     "Take it to the shop and tick items off!"
+    ]
+   },
+   "remember": "A list has one thing on each line."
+  },
+  {
+   "id": "english-1-30",
+   "unit": "u6",
+   "skill": "writing",
+   "title": "Telling about my day",
+   "goal": "I can write two sentences about something I did, in order.",
+   "tags": {
+    "uae": "MoE KG English writing – name, labels, CVC words; say a sentence then write it",
+    "uk": "Reception/Y1 writing – write labels, lists and simple sentences using known sounds",
+    "us": "CCSS W.K.2–3, L.K.2d – draw, dictate and write; spell simple words phonetically",
+    "cbse": "Class 1 English – early writing",
+    "ib": "PYP Phase 1 – writing: communicating with marks and words"
+   },
+   "story": [
+    [
+     "inky",
+     "Writers tell about real things that happened. That is a recount."
+    ],
+    [
+     "buddy",
+     "Like: First I swam. Then I had ice cream!"
+    ],
+    [
+     "inky",
+     "Yum! \"First\" and \"then\" help readers follow the order."
+    ]
+   ],
+   "scene": "🐙🏖️🍦",
+   "activity": {
+    "type": "order",
+    "say": "Put Omar's day at the beach in order.",
+    "items": [
+     "First we packed a bag.",
+     "Then we drove to the beach.",
+     "Next we swam in the sea.",
+     "Last we ate ice cream."
+    ],
+    "explain": "First, then, next, last tell the order."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which word shows what happened first?",
+     "choices": [
+      {
+       "t": "First",
+       "ok": true,
+       "why": "First starts a recount."
+      },
+      {
+       "t": "Last",
+       "why": "Last is for the end."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A recount tells…",
+     "choices": [
+      {
+       "t": "what really happened",
+       "ok": true,
+       "why": "Yes, about a real event."
+      },
+      {
+       "t": "a made-up fairy tale",
+       "why": "That is a story."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Order the time words.",
+     "items": [
+      "First",
+      "Then",
+      "Last"
+     ],
+     "explain": "First, then, last."
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence is about the past?",
+     "choices": [
+      {
+       "t": "I played in the park.",
+       "ok": true,
+       "why": "played tells us it already happened."
+      },
+      {
+       "t": "I will play tomorrow.",
+       "why": "will play is in the future."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Weekend recount",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Crayons"
+    ],
+    "steps": [
+     "Fold paper into 3 boxes.",
+     "Draw 3 things you did at the weekend, in order.",
+     "Write a sentence under each: First… Then… Last…",
+     "Read it to someone in your family."
+    ]
+   },
+   "remember": "First, then, next, last: time words put my writing in order."
+  }
+ ]
+}

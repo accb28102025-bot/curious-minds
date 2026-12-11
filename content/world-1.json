@@ -1,0 +1,3790 @@
+{
+ "module": "world",
+ "band": 1,
+ "units": [
+  {
+   "id": "u1",
+   "title": "All about me",
+   "skill": "me"
+  },
+  {
+   "id": "u2",
+   "title": "My family and home",
+   "skill": "me"
+  },
+  {
+   "id": "u3",
+   "title": "My country, the UAE",
+   "skill": "uae"
+  },
+  {
+   "id": "u4",
+   "title": "Our heritage",
+   "skill": "heritage"
+  },
+  {
+   "id": "u5",
+   "title": "Being a good friend",
+   "skill": "values"
+  },
+  {
+   "id": "u6",
+   "title": "Helpers and friends around the world",
+   "skill": "cultures"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "world-1-01",
+   "unit": "u1",
+   "skill": "me",
+   "title": "I am special",
+   "goal": "I can say what makes me, me.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – the individual: identity, body, feelings, growing up",
+    "uk": "EYFS Understanding the World – past and present: myself; PSED – self-awareness",
+    "us": "C3 / NCSS Kindergarten – individual development and identity",
+    "cbse": "Balvatika – NCF-FS: Me and my body",
+    "ib": "PYP Who we are (Early Years)"
+   },
+   "story": [
+    [
+     "saqr",
+     "As-salaamu alaykum! I'm Saqr the falcon. 🦅 I fly high and see the whole world."
+    ],
+    [
+     "saqr",
+     "From up here I see lots of children. Every one is different and special!"
+    ],
+    [
+     "buddy",
+     "What makes me special, Saqr?"
+    ],
+    [
+     "saqr",
+     "Let's find out! Your name, your face, what you love, what you are good at."
+    ]
+   ],
+   "scene": "🦅🧒⭐",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things that make a person special.",
+    "groups": [
+     {
+      "name": "Special",
+      "em": "⭐",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "My name",
+      "group": 0
+     },
+     {
+      "t": "What I love to do",
+      "group": 0
+     },
+     {
+      "t": "My kind heart",
+      "group": 0
+     },
+     {
+      "t": "The colour of the sky",
+      "group": -1,
+      "why": "The sky is the same for everyone."
+     },
+     {
+      "t": "A toy in the shop",
+      "group": -1,
+      "why": "A shop toy is not part of you."
+     }
+    ],
+    "explain": "Your name, your likes and your heart make you special.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Is everyone exactly the same?",
+     "choices": [
+      {
+       "t": "👎 No, everyone is different",
+       "ok": true,
+       "why": "And that is wonderful!"
+      },
+      {
+       "t": "👍 Yes",
+       "why": "Look around: we are all different."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is something you are good at?",
+     "choices": [
+      {
+       "t": "🏃 Running fast",
+       "ok": true,
+       "why": "Everyone has things they are good at."
+      },
+      {
+       "t": "🌧️ Making rain",
+       "why": "Nobody can make rain!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If someone is different from you, you…",
+     "choices": [
+      {
+       "t": "😊 learn about them",
+       "ok": true,
+       "why": "Different is interesting!"
+      },
+      {
+       "t": "🙅 laugh at them",
+       "why": "That would hurt their feelings."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "All about me poster",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Crayons",
+     "A photo (optional)"
+    ],
+    "steps": [
+     "Draw yourself in the middle.",
+     "Add your name, age and favourite food.",
+     "Draw something you are good at.",
+     "Hang it up!"
+    ]
+   },
+   "remember": "I am special. Everyone is different, and that is wonderful."
+  },
+  {
+   "id": "world-1-02",
+   "unit": "u1",
+   "skill": "me",
+   "title": "My amazing body",
+   "goal": "I can name body parts and how I keep my body healthy.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – the individual: identity, body, feelings, growing up",
+    "uk": "EYFS Understanding the World – past and present: myself; PSED – self-awareness",
+    "us": "C3 / NCSS Kindergarten – individual development and identity",
+    "cbse": "Balvatika – NCF-FS: Me and my body",
+    "ib": "PYP Who we are (Early Years)"
+   },
+   "story": [
+    [
+     "saqr",
+     "Your body is amazing! It lets you run, hug, eat and learn."
+    ],
+    [
+     "buddy",
+     "My eyes see, my ears hear, my legs jump!"
+    ],
+    [
+     "saqr",
+     "We keep our bodies healthy with good food, water, sleep, play and washing."
+    ]
+   ],
+   "scene": "🦅🧍💪",
+   "activity": {
+    "type": "match",
+    "say": "Match each body part to what it does.",
+    "pairs": [
+     [
+      "👁️ eyes",
+      "see"
+     ],
+     [
+      "👂 ears",
+      "hear"
+     ],
+     [
+      "👃 nose",
+      "smell"
+     ],
+     [
+      "👅 tongue",
+      "taste"
+     ],
+     [
+      "✋ hands",
+      "touch"
+     ]
+    ],
+    "explain": "Our five senses: see, hear, smell, taste, touch."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which keeps your body healthy?",
+     "choices": [
+      {
+       "t": "💧 Drinking water",
+       "ok": true,
+       "why": "Water is great for you."
+      },
+      {
+       "t": "🍬 Lots of sweets",
+       "why": "Sweets are a sometimes treat."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "When should you wash your hands?",
+     "choices": [
+      {
+       "t": "🍽️ Before eating",
+       "ok": true,
+       "why": "Clean hands keep germs away."
+      },
+      {
+       "t": "😴 Only at bedtime",
+       "why": "Wash before eating and after the toilet too."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many senses do we have?",
+     "answer": 5,
+     "explain": "See, hear, smell, taste, touch."
+    }
+   ],
+   "home": {
+    "title": "Senses walk",
+    "time": "15 min",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Walk around your home or garden.",
+     "Find something to see, hear, smell, taste and touch.",
+     "Which was your favourite?"
+    ]
+   },
+   "remember": "My body is amazing. I keep it healthy with water, food, sleep, play and washing."
+  },
+  {
+   "id": "world-1-03",
+   "unit": "u1",
+   "skill": "me",
+   "title": "Growing up",
+   "goal": "I can put pictures of growing up in order.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – the individual: identity, body, feelings, growing up",
+    "uk": "EYFS Understanding the World – past and present: myself; PSED – self-awareness",
+    "us": "C3 / NCSS Kindergarten – individual development and identity",
+    "cbse": "Balvatika – NCF-FS: Me and my body",
+    "ib": "PYP Who we are (Early Years)"
+   },
+   "story": [
+    [
+     "saqr",
+     "Once you were a tiny baby! Now you are bigger and can do so much more."
+    ],
+    [
+     "buddy",
+     "Baby, toddler, child… then grown-up!"
+    ],
+    [
+     "saqr",
+     "Every year you grow and learn new things."
+    ]
+   ],
+   "scene": "🦅👶🧒",
+   "activity": {
+    "type": "order",
+    "say": "Put the growing-up pictures in order.",
+    "items": [
+     "👶 baby",
+     "🧒 toddler",
+     "👦 child",
+     "🧑 teenager",
+     "👨 grown-up",
+     "👴 grandparent"
+    ],
+    "explain": "We grow from baby to grandparent."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What can you do now that a baby can't?",
+     "choices": [
+      {
+       "t": "🗣️ Talk",
+       "ok": true,
+       "why": "Babies can't talk yet."
+      },
+      {
+       "t": "😴 Sleep",
+       "why": "Babies sleep a lot too!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who is oldest?",
+     "choices": [
+      {
+       "t": "👵 Grandma",
+       "ok": true,
+       "why": "Grandparents are older than parents."
+      },
+      {
+       "t": "👧 Big sister",
+       "why": "Grandma is older."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Do you keep learning as you grow?",
+     "choices": [
+      {
+       "t": "👍 Yes, always!",
+       "ok": true,
+       "why": "Even grown-ups learn new things."
+      },
+      {
+       "t": "👎 No",
+       "why": "Everyone keeps learning."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Baby photos",
+    "time": "15 min",
+    "materials": [
+     "Family photos"
+    ],
+    "steps": [
+     "Look at your baby photos with a grown-up.",
+     "What could you do then? What can you do now?",
+     "Ask: what was my first word?"
+    ]
+   },
+   "remember": "I grow from a baby to a child to a grown-up, and I keep learning."
+  },
+  {
+   "id": "world-1-04",
+   "unit": "u1",
+   "skill": "me",
+   "title": "My feelings",
+   "goal": "I can name feelings and know they are all OK.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – the individual: identity, body, feelings, growing up",
+    "uk": "EYFS Understanding the World – past and present: myself; PSED – self-awareness",
+    "us": "C3 / NCSS Kindergarten – individual development and identity",
+    "cbse": "Balvatika – NCF-FS: Me and my body",
+    "ib": "PYP Who we are (Early Years)"
+   },
+   "story": [
+    [
+     "saqr",
+     "Everyone has feelings: happy, sad, angry, scared, excited."
+    ],
+    [
+     "buddy",
+     "Sometimes I feel cross when I lose a game."
+    ],
+    [
+     "saqr",
+     "All feelings are OK. What matters is what we do with them."
+    ]
+   ],
+   "scene": "🦅😀😢",
+   "activity": {
+    "type": "match",
+    "say": "Match each face to its feeling.",
+    "pairs": [
+     [
+      "😀",
+      "happy"
+     ],
+     [
+      "😢",
+      "sad"
+     ],
+     [
+      "😠",
+      "angry"
+     ],
+     [
+      "😨",
+      "scared"
+     ],
+     [
+      "🤩",
+      "excited"
+     ]
+    ],
+    "explain": "Faces show feelings."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "You feel angry. What helps?",
+     "choices": [
+      {
+       "t": "😮‍💨 Take deep breaths",
+       "ok": true,
+       "why": "Breathing calms the body."
+      },
+      {
+       "t": "👊 Hit something",
+       "why": "That can hurt someone."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Your friend looks sad. You can…",
+     "choices": [
+      {
+       "t": "🤗 ask if they are OK",
+       "ok": true,
+       "why": "Kind!"
+      },
+      {
+       "t": "🙈 ignore them",
+       "why": "They might need a friend."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is it OK to feel scared sometimes?",
+     "choices": [
+      {
+       "t": "👍 Yes",
+       "ok": true,
+       "why": "Everyone feels scared sometimes."
+      },
+      {
+       "t": "👎 No",
+       "why": "All feelings are OK."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Feelings faces",
+    "time": "10 min",
+    "materials": [
+     "Paper plates or paper"
+    ],
+    "steps": [
+     "Draw 4 feeling faces.",
+     "Act out each feeling.",
+     "Tell a grown-up a time you felt each one."
+    ]
+   },
+   "remember": "All feelings are OK. I can name them and calm down when I need to."
+  },
+  {
+   "id": "world-1-05",
+   "unit": "u1",
+   "skill": "me",
+   "title": "What I want to be",
+   "goal": "I can talk about jobs and what I might like to do.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – the individual: identity, body, feelings, growing up",
+    "uk": "EYFS Understanding the World – past and present: myself; PSED – self-awareness",
+    "us": "C3 / NCSS Kindergarten – individual development and identity",
+    "cbse": "Balvatika – NCF-FS: Me and my body",
+    "ib": "PYP Who we are (Early Years)"
+   },
+   "story": [
+    [
+     "saqr",
+     "When you grow up you could be a doctor, a pilot, a teacher, an astronaut…"
+    ],
+    [
+     "buddy",
+     "The UAE sent astronauts to space!"
+    ],
+    [
+     "saqr",
+     "Yes! Hazza Al Mansouri was the first Emirati in space. What do YOU dream of?"
+    ]
+   ],
+   "scene": "🦅🚀👩‍⚕️",
+   "activity": {
+    "type": "match",
+    "say": "Match the job to the tool.",
+    "pairs": [
+     [
+      "👩‍⚕️ doctor",
+      "🩺 stethoscope"
+     ],
+     [
+      "👨‍🚒 firefighter",
+      "🚒 fire engine"
+     ],
+     [
+      "👩‍🏫 teacher",
+      "📚 books"
+     ],
+     [
+      "👨‍🍳 chef",
+      "🍳 pan"
+     ],
+     [
+      "👩‍🚀 astronaut",
+      "🚀 rocket"
+     ]
+    ],
+    "explain": "Every job has special tools."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Who helps sick people?",
+     "choices": [
+      {
+       "t": "👩‍⚕️ a doctor",
+       "ok": true,
+       "why": "Doctors help us get well."
+      },
+      {
+       "t": "👨‍🍳 a chef",
+       "why": "Chefs cook food."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who flies a plane?",
+     "choices": [
+      {
+       "t": "👨‍✈️ a pilot",
+       "ok": true,
+       "why": "Pilots fly planes."
+      },
+      {
+       "t": "👩‍🏫 a teacher",
+       "why": "Teachers help us learn."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Can girls and boys do any job?",
+     "choices": [
+      {
+       "t": "👍 Yes!",
+       "ok": true,
+       "why": "Anyone can follow their dream."
+      },
+      {
+       "t": "👎 No",
+       "why": "All jobs are for everyone."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Dress-up day",
+    "time": "20 min",
+    "materials": [
+     "Dress-up clothes"
+    ],
+    "steps": [
+     "Dress up as a job you like.",
+     "Tell your family what you do all day.",
+     "Ask a grown-up about their job."
+    ]
+   },
+   "remember": "I can be anything I work hard for."
+  },
+  {
+   "id": "world-1-06",
+   "unit": "u2",
+   "skill": "me",
+   "title": "My family",
+   "goal": "I can talk about the people in my family.",
+   "tags": {
+    "uae": "MoE KG Social Studies – family roles, home, Emirati family values",
+    "uk": "EYFS Understanding the World – people, culture and communities: families",
+    "us": "NCSS K – families and roles",
+    "cbse": "Balvatika – My family",
+    "ib": "PYP Who we are – relationships"
+   },
+   "story": [
+    [
+     "saqr",
+     "Families come in all shapes and sizes."
+    ],
+    [
+     "saqr",
+     "Some families are big, some are small. Some live with grandparents, cousins, or just one parent."
+    ],
+    [
+     "buddy",
+     "My family is special to me!"
+    ],
+    [
+     "saqr",
+     "In the UAE, families often gather on Fridays to eat together."
+    ]
+   ],
+   "scene": "🦅👨‍👩‍👧‍👦❤️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things families do for each other.",
+    "groups": [
+     {
+      "name": "Families do",
+      "em": "❤️",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Love and care",
+      "group": 0
+     },
+     {
+      "t": "Share meals",
+      "group": 0
+     },
+     {
+      "t": "Help each other",
+      "group": 0
+     },
+     {
+      "t": "Never talk",
+      "group": -1,
+      "why": "Families talk and listen."
+     },
+     {
+      "t": "Always fight",
+      "group": -1,
+      "why": "Families sometimes argue but they make up."
+     }
+    ],
+    "explain": "Families love, share and help.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Are all families the same?",
+     "choices": [
+      {
+       "t": "👎 No",
+       "ok": true,
+       "why": "Families come in many shapes and sizes."
+      },
+      {
+       "t": "👍 Yes",
+       "why": "Every family is different."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who are your mum's parents?",
+     "choices": [
+      {
+       "t": "👵👴 Your grandparents",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "👦👧 Your cousins",
+       "why": "Cousins are your aunt or uncle's children."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good way to show love to family:",
+     "choices": [
+      {
+       "t": "🤗 Help and say kind words",
+       "ok": true,
+       "why": "Lovely!"
+      },
+      {
+       "t": "🙉 Never listen",
+       "why": "Listening shows love."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family tree",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Family photos (optional)"
+    ],
+    "steps": [
+     "Draw a tree.",
+     "Put yourself and your family on its branches.",
+     "Ask a grandparent a story from when they were small."
+    ]
+   },
+   "remember": "Families come in all shapes and sizes. They love, share and help."
+  },
+  {
+   "id": "world-1-07",
+   "unit": "u2",
+   "skill": "me",
+   "title": "Helping at home",
+   "goal": "I can help my family at home.",
+   "tags": {
+    "uae": "MoE KG Social Studies – family roles, home, Emirati family values",
+    "uk": "EYFS Understanding the World – people, culture and communities: families",
+    "us": "NCSS K – families and roles",
+    "cbse": "Balvatika – My family",
+    "ib": "PYP Who we are – relationships"
+   },
+   "story": [
+    [
+     "saqr",
+     "A home works best when everyone helps."
+    ],
+    [
+     "buddy",
+     "I can tidy my toys!"
+    ],
+    [
+     "saqr",
+     "Yes! And set the table, water plants, feed the cat. Even small helpers make a big difference."
+    ]
+   ],
+   "scene": "🦅🏠🧹",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 jobs a child your age can do at home.",
+    "groups": [
+     {
+      "name": "I can help",
+      "em": "🙋",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Tidy my toys",
+      "group": 0
+     },
+     {
+      "t": "Set the table",
+      "group": 0
+     },
+     {
+      "t": "Water the plants",
+      "group": 0
+     },
+     {
+      "t": "Put clothes in the basket",
+      "group": 0
+     },
+     {
+      "t": "Drive the car",
+      "group": -1,
+      "why": "Only grown-ups drive."
+     },
+     {
+      "t": "Use the hot oven",
+      "group": -1,
+      "why": "Ovens are for grown-ups."
+     }
+    ],
+    "explain": "Children can help in many safe ways.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "After playing, you should…",
+     "choices": [
+      {
+       "t": "🧸 tidy up",
+       "ok": true,
+       "why": "Put toys back."
+      },
+      {
+       "t": "🏃 run away",
+       "why": "Tidying is your job."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Helping at home makes your family feel…",
+     "choices": [
+      {
+       "t": "😊 happy",
+       "ok": true,
+       "why": "Helping shows you care."
+      },
+      {
+       "t": "😠 angry",
+       "why": "Helping makes people happy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which job is NOT safe for children?",
+     "choices": [
+      {
+       "t": "🔪 Using sharp knives",
+       "ok": true,
+       "why": "Leave knives to grown-ups."
+      },
+      {
+       "t": "🧦 Matching socks",
+       "why": "That is safe and fun!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Helper chart",
+    "time": "1 week",
+    "materials": [
+     "Paper",
+     "Stickers"
+    ],
+    "steps": [
+     "Make a chart with 3 jobs.",
+     "Do one job each day.",
+     "Add a sticker when you finish!"
+    ]
+   },
+   "remember": "Everyone helps at home. Even small jobs make a big difference."
+  },
+  {
+   "id": "world-1-08",
+   "unit": "u2",
+   "skill": "me",
+   "title": "Our home",
+   "goal": "I can name rooms in a home and what we do in them.",
+   "tags": {
+    "uae": "MoE KG Social Studies – family roles, home, Emirati family values",
+    "uk": "EYFS Understanding the World – people, culture and communities: families",
+    "us": "NCSS K – families and roles",
+    "cbse": "Balvatika – My family",
+    "ib": "PYP Who we are – relationships"
+   },
+   "story": [
+    [
+     "saqr",
+     "Homes have different rooms for different things."
+    ],
+    [
+     "saqr",
+     "We cook in the kitchen, sleep in the bedroom and wash in the bathroom."
+    ],
+    [
+     "buddy",
+     "And many Emirati homes have a majlis for guests!"
+    ],
+    [
+     "saqr",
+     "Yes! The majlis is a sitting room where people meet, talk and drink Arabic coffee."
+    ]
+   ],
+   "scene": "🦅🏠🛋️",
+   "activity": {
+    "type": "match",
+    "say": "Match each room to what we do there.",
+    "pairs": [
+     [
+      "🍳 kitchen",
+      "cook"
+     ],
+     [
+      "🛏️ bedroom",
+      "sleep"
+     ],
+     [
+      "🛁 bathroom",
+      "wash"
+     ],
+     [
+      "🛋️ majlis",
+      "welcome guests"
+     ],
+     [
+      "🍽️ dining room",
+      "eat"
+     ]
+    ],
+    "explain": "Each room has a job."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where do you welcome guests in an Emirati home?",
+     "choices": [
+      {
+       "t": "🛋️ the majlis",
+       "ok": true,
+       "why": "The majlis is for guests."
+      },
+      {
+       "t": "🛁 the bathroom",
+       "why": "Not for guests!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where do you sleep?",
+     "choices": [
+      {
+       "t": "🛏️ bedroom",
+       "ok": true,
+       "why": "Sweet dreams!"
+      },
+      {
+       "t": "🍳 kitchen",
+       "why": "We cook there."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Homes in the old days in the UAE were made from…",
+     "choices": [
+      {
+       "t": "🌴 palm leaves (barasti)",
+       "ok": true,
+       "why": "Barasti houses kept cool."
+      },
+      {
+       "t": "🧱 glass",
+       "why": "Glass came much later."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Home map",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Draw a simple map of your home from above.",
+     "Label each room.",
+     "Mark your favourite spot with a star."
+    ]
+   },
+   "remember": "Each room has a job. The majlis is where we welcome guests."
+  },
+  {
+   "id": "world-1-09",
+   "unit": "u2",
+   "skill": "me",
+   "title": "Welcoming guests",
+   "goal": "I can welcome guests politely, the Emirati way.",
+   "tags": {
+    "uae": "MoE KG Social Studies – family roles, home, Emirati family values",
+    "uk": "EYFS Understanding the World – people, culture and communities: families",
+    "us": "NCSS K – families and roles",
+    "cbse": "Balvatika – My family",
+    "ib": "PYP Who we are – relationships"
+   },
+   "story": [
+    [
+     "saqr",
+     "Hospitality (karam) is very important in the UAE."
+    ],
+    [
+     "saqr",
+     "Guests are welcomed with a smile, Arabic coffee (gahwa) and dates."
+    ],
+    [
+     "buddy",
+     "And I say \"ahlan wa sahlan\"! Welcome!"
+    ],
+    [
+     "saqr",
+     "The coffee is served with the right hand, and guests shake the cup when they have had enough."
+    ]
+   ],
+   "scene": "🦅☕🌴",
+   "activity": {
+    "type": "order",
+    "say": "Put the welcome in order.",
+    "items": [
+     "🚪 Open the door with a smile",
+     "👋 Say \"ahlan wa sahlan\"",
+     "🛋️ Invite them to sit in the majlis",
+     "☕ Offer coffee and dates",
+     "👋 Say goodbye kindly"
+    ],
+    "explain": "Smile, greet, sit, serve, goodbye."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"ahlan wa sahlan\" means…",
+     "choices": [
+      {
+       "t": "Welcome!",
+       "ok": true,
+       "why": "A warm welcome."
+      },
+      {
+       "t": "Goodbye",
+       "why": "Goodbye is ma'a as-salaama."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is often served to guests?",
+     "choices": [
+      {
+       "t": "☕🌴 Arabic coffee and dates",
+       "ok": true,
+       "why": "Traditional welcome."
+      },
+      {
+       "t": "🍕 Pizza",
+       "why": "Not traditional!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which hand serves coffee?",
+     "choices": [
+      {
+       "t": "✋ The right hand",
+       "ok": true,
+       "why": "That is the custom."
+      },
+      {
+       "t": "🤚 The left hand",
+       "why": "The custom is the right hand."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Play host",
+    "time": "15 min",
+    "materials": [
+     "Cups",
+     "A snack"
+    ],
+    "steps": [
+     "Pretend your toys are guests.",
+     "Welcome them with \"ahlan wa sahlan\".",
+     "Serve a pretend coffee with your right hand."
+    ]
+   },
+   "remember": "Hospitality means welcoming guests warmly: ahlan wa sahlan!"
+  },
+  {
+   "id": "world-1-10",
+   "unit": "u2",
+   "skill": "me",
+   "title": "Respecting elders",
+   "goal": "I can show respect to grandparents and older people.",
+   "tags": {
+    "uae": "MoE KG Social Studies – family roles, home, Emirati family values",
+    "uk": "EYFS Understanding the World – people, culture and communities: families",
+    "us": "NCSS K – families and roles",
+    "cbse": "Balvatika – My family",
+    "ib": "PYP Who we are – relationships"
+   },
+   "story": [
+    [
+     "saqr",
+     "In the UAE, and in many cultures, we show great respect to older people."
+    ],
+    [
+     "saqr",
+     "We greet them first, stand up when they come in, and listen to their stories."
+    ],
+    [
+     "buddy",
+     "My grandpa knows so many stories!"
+    ],
+    [
+     "saqr",
+     "Grandparents carry our family's history."
+    ]
+   ],
+   "scene": "🦅👵👴",
+   "activity": {
+    "type": "scenario",
+    "say": "What shows respect?",
+    "scenes": [
+     {
+      "em": "👵",
+      "text": "Grandma walks into the room.",
+      "options": [
+       {
+        "t": "Stand up and greet her",
+        "good": true,
+        "result": "That shows respect."
+       },
+       {
+        "t": "Keep watching TV",
+        "good": false,
+        "result": "Look up and greet her."
+       }
+      ]
+     },
+     {
+      "em": "🍽️",
+      "text": "Food is served at a family meal.",
+      "options": [
+       {
+        "t": "Let elders take first",
+        "good": true,
+        "result": "Very respectful!"
+       },
+       {
+        "t": "Grab first",
+        "good": false,
+        "result": "Elders usually go first."
+       }
+      ]
+     },
+     {
+      "em": "🗣️",
+      "text": "Grandpa is telling a story.",
+      "options": [
+       {
+        "t": "Listen carefully",
+        "good": true,
+        "result": "He will love that."
+       },
+       {
+        "t": "Interrupt",
+        "good": false,
+        "result": "Wait for your turn."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why do we respect elders?",
+     "choices": [
+      {
+       "t": "💡 They have lots of wisdom and care for us",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "💰 They have money",
+       "why": "Respect is about who they are."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who should you greet first when you enter a room?",
+     "choices": [
+      {
+       "t": "👴 The oldest person",
+       "ok": true,
+       "why": "That is the custom."
+      },
+      {
+       "t": "🐱 The cat",
+       "why": "Greet the people first!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good question to ask a grandparent:",
+     "choices": [
+      {
+       "t": "❓ What was school like for you?",
+       "ok": true,
+       "why": "They will love telling you."
+      },
+      {
+       "t": "❓ Why are you old?",
+       "why": "That might feel rude."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Grandparent interview",
+    "time": "20 min",
+    "materials": [
+     "A grandparent or older relative (visit or call)"
+    ],
+    "steps": [
+     "Ask 3 questions about when they were young.",
+     "Listen carefully.",
+     "Draw one thing they told you."
+    ]
+   },
+   "remember": "I respect elders: greet them first, listen and help."
+  },
+  {
+   "id": "world-1-11",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "The UAE flag",
+   "goal": "I can name the colours of the UAE flag.",
+   "tags": {
+    "uae": "MoE KG Social Studies – national identity: flag, emirates, leaders, National Day (Eid Al Etihad)",
+    "uk": "EYFS Understanding the World – people and communities: our country",
+    "us": "NCSS K – civic symbols and celebrations",
+    "cbse": "Balvatika – My country",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "This is our flag! 🇦🇪 It has four colours: red, green, white and black."
+    ],
+    [
+     "buddy",
+     "Who made it?"
+    ],
+    [
+     "saqr",
+     "A young man called Abdullah Mohammed Al Maainah designed it when he was just 19!"
+    ],
+    [
+     "saqr",
+     "We celebrate Flag Day every November."
+    ]
+   ],
+   "scene": "🦅🇦🇪🎨",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 4 colours of the UAE flag.",
+    "groups": [
+     {
+      "name": "Flag colours",
+      "em": "🇦🇪",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "🟥 red",
+      "group": 0
+     },
+     {
+      "t": "🟩 green",
+      "group": 0
+     },
+     {
+      "t": "⬜ white",
+      "group": 0
+     },
+     {
+      "t": "⬛ black",
+      "group": 0
+     },
+     {
+      "t": "🟦 blue",
+      "group": -1,
+      "why": "Blue is not on the UAE flag."
+     },
+     {
+      "t": "🟨 yellow",
+      "group": -1,
+      "why": "Yellow is not on the UAE flag."
+     }
+    ],
+    "explain": "Red, green, white and black.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where is the red stripe?",
+     "choices": [
+      {
+       "t": "Down the side, next to the pole",
+       "ok": true,
+       "why": "The red band stands up straight."
+      },
+      {
+       "t": "Across the top",
+       "why": "Green is at the top."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many colours are on the flag?",
+     "answer": 4,
+     "explain": "Red, green, white, black."
+    },
+    {
+     "type": "choice",
+     "q": "Who designed the flag?",
+     "choices": [
+      {
+       "t": "Abdullah Mohammed Al Maainah",
+       "ok": true,
+       "why": "At just 19 years old!"
+      },
+      {
+       "t": "A falcon",
+       "why": "Ha! Not me!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Flag craft",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Red, green and black crayons"
+    ],
+    "steps": [
+     "Draw the flag the right way: red band by the pole, then green, white, black.",
+     "Wave it!",
+     "Spot flags on your street."
+    ]
+   },
+   "remember": "The UAE flag is red, green, white and black."
+  },
+  {
+   "id": "world-1-12",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Seven emirates",
+   "goal": "I can name the seven emirates.",
+   "tags": {
+    "uae": "MoE KG Social Studies – national identity: flag, emirates, leaders, National Day (Eid Al Etihad)",
+    "uk": "EYFS Understanding the World – people and communities: our country",
+    "us": "NCSS K – civic symbols and celebrations",
+    "cbse": "Balvatika – My country",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE is made of seven emirates, like seven friends holding hands."
+    ],
+    [
+     "saqr",
+     "Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah."
+    ],
+    [
+     "buddy",
+     "Abu Dhabi is the capital!"
+    ],
+    [
+     "saqr",
+     "Seven together make one country: the United Arab Emirates."
+    ]
+   ],
+   "scene": "🦅7️⃣🗺️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 7 emirates.",
+    "groups": [
+     {
+      "name": "Emirates",
+      "em": "🇦🇪",
+      "need": 7
+     }
+    ],
+    "items": [
+     {
+      "t": "Abu Dhabi",
+      "group": 0
+     },
+     {
+      "t": "Dubai",
+      "group": 0
+     },
+     {
+      "t": "Sharjah",
+      "group": 0
+     },
+     {
+      "t": "Ajman",
+      "group": 0
+     },
+     {
+      "t": "Umm Al Quwain",
+      "group": 0
+     },
+     {
+      "t": "Ras Al Khaimah",
+      "group": 0
+     },
+     {
+      "t": "Fujairah",
+      "group": 0
+     },
+     {
+      "t": "Paris",
+      "group": -1,
+      "why": "Paris is in France."
+     },
+     {
+      "t": "Cairo",
+      "group": -1,
+      "why": "Cairo is in Egypt."
+     }
+    ],
+    "explain": "Seven emirates make one UAE.",
+    "max": 7
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many emirates are there?",
+     "answer": 7,
+     "explain": "Seven emirates."
+    },
+    {
+     "type": "choice",
+     "q": "What is the capital of the UAE?",
+     "choices": [
+      {
+       "t": "Abu Dhabi",
+       "ok": true,
+       "why": "The capital!"
+      },
+      {
+       "t": "Dubai",
+       "why": "Dubai is a famous city, but Abu Dhabi is the capital."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which emirate do you live in?",
+     "choices": [
+      {
+       "t": "Any of the seven is right!",
+       "ok": true,
+       "why": "Great."
+      },
+      {
+       "t": "I don't know yet",
+       "why": "Ask a grown-up!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Emirate count",
+    "time": "10 min",
+    "materials": [
+     "Fingers!"
+    ],
+    "steps": [
+     "Count the 7 emirates on your fingers.",
+     "Which emirates have you visited?",
+     "Find each one on a map with a grown-up."
+    ]
+   },
+   "remember": "Seven emirates make one country: the UAE. Abu Dhabi is the capital."
+  },
+  {
+   "id": "world-1-13",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Sheikh Zayed",
+   "goal": "I can say who Sheikh Zayed was and why we remember him.",
+   "tags": {
+    "uae": "MoE KG Social Studies – national identity: flag, emirates, leaders, National Day (Eid Al Etihad)",
+    "uk": "EYFS Understanding the World – people and communities: our country",
+    "us": "NCSS K – civic symbols and celebrations",
+    "cbse": "Balvatika – My country",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "Sheikh Zayed bin Sultan Al Nahyan is called the father of the nation."
+    ],
+    [
+     "saqr",
+     "He brought the emirates together to make one country in 1971."
+    ],
+    [
+     "buddy",
+     "And he loved trees!"
+    ],
+    [
+     "saqr",
+     "Yes! He planted trees in the desert and cared for people and animals."
+    ]
+   ],
+   "scene": "🦅👳🌳",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things Sheikh Zayed is remembered for.",
+    "groups": [
+     {
+      "name": "Zayed",
+      "em": "⭐",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Uniting the emirates",
+      "group": 0
+     },
+     {
+      "t": "Planting trees in the desert",
+      "group": 0
+     },
+     {
+      "t": "Caring for people",
+      "group": 0
+     },
+     {
+      "t": "Inventing pizza",
+      "group": -1,
+      "why": "That was not him!"
+     },
+     {
+      "t": "Flying to the moon",
+      "group": -1,
+      "why": "No, though the UAE does explore space now."
+     }
+    ],
+    "explain": "Unity, nature and kindness.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Sheikh Zayed is called…",
+     "choices": [
+      {
+       "t": "the father of the nation",
+       "ok": true,
+       "why": "Baba Zayed."
+      },
+      {
+       "t": "the king of the sea",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What did Sheikh Zayed plant in the desert?",
+     "choices": [
+      {
+       "t": "🌳 Trees",
+       "ok": true,
+       "why": "Millions of trees and gardens."
+      },
+      {
+       "t": "🍦 Ice cream",
+       "why": "Ha!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is the big mosque in Abu Dhabi named after him?",
+     "choices": [
+      {
+       "t": "Sheikh Zayed Grand Mosque",
+       "ok": true,
+       "why": "A beautiful white mosque."
+      },
+      {
+       "t": "Burj Khalifa",
+       "why": "That is a tower in Dubai."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Plant a seed",
+    "time": "15 min (then daily)",
+    "materials": [
+     "A pot",
+     "Soil",
+     "A seed (bean, date seed, or flower)"
+    ],
+    "steps": [
+     "Plant a seed like Sheikh Zayed loved to do.",
+     "Water it each day.",
+     "Watch it grow!"
+    ]
+   },
+   "remember": "Sheikh Zayed united the emirates and loved nature."
+  },
+  {
+   "id": "world-1-14",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "National Day",
+   "goal": "I can say how we celebrate National Day on 2 December.",
+   "tags": {
+    "uae": "MoE KG Social Studies – national identity: flag, emirates, leaders, National Day (Eid Al Etihad)",
+    "uk": "EYFS Understanding the World – people and communities: our country",
+    "us": "NCSS K – civic symbols and celebrations",
+    "cbse": "Balvatika – My country",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "On 2 December 1971 the UAE became one country."
+    ],
+    [
+     "saqr",
+     "Every year we celebrate Eid Al Etihad, National Day!"
+    ],
+    [
+     "buddy",
+     "Fireworks, flags and dancing!"
+    ],
+    [
+     "saqr",
+     "Families wear traditional clothes, decorate cars and sing the national anthem."
+    ]
+   ],
+   "scene": "🦅🎆🇦🇪",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 ways people celebrate National Day.",
+    "groups": [
+     {
+      "name": "Celebrate",
+      "em": "🎉",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Fireworks",
+      "group": 0
+     },
+     {
+      "t": "Waving flags",
+      "group": 0
+     },
+     {
+      "t": "Wearing traditional clothes",
+      "group": 0
+     },
+     {
+      "t": "Singing the anthem",
+      "group": 0
+     },
+     {
+      "t": "Building snowmen",
+      "group": -1,
+      "why": "It does not snow in the UAE!"
+     },
+     {
+      "t": "Going to sleep at noon",
+      "group": -1,
+      "why": "That is not a celebration."
+     }
+    ],
+    "explain": "Fireworks, flags, clothes and songs.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "When is UAE National Day?",
+     "choices": [
+      {
+       "t": "2 December",
+       "ok": true,
+       "why": "Eid Al Etihad."
+      },
+      {
+       "t": "25 December",
+       "why": "That is a different day."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is the national anthem called?",
+     "choices": [
+      {
+       "t": "Ishy Bilady",
+       "ok": true,
+       "why": "\"Long live my country\"."
+      },
+      {
+       "t": "Happy Birthday",
+       "why": "That is a birthday song."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "National Day celebrates…",
+     "choices": [
+      {
+       "t": "the UAE becoming one country",
+       "ok": true,
+       "why": "Unity!"
+      },
+      {
+       "t": "the first day of school",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "National Day crown",
+    "time": "20 min",
+    "materials": [
+     "Card",
+     "Crayons",
+     "Tape"
+    ],
+    "steps": [
+     "Make a crown in flag colours.",
+     "Wear it and sing Ishy Bilady with your family.",
+     "Say \"Eid Al Etihad mubarak!\""
+    ]
+   },
+   "remember": "On 2 December we celebrate the UAE's National Day, Eid Al Etihad."
+  },
+  {
+   "id": "world-1-15",
+   "unit": "u3",
+   "skill": "geography",
+   "title": "Famous places",
+   "goal": "I can name famous places in the UAE.",
+   "tags": {
+    "uae": "MoE KG Social Studies – national identity: flag, emirates, leaders, National Day (Eid Al Etihad)",
+    "uk": "EYFS Understanding the World – people and communities: our country",
+    "us": "NCSS K – civic symbols and celebrations",
+    "cbse": "Balvatika – My country",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "Let me fly you around! The Burj Khalifa in Dubai is the tallest building in the world."
+    ],
+    [
+     "saqr",
+     "The Sheikh Zayed Grand Mosque in Abu Dhabi is shining white."
+    ],
+    [
+     "buddy",
+     "And mountains in Ras Al Khaimah and beaches in Fujairah!"
+    ],
+    [
+     "saqr",
+     "Also the Louvre Abu Dhabi, the Museum of the Future and Al Ain Oasis."
+    ]
+   ],
+   "scene": "🦅🏙️🕌",
+   "activity": {
+    "type": "match",
+    "say": "Match the place to the emirate.",
+    "pairs": [
+     [
+      "🏙️ Burj Khalifa",
+      "Dubai"
+     ],
+     [
+      "🕌 Sheikh Zayed Grand Mosque",
+      "Abu Dhabi"
+     ],
+     [
+      "⛰️ Jebel Jais mountain",
+      "Ras Al Khaimah"
+     ],
+     [
+      "🌴 Al Ain Oasis",
+      "Abu Dhabi (Al Ain)"
+     ],
+     [
+      "📚 House of Wisdom library",
+      "Sharjah"
+     ]
+    ],
+    "explain": "The UAE has amazing places in every emirate."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The tallest building in the world is…",
+     "choices": [
+      {
+       "t": "Burj Khalifa",
+       "ok": true,
+       "why": "828 metres tall!"
+      },
+      {
+       "t": "Eiffel Tower",
+       "why": "That is in Paris."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see mountains?",
+     "choices": [
+      {
+       "t": "⛰️ Ras Al Khaimah",
+       "ok": true,
+       "why": "Jebel Jais."
+      },
+      {
+       "t": "🏖️ In the middle of the sea",
+       "why": "No mountains there."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An oasis is…",
+     "choices": [
+      {
+       "t": "🌴 a green place with water in the desert",
+       "ok": true,
+       "why": "Like Al Ain Oasis."
+      },
+      {
+       "t": "🏢 a tall building",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Postcard",
+    "time": "20 min",
+    "materials": [
+     "Card",
+     "Crayons"
+    ],
+    "steps": [
+     "Draw a postcard of your favourite UAE place.",
+     "Write or say why you like it.",
+     "Give it to a family member."
+    ]
+   },
+   "remember": "The UAE has amazing places: Burj Khalifa, the Grand Mosque, mountains and oases."
+  },
+  {
+   "id": "world-1-16",
+   "unit": "u4",
+   "skill": "heritage",
+   "title": "The camel: ship of the desert",
+   "goal": "I can say why camels were so important.",
+   "tags": {
+    "uae": "MoE KG Social Studies – Emirati heritage: camel, falcon, date palm, dhow, majlis, Al Sadu",
+    "uk": "EYFS Understanding the World – past and present: special traditions",
+    "us": "NCSS K – culture and traditions",
+    "cbse": "Balvatika – traditions around me",
+    "ib": "PYP How we express ourselves – traditions"
+   },
+   "story": [
+    [
+     "saqr",
+     "Long ago, people crossed the desert on camels. They were called \"ships of the desert\"."
+    ],
+    [
+     "saqr",
+     "Camels carry heavy loads, walk on hot sand and go days without drinking."
+    ],
+    [
+     "buddy",
+     "And camels give milk!"
+    ],
+    [
+     "saqr",
+     "Today there are camel races and camel beauty contests!"
+    ]
+   ],
+   "scene": "🦅🐪🏜️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways camels helped people long ago.",
+    "groups": [
+     {
+      "name": "Camels helped",
+      "em": "🐪",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Carrying people across the desert",
+      "group": 0
+     },
+     {
+      "t": "Giving milk",
+      "group": 0
+     },
+     {
+      "t": "Carrying heavy loads",
+      "group": 0
+     },
+     {
+      "t": "Flying letters",
+      "group": -1,
+      "why": "Camels cannot fly! Falcons fly."
+     },
+     {
+      "t": "Swimming to catch fish",
+      "group": -1,
+      "why": "Camels don't fish."
+     }
+    ],
+    "explain": "Camels carried people and loads, and gave milk.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why are camels called \"ships of the desert\"?",
+     "choices": [
+      {
+       "t": "They carry people across sand like ships cross sea",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "They float on water",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What helps camels walk on soft sand?",
+     "choices": [
+      {
+       "t": "🦶 Wide, flat feet",
+       "ok": true,
+       "why": "They don't sink."
+      },
+      {
+       "t": "👟 Shoes",
+       "why": "Ha!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Camels can go a long time without…",
+     "choices": [
+      {
+       "t": "💧 water",
+       "ok": true,
+       "why": "Days and days!"
+      },
+      {
+       "t": "😴 sleep",
+       "why": "They need sleep."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Camel walk",
+    "time": "10 min",
+    "materials": [
+     "A cushion"
+    ],
+    "steps": [
+     "Put a cushion on your back like a camel's hump.",
+     "Walk slowly across the room without dropping it.",
+     "How far can you go?"
+    ]
+   },
+   "remember": "Camels are the \"ships of the desert\". They carried people and gave milk."
+  },
+  {
+   "id": "world-1-17",
+   "unit": "u4",
+   "skill": "heritage",
+   "title": "Falcons",
+   "goal": "I can say why falcons are special in the UAE.",
+   "tags": {
+    "uae": "MoE KG Social Studies – Emirati heritage: camel, falcon, date palm, dhow, majlis, Al Sadu",
+    "uk": "EYFS Understanding the World – past and present: special traditions",
+    "us": "NCSS K – culture and traditions",
+    "cbse": "Balvatika – traditions around me",
+    "ib": "PYP How we express ourselves – traditions"
+   },
+   "story": [
+    [
+     "saqr",
+     "That's me! The falcon is the national bird of the UAE."
+    ],
+    [
+     "saqr",
+     "Falconry is very old. People trained falcons to hunt for food in the desert."
+    ],
+    [
+     "buddy",
+     "Falcons even have their own hospital in Abu Dhabi!"
+    ],
+    [
+     "saqr",
+     "And their own passports!"
+    ]
+   ],
+   "scene": "🦅🦅🏥",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 true facts about falcons.",
+    "groups": [
+     {
+      "name": "True",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "The falcon is the UAE national bird",
+      "group": 0
+     },
+     {
+      "t": "Falcons are very fast",
+      "group": 0
+     },
+     {
+      "t": "Falcons have sharp eyes",
+      "group": 0
+     },
+     {
+      "t": "Falcons live under the sea",
+      "group": -1,
+      "why": "They fly in the sky."
+     },
+     {
+      "t": "Falcons are slow and sleepy",
+      "group": -1,
+      "why": "Falcons are among the fastest animals!"
+     }
+    ],
+    "explain": "Falcons are fast, sharp-eyed and special.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The national bird of the UAE is…",
+     "choices": [
+      {
+       "t": "🦅 the falcon",
+       "ok": true,
+       "why": "That's me!"
+      },
+      {
+       "t": "🦜 the parrot",
+       "why": "My friend Coco is a parrot!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Falconry means…",
+     "choices": [
+      {
+       "t": "training falcons",
+       "ok": true,
+       "why": "An old tradition."
+      },
+      {
+       "t": "counting falcons",
+       "why": "Not quite."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Falcons in the UAE can have…",
+     "choices": [
+      {
+       "t": "🛂 passports",
+       "ok": true,
+       "why": "True! For travelling."
+      },
+      {
+       "t": "🚗 driving licences",
+       "why": "No!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fast as a falcon",
+    "time": "10 min",
+    "materials": [
+     "Space to run"
+    ],
+    "steps": [
+     "Run as fast as a falcon flies.",
+     "Stand still and spot something far away with \"falcon eyes\".",
+     "Draw a falcon."
+    ]
+   },
+   "remember": "The falcon is the UAE's national bird. Falconry is an old tradition."
+  },
+  {
+   "id": "world-1-18",
+   "unit": "u4",
+   "skill": "heritage",
+   "title": "The date palm",
+   "goal": "I can say how the date palm helped people.",
+   "tags": {
+    "uae": "MoE KG Social Studies – Emirati heritage: camel, falcon, date palm, dhow, majlis, Al Sadu",
+    "uk": "EYFS Understanding the World – past and present: special traditions",
+    "us": "NCSS K – culture and traditions",
+    "cbse": "Balvatika – traditions around me",
+    "ib": "PYP How we express ourselves – traditions"
+   },
+   "story": [
+    [
+     "saqr",
+     "The date palm is a very important tree in the UAE."
+    ],
+    [
+     "saqr",
+     "People ate its dates, built houses from its leaves, made baskets and ropes from its fibres."
+    ],
+    [
+     "buddy",
+     "Every part is useful!"
+    ],
+    [
+     "saqr",
+     "That is why the palm is a symbol of life in the desert."
+    ]
+   ],
+   "scene": "🦅🌴🧺",
+   "activity": {
+    "type": "match",
+    "say": "Match each part of the palm to how it was used.",
+    "pairs": [
+     [
+      "🌴 dates",
+      "food"
+     ],
+     [
+      "🍃 palm leaves (fronds)",
+      "houses and roofs"
+     ],
+     [
+      "🧺 woven leaves",
+      "baskets and mats"
+     ],
+     [
+      "🪵 trunk",
+      "wood for building"
+     ]
+    ],
+    "explain": "Every part of the palm was useful."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What do date palms give us to eat?",
+     "choices": [
+      {
+       "t": "🌴 Dates",
+       "ok": true,
+       "why": "Sweet dates!"
+      },
+      {
+       "t": "🍎 Apples",
+       "why": "Apples grow on apple trees."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Old houses made of palm leaves were called…",
+     "choices": [
+      {
+       "t": "barasti",
+       "ok": true,
+       "why": "Barasti houses kept cool."
+      },
+      {
+       "t": "igloos",
+       "why": "Igloos are made of snow."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Dates are a good food because…",
+     "choices": [
+      {
+       "t": "they give energy",
+       "ok": true,
+       "why": "And they keep for a long time."
+      },
+      {
+       "t": "they are cold",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Date tasting",
+    "time": "10 min",
+    "materials": [
+     "Different kinds of dates"
+    ],
+    "steps": [
+     "Taste 2 or 3 kinds of dates with your family.",
+     "Which is sweetest?",
+     "Look at a palm tree outside: can you see the dates?"
+    ]
+   },
+   "remember": "The date palm gave food, houses, baskets and more."
+  },
+  {
+   "id": "world-1-19",
+   "unit": "u4",
+   "skill": "heritage",
+   "title": "Boats and the sea",
+   "goal": "I can say how the sea helped people long ago.",
+   "tags": {
+    "uae": "MoE KG Social Studies – Emirati heritage: camel, falcon, date palm, dhow, majlis, Al Sadu",
+    "uk": "EYFS Understanding the World – past and present: special traditions",
+    "us": "NCSS K – culture and traditions",
+    "cbse": "Balvatika – traditions around me",
+    "ib": "PYP How we express ourselves – traditions"
+   },
+   "story": [
+    [
+     "saqr",
+     "Before oil, many people lived from the sea."
+    ],
+    [
+     "saqr",
+     "They fished, sailed wooden dhow boats to trade, and dived for pearls."
+    ],
+    [
+     "buddy",
+     "A dhow has a big triangle sail!"
+    ],
+    [
+     "saqr",
+     "You can still see dhows at Dubai Creek today."
+    ]
+   ],
+   "scene": "🦅⛵🐟",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways people used the sea long ago.",
+    "groups": [
+     {
+      "name": "The sea",
+      "em": "🌊",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Fishing",
+      "group": 0
+     },
+     {
+      "t": "Pearl diving",
+      "group": 0
+     },
+     {
+      "t": "Trading on dhows",
+      "group": 0
+     },
+     {
+      "t": "Skiing on snow",
+      "group": -1,
+      "why": "There is no snow on the sea!"
+     },
+     {
+      "t": "Driving cars",
+      "group": -1,
+      "why": "Cars are for roads."
+     }
+    ],
+    "explain": "Fishing, pearls and trade.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A dhow is a…",
+     "choices": [
+      {
+       "t": "⛵ wooden boat",
+       "ok": true,
+       "why": "With a big sail."
+      },
+      {
+       "t": "🐟 fish",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Pearl divers found pearls inside…",
+     "choices": [
+      {
+       "t": "🦪 oysters",
+       "ok": true,
+       "why": "Pearls grow inside oysters."
+      },
+      {
+       "t": "🐟 fish",
+       "why": "Not fish."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see dhows today?",
+     "choices": [
+      {
+       "t": "Dubai Creek",
+       "ok": true,
+       "why": "And other harbours."
+      },
+      {
+       "t": "In the desert",
+       "why": "Boats need water!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Floating boats",
+    "time": "15 min",
+    "materials": [
+     "A bowl of water",
+     "Paper or foil"
+    ],
+    "steps": [
+     "Make a little boat from foil or paper.",
+     "Does it float?",
+     "Blow it along like wind in a sail."
+    ]
+   },
+   "remember": "Long ago people fished, traded on dhows and dived for pearls."
+  },
+  {
+   "id": "world-1-20",
+   "unit": "u4",
+   "skill": "heritage",
+   "title": "Al Sadu weaving",
+   "goal": "I can describe Al Sadu, the colourful weaving of the UAE.",
+   "tags": {
+    "uae": "MoE KG Social Studies – Emirati heritage: camel, falcon, date palm, dhow, majlis, Al Sadu",
+    "uk": "EYFS Understanding the World – past and present: special traditions",
+    "us": "NCSS K – culture and traditions",
+    "cbse": "Balvatika – traditions around me",
+    "ib": "PYP How we express ourselves – traditions"
+   },
+   "story": [
+    [
+     "saqr",
+     "Al Sadu is a traditional weaving made by Bedouin women."
+    ],
+    [
+     "saqr",
+     "They used wool from sheep, goats and camels, and made bright patterns: red, black, white."
+    ],
+    [
+     "buddy",
+     "Lines and triangles!"
+    ],
+    [
+     "saqr",
+     "They wove tents, rugs and camel bags."
+    ]
+   ],
+   "scene": "🦅🧶🔺",
+   "activity": {
+    "type": "order",
+    "say": "Put the Al Sadu steps in order.",
+    "items": [
+     "🐑 Collect wool",
+     "🧼 Wash and dry it",
+     "🧵 Spin it into thread",
+     "🎨 Dye it bright colours",
+     "🧶 Weave the pattern"
+    ],
+    "explain": "Wool, wash, spin, dye, weave."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Al Sadu is…",
+     "choices": [
+      {
+       "t": "🧶 weaving",
+       "ok": true,
+       "why": "Colourful patterns."
+      },
+      {
+       "t": "🎵 a song",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Al Sadu wool came from…",
+     "choices": [
+      {
+       "t": "🐑🐐🐪 sheep, goats and camels",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "🐟 fish",
+       "why": "Fish have no wool!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Al Sadu patterns often have…",
+     "choices": [
+      {
+       "t": "🔺 triangles and lines",
+       "ok": true,
+       "why": "Geometric shapes."
+      },
+      {
+       "t": "🌈 rainbows",
+       "why": "Not usually."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Paper weaving",
+    "time": "20 min",
+    "materials": [
+     "Coloured paper strips",
+     "Scissors",
+     "Glue"
+    ],
+    "steps": [
+     "Cut slits in one sheet of paper.",
+     "Weave paper strips over and under.",
+     "Make a red, black and white pattern like Al Sadu."
+    ]
+   },
+   "remember": "Al Sadu is a colourful traditional weaving made from wool."
+  },
+  {
+   "id": "world-1-21",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Kindness",
+   "goal": "I can show kindness in small ways every day.",
+   "tags": {
+    "uae": "UAE Moral Education KG – character and morality: kindness, honesty, sharing, respect, tolerance",
+    "uk": "EYFS PSED – managing self, building relationships; PSHE Relationships Education",
+    "us": "CASEL SEL – relationship skills and responsible decision-making",
+    "cbse": "Balvatika – values and good habits",
+    "ib": "PYP Learner profile – caring, principled"
+   },
+   "story": [
+    [
+     "saqr",
+     "Kindness is like a falcon: it flies far!"
+    ],
+    [
+     "saqr",
+     "A smile, helping someone, sharing, saying something nice."
+    ],
+    [
+     "buddy",
+     "When I am kind, I feel happy too!"
+    ]
+   ],
+   "scene": "🦅💛🤝",
+   "activity": {
+    "type": "scenario",
+    "say": "What is the kind thing to do?",
+    "scenes": [
+     {
+      "em": "🧃",
+      "text": "Your friend spilled their juice.",
+      "options": [
+       {
+        "t": "Help them clean up",
+        "good": true,
+        "result": "So kind!"
+       },
+       {
+        "t": "Laugh",
+        "good": false,
+        "result": "That would make them feel bad."
+       }
+      ]
+     },
+     {
+      "em": "🧒",
+      "text": "A new child is alone at playtime.",
+      "options": [
+       {
+        "t": "Ask them to play",
+        "good": true,
+        "result": "You might make a new friend."
+       },
+       {
+        "t": "Ignore them",
+        "good": false,
+        "result": "They might feel lonely."
+       }
+      ]
+     },
+     {
+      "em": "👵",
+      "text": "Grandma is carrying heavy bags.",
+      "options": [
+       {
+        "t": "Help carry one",
+        "good": true,
+        "result": "Kind and strong!"
+       },
+       {
+        "t": "Keep playing",
+        "good": false,
+        "result": "Offer to help."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is kind?",
+     "choices": [
+      {
+       "t": "😊 Saying \"well done!\"",
+       "ok": true,
+       "why": "Kind words matter."
+      },
+      {
+       "t": "😝 Making faces",
+       "why": "That is not kind."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Kindness to animals means…",
+     "choices": [
+      {
+       "t": "🐱 being gentle",
+       "ok": true,
+       "why": "Animals have feelings too."
+      },
+      {
+       "t": "🪨 throwing things",
+       "why": "That hurts."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you feel after being kind?",
+     "choices": [
+      {
+       "t": "😊 Happy",
+       "ok": true,
+       "why": "Kindness makes everyone happy."
+      },
+      {
+       "t": "😠 Angry",
+       "why": "Most people feel good!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Kindness jar",
+    "time": "1 week",
+    "materials": [
+     "A jar",
+     "Paper slips"
+    ],
+    "steps": [
+     "Each time you do something kind, write or draw it on a slip.",
+     "Put it in the jar.",
+     "Read them all at the end of the week!"
+    ]
+   },
+   "remember": "Kindness can be small: a smile, a helping hand, a kind word."
+  },
+  {
+   "id": "world-1-22",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Sharing and taking turns",
+   "goal": "I can share and take turns.",
+   "tags": {
+    "uae": "UAE Moral Education KG – character and morality: kindness, honesty, sharing, respect, tolerance",
+    "uk": "EYFS PSED – managing self, building relationships; PSHE Relationships Education",
+    "us": "CASEL SEL – relationship skills and responsible decision-making",
+    "cbse": "Balvatika – values and good habits",
+    "ib": "PYP Learner profile – caring, principled"
+   },
+   "story": [
+    [
+     "saqr",
+     "Sharing means letting others use things too."
+    ],
+    [
+     "saqr",
+     "Taking turns means waiting for your go."
+    ],
+    [
+     "buddy",
+     "Sometimes waiting is hard!"
+    ],
+    [
+     "saqr",
+     "It is! Counting to 10 or watching your friend helps the time go by."
+    ]
+   ],
+   "scene": "🦅🧸🔄",
+   "activity": {
+    "type": "scenario",
+    "say": "Share or take turns?",
+    "scenes": [
+     {
+      "em": "🖍️",
+      "text": "You have lots of crayons. Your friend has none.",
+      "options": [
+       {
+        "t": "Share some crayons",
+        "good": true,
+        "result": "Now you can both draw!"
+       },
+       {
+        "t": "Keep them all",
+        "good": false,
+        "result": "Sharing is fairer."
+       }
+      ]
+     },
+     {
+      "em": "🛝",
+      "text": "There is one swing and two children.",
+      "options": [
+       {
+        "t": "Take turns",
+        "good": true,
+        "result": "Fair and fun."
+       },
+       {
+        "t": "Push to go first",
+        "good": false,
+        "result": "Pushing is not safe or fair."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Your sister wants a go on your game. You…",
+     "choices": [
+      {
+       "t": "🔄 take turns",
+       "ok": true,
+       "why": "Fair!"
+      },
+      {
+       "t": "🙅 say never",
+       "why": "That is not fair."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "While you wait for your turn you can…",
+     "choices": [
+      {
+       "t": "👀 cheer your friend on",
+       "ok": true,
+       "why": "Good idea!"
+      },
+      {
+       "t": "😤 shout",
+       "why": "Waiting calmly is better."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Sharing makes friends feel…",
+     "choices": [
+      {
+       "t": "😊 happy",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "😢 sad",
+       "why": "Sharing makes people happy."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Turn-taking game",
+    "time": "15 min",
+    "materials": [
+     "A board game or ball"
+    ],
+    "steps": [
+     "Play a game where you take turns.",
+     "Say \"your turn\" and \"my turn\".",
+     "Cheer for the other person."
+    ]
+   },
+   "remember": "I share and take turns. It is fair and fun."
+  },
+  {
+   "id": "world-1-23",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Telling the truth",
+   "goal": "I can tell the truth, even when it is hard.",
+   "tags": {
+    "uae": "UAE Moral Education KG – character and morality: kindness, honesty, sharing, respect, tolerance",
+    "uk": "EYFS PSED – managing self, building relationships; PSHE Relationships Education",
+    "us": "CASEL SEL – relationship skills and responsible decision-making",
+    "cbse": "Balvatika – values and good habits",
+    "ib": "PYP Learner profile – caring, principled"
+   },
+   "story": [
+    [
+     "saqr",
+     "Honesty means telling the truth."
+    ],
+    [
+     "buddy",
+     "What if I broke something by accident?"
+    ],
+    [
+     "saqr",
+     "Telling the truth is brave. People trust you more, and accidents can be fixed together."
+    ]
+   ],
+   "scene": "🦅✅🗣️",
+   "activity": {
+    "type": "scenario",
+    "say": "What is the honest thing to do?",
+    "scenes": [
+     {
+      "em": "🏺",
+      "text": "You knocked over a vase by accident.",
+      "options": [
+       {
+        "t": "Tell a grown-up",
+        "good": true,
+        "result": "Brave and honest."
+       },
+       {
+        "t": "Hide the pieces",
+        "good": false,
+        "result": "Hiding makes it worse."
+       }
+      ]
+     },
+     {
+      "em": "💰",
+      "text": "You find some money on the floor at school.",
+      "options": [
+       {
+        "t": "Give it to the teacher",
+        "good": true,
+        "result": "Honest!"
+       },
+       {
+        "t": "Keep it",
+        "good": false,
+        "result": "It belongs to someone."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Honesty means…",
+     "choices": [
+      {
+       "t": "telling the truth",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "telling stories",
+       "why": "Stories are fun, but honesty is truth."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why is honesty important?",
+     "choices": [
+      {
+       "t": "People can trust you",
+       "ok": true,
+       "why": "Trust is precious."
+      },
+      {
+       "t": "It is not important",
+       "why": "It really is!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Saying sorry and telling the truth is…",
+     "choices": [
+      {
+       "t": "🦁 brave",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "😨 silly",
+       "why": "It is brave."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Honesty story",
+    "time": "10 min",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Ask a grown-up to tell you a story about honesty.",
+     "Talk about it: what was the brave choice?",
+     "Draw the story."
+    ]
+   },
+   "remember": "Telling the truth is brave. People can trust me."
+  },
+  {
+   "id": "world-1-24",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Saying sorry and making up",
+   "goal": "I can say sorry and help fix things.",
+   "tags": {
+    "uae": "UAE Moral Education KG – character and morality: kindness, honesty, sharing, respect, tolerance",
+    "uk": "EYFS PSED – managing self, building relationships; PSHE Relationships Education",
+    "us": "CASEL SEL – relationship skills and responsible decision-making",
+    "cbse": "Balvatika – values and good habits",
+    "ib": "PYP Learner profile – caring, principled"
+   },
+   "story": [
+    [
+     "saqr",
+     "Sometimes we hurt someone by mistake."
+    ],
+    [
+     "saqr",
+     "A good sorry: look at them, say what you did, say sorry, and help fix it."
+    ],
+    [
+     "buddy",
+     "\"Sorry I took your toy. Here, you can have it back.\""
+    ]
+   ],
+   "scene": "🦅🤝💛",
+   "activity": {
+    "type": "order",
+    "say": "Put a good sorry in order.",
+    "items": [
+     "👀 Look at the person",
+     "🗣️ Say what you did",
+     "💛 Say sorry",
+     "🔧 Help fix it",
+     "🤝 Make up and play"
+    ],
+    "explain": "Look, say, sorry, fix, make up."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a good sorry?",
+     "choices": [
+      {
+       "t": "\"Sorry I pushed you. Are you OK?\"",
+       "ok": true,
+       "why": "Kind and clear."
+      },
+      {
+       "t": "\"Sorry… whatever.\"",
+       "why": "That does not sound sorry."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "After saying sorry, you can…",
+     "choices": [
+      {
+       "t": "🔧 help fix the problem",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "🏃 run away",
+       "why": "Stay and help."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If a friend says sorry to you, you can…",
+     "choices": [
+      {
+       "t": "🤝 forgive them",
+       "ok": true,
+       "why": "Forgiving is kind."
+      },
+      {
+       "t": "😠 stay angry forever",
+       "why": "Try to forgive."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sorry practice",
+    "time": "10 min",
+    "materials": [
+     "Teddies"
+    ],
+    "steps": [
+     "Act out a problem with teddies.",
+     "Show a good sorry.",
+     "Show how to forgive."
+    ]
+   },
+   "remember": "A good sorry: look, say what I did, say sorry, help fix it."
+  },
+  {
+   "id": "world-1-25",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Everyone belongs",
+   "goal": "I can include everyone and respect differences.",
+   "tags": {
+    "uae": "UAE Moral Education KG – character and morality: kindness, honesty, sharing, respect, tolerance",
+    "uk": "EYFS PSED – managing self, building relationships; PSHE Relationships Education",
+    "us": "CASEL SEL – relationship skills and responsible decision-making",
+    "cbse": "Balvatika – values and good habits",
+    "ib": "PYP Learner profile – caring, principled"
+   },
+   "story": [
+    [
+     "saqr",
+     "In the UAE, people from about 200 countries live together!"
+    ],
+    [
+     "saqr",
+     "Different languages, foods, clothes and festivals."
+    ],
+    [
+     "buddy",
+     "So many new friends to meet!"
+    ],
+    [
+     "saqr",
+     "Tolerance means respecting people who are different from us."
+    ]
+   ],
+   "scene": "🦅🌍🤝",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways to make everyone feel they belong.",
+    "groups": [
+     {
+      "name": "Belong",
+      "em": "🤝",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Invite them to play",
+      "group": 0
+     },
+     {
+      "t": "Learn a word in their language",
+      "group": 0
+     },
+     {
+      "t": "Smile and say hello",
+      "group": 0
+     },
+     {
+      "t": "Laugh at their lunch",
+      "group": -1,
+      "why": "That would hurt."
+     },
+     {
+      "t": "Only play with people like me",
+      "group": -1,
+      "why": "Everyone deserves a turn."
+     }
+    ],
+    "explain": "Include, learn, smile.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Tolerance means…",
+     "choices": [
+      {
+       "t": "respecting people who are different",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only liking people who are the same",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A child speaks a different language. You can…",
+     "choices": [
+      {
+       "t": "learn a hello in their language",
+       "ok": true,
+       "why": "Lovely idea!"
+      },
+      {
+       "t": "ignore them",
+       "why": "Try to include them."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "About how many nationalities live in the UAE?",
+     "choices": [
+      {
+       "t": "About 200",
+       "ok": true,
+       "why": "So many!"
+      },
+      {
+       "t": "Only 2",
+       "why": "Many more!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Hello in many languages",
+    "time": "15 min",
+    "materials": [
+     "A grown-up",
+     "A phone (optional)"
+    ],
+    "steps": [
+     "Learn hello in 5 languages.",
+     "Ask friends and neighbours how they say hello.",
+     "Use them this week!"
+    ]
+   },
+   "remember": "Everyone belongs. Tolerance means respecting differences."
+  },
+  {
+   "id": "world-1-26",
+   "unit": "u6",
+   "skill": "civic",
+   "title": "People who help us",
+   "goal": "I can name community helpers and what they do.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – community helpers; a world of many cultures (tolerance)",
+    "uk": "EYFS Understanding the World – people, culture and communities",
+    "us": "NCSS K – community helpers, global connections",
+    "cbse": "Balvatika – people who help us",
+    "ib": "PYP How we organise ourselves; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Lots of people help keep our community safe and healthy."
+    ],
+    [
+     "saqr",
+     "Police officers, firefighters, doctors, nurses, teachers, cleaners, bus drivers…"
+    ],
+    [
+     "buddy",
+     "In the UAE we call 999 for police and 998 for an ambulance!"
+    ]
+   ],
+   "scene": "🦅👮🚑",
+   "activity": {
+    "type": "match",
+    "say": "Match the helper to what they do.",
+    "pairs": [
+     [
+      "👮 police officer",
+      "keeps us safe"
+     ],
+     [
+      "👨‍🚒 firefighter",
+      "puts out fires"
+     ],
+     [
+      "👩‍⚕️ nurse",
+      "cares for sick people"
+     ],
+     [
+      "🧹 cleaner",
+      "keeps places clean"
+     ],
+     [
+      "🚌 bus driver",
+      "takes us places"
+     ]
+    ],
+    "explain": "Many helpers keep our community working."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In an emergency in the UAE, you call the police on…",
+     "choices": [
+      {
+       "t": "999",
+       "ok": true,
+       "why": "Remember 999."
+      },
+      {
+       "t": "123",
+       "why": "That is not the emergency number."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who puts out fires?",
+     "choices": [
+      {
+       "t": "👨‍🚒 firefighters",
+       "ok": true,
+       "why": "Brave helpers!"
+      },
+      {
+       "t": "👩‍🏫 teachers",
+       "why": "Teachers help us learn."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How can you thank a helper?",
+     "choices": [
+      {
+       "t": "💌 Say thank you or make a card",
+       "ok": true,
+       "why": "Lovely!"
+      },
+      {
+       "t": "🙈 Ignore them",
+       "why": "Saying thanks matters."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Thank-you card",
+    "time": "20 min",
+    "materials": [
+     "Card",
+     "Crayons"
+    ],
+    "steps": [
+     "Make a thank-you card for a helper: a cleaner, guard, bus driver or teacher.",
+     "Give it to them.",
+     "How did they feel?"
+    ]
+   },
+   "remember": "Community helpers keep us safe. Emergency: 999 police, 998 ambulance."
+  },
+  {
+   "id": "world-1-27",
+   "unit": "u6",
+   "skill": "civic",
+   "title": "Staying safe outside",
+   "goal": "I can follow road and outdoor safety rules.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – community helpers; a world of many cultures (tolerance)",
+    "uk": "EYFS Understanding the World – people, culture and communities",
+    "us": "NCSS K – community helpers, global connections",
+    "cbse": "Balvatika – people who help us",
+    "ib": "PYP How we organise ourselves; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Safety first! Hold a grown-up's hand near roads."
+    ],
+    [
+     "saqr",
+     "Cross at crossings when the green person shows. Wear a seat belt in the car."
+    ],
+    [
+     "buddy",
+     "And in summer, stay in the shade and drink water!"
+    ]
+   ],
+   "scene": "🦅🚦🚸",
+   "activity": {
+    "type": "sort",
+    "say": "Safe or not safe?",
+    "bins": [
+     {
+      "name": "Safe",
+      "em": "✅"
+     },
+     {
+      "name": "Not safe",
+      "em": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "Holding hands near the road",
+      "bin": 0,
+      "why": "Yes!"
+     },
+     {
+      "t": "Wearing a seat belt",
+      "bin": 0,
+      "why": "Always."
+     },
+     {
+      "t": "Drinking water on hot days",
+      "bin": 0,
+      "why": "Important in the UAE."
+     },
+     {
+      "t": "Running into the road",
+      "bin": 1,
+      "why": "Never!"
+     },
+     {
+      "t": "Playing in the midday sun with no hat",
+      "bin": 1,
+      "why": "Too hot."
+     },
+     {
+      "t": "Talking to strangers alone",
+      "bin": 1,
+      "why": "Stay with your grown-up."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The green person at a crossing means…",
+     "choices": [
+      {
+       "t": "🚶 you may cross carefully",
+       "ok": true,
+       "why": "Look both ways too."
+      },
+      {
+       "t": "🛑 stop",
+       "why": "Red means stop."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In the car you always…",
+     "choices": [
+      {
+       "t": "🪢 wear your seat belt",
+       "ok": true,
+       "why": "Every trip."
+      },
+      {
+       "t": "🧍 stand up",
+       "why": "Never!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "On a very hot day you should…",
+     "choices": [
+      {
+       "t": "🧢 wear a hat and drink water",
+       "ok": true,
+       "why": "Stay cool."
+      },
+      {
+       "t": "☀️ play in the sun all afternoon",
+       "why": "Too hot."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Safety walk",
+    "time": "15 min",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Go for a walk and find the crossings.",
+     "Practise stop, look, listen.",
+     "Point out 3 safety signs."
+    ]
+   },
+   "remember": "Stop, look, listen. Seat belt on. Stay cool in the heat."
+  },
+  {
+   "id": "world-1-28",
+   "unit": "u6",
+   "skill": "geography",
+   "title": "Our big world",
+   "goal": "I can say the world has land, sea and many countries.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – community helpers; a world of many cultures (tolerance)",
+    "uk": "EYFS Understanding the World – people, culture and communities",
+    "us": "NCSS K – community helpers, global connections",
+    "cbse": "Balvatika – people who help us",
+    "ib": "PYP How we organise ourselves; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "From high in the sky I see that the Earth is round, with land and lots of sea."
+    ],
+    [
+     "saqr",
+     "There are seven big pieces of land called continents, and about 195 countries."
+    ],
+    [
+     "buddy",
+     "The UAE is in Asia!"
+    ]
+   ],
+   "scene": "🦅🌍🗺️",
+   "activity": {
+    "type": "sort",
+    "say": "Land or water?",
+    "bins": [
+     {
+      "name": "Land",
+      "em": "🟫"
+     },
+     {
+      "name": "Water",
+      "em": "🟦"
+     }
+    ],
+    "items": [
+     {
+      "t": "desert",
+      "bin": 0,
+      "why": "Sand is land."
+     },
+     {
+      "t": "mountain",
+      "bin": 0,
+      "why": "Mountains are land."
+     },
+     {
+      "t": "island",
+      "bin": 0,
+      "why": "An island is land in water."
+     },
+     {
+      "t": "sea",
+      "bin": 1,
+      "why": "Water."
+     },
+     {
+      "t": "river",
+      "bin": 1,
+      "why": "Water."
+     },
+     {
+      "t": "lake",
+      "bin": 1,
+      "why": "Water."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What shape is the Earth?",
+     "choices": [
+      {
+       "t": "⚽ Round",
+       "ok": true,
+       "why": "A big ball."
+      },
+      {
+       "t": "📄 Flat",
+       "why": "It is round."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is there more land or more water on Earth?",
+     "choices": [
+      {
+       "t": "🟦 More water",
+       "ok": true,
+       "why": "Most of Earth is ocean."
+      },
+      {
+       "t": "🟫 More land",
+       "why": "Look at a globe: lots of blue!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The UAE is in…",
+     "choices": [
+      {
+       "t": "Asia",
+       "ok": true,
+       "why": "Western Asia, on the Arabian Gulf."
+      },
+      {
+       "t": "the Moon",
+       "why": "Ha!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Globe hunt",
+    "time": "15 min",
+    "materials": [
+     "A globe, map or map app"
+    ],
+    "steps": [
+     "Find the UAE.",
+     "Find where your family comes from.",
+     "Find a cold place and a hot place."
+    ]
+   },
+   "remember": "The Earth is round, with land and lots of sea. The UAE is in Asia."
+  },
+  {
+   "id": "world-1-29",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Festivals around the world",
+   "goal": "I can name festivals that people celebrate.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – community helpers; a world of many cultures (tolerance)",
+    "uk": "EYFS Understanding the World – people, culture and communities",
+    "us": "NCSS K – community helpers, global connections",
+    "cbse": "Balvatika – people who help us",
+    "ib": "PYP How we organise ourselves; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "People around the world celebrate special days."
+    ],
+    [
+     "saqr",
+     "Eid al-Fitr and Eid al-Adha, Diwali (lights), Christmas, Lunar New Year, Onam…"
+    ],
+    [
+     "buddy",
+     "In the UAE we see many of them!"
+    ],
+    [
+     "saqr",
+     "Learning about other festivals helps us understand our friends."
+    ]
+   ],
+   "scene": "🦅🎉🪔",
+   "activity": {
+    "type": "match",
+    "say": "Match the festival to its symbol.",
+    "pairs": [
+     [
+      "Eid",
+      "🌙 crescent moon"
+     ],
+     [
+      "Diwali",
+      "🪔 lamp"
+     ],
+     [
+      "Christmas",
+      "🎄 tree"
+     ],
+     [
+      "Lunar New Year",
+      "🧧 red envelope"
+     ],
+     [
+      "National Day",
+      "🇦🇪 flag"
+     ]
+    ],
+    "explain": "Each festival has special symbols."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Diwali is the festival of…",
+     "choices": [
+      {
+       "t": "🪔 lights",
+       "ok": true,
+       "why": "Lamps everywhere!"
+      },
+      {
+       "t": "❄️ snow",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "After Ramadan, Muslims celebrate…",
+     "choices": [
+      {
+       "t": "🌙 Eid al-Fitr",
+       "ok": true,
+       "why": "Eid mubarak!"
+      },
+      {
+       "t": "🎃 Halloween",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Learning about friends' festivals is…",
+     "choices": [
+      {
+       "t": "😊 kind and interesting",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "😴 boring",
+       "why": "It is fun!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Festival share",
+    "time": "15 min",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Ask a friend or neighbour about a festival they celebrate.",
+     "What do they eat? What do they wear?",
+     "Draw it!"
+    ]
+   },
+   "remember": "People celebrate many festivals. Learning about them builds friendship."
+  },
+  {
+   "id": "world-1-30",
+   "unit": "u6",
+   "skill": "civic",
+   "title": "Caring for our planet",
+   "goal": "I can help look after the Earth.",
+   "tags": {
+    "uae": "MoE KG Social Studies / Moral Education – community helpers; a world of many cultures (tolerance)",
+    "uk": "EYFS Understanding the World – people, culture and communities",
+    "us": "NCSS K – community helpers, global connections",
+    "cbse": "Balvatika – people who help us",
+    "ib": "PYP How we organise ourselves; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Our planet is our home. We can all help it."
+    ],
+    [
+     "saqr",
+     "Save water, turn off lights, recycle, don't litter, plant trees."
+    ],
+    [
+     "buddy",
+     "Like Sheikh Zayed, who loved nature!"
+    ]
+   ],
+   "scene": "🦅🌍♻️",
+   "activity": {
+    "type": "sort",
+    "say": "Good for the planet or not?",
+    "bins": [
+     {
+      "name": "Good",
+      "em": "🌱"
+     },
+     {
+      "name": "Not good",
+      "em": "🗑️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Turn off the tap",
+      "bin": 0,
+      "why": "Saves water."
+     },
+     {
+      "t": "Recycle bottles",
+      "bin": 0,
+      "why": "Less rubbish."
+     },
+     {
+      "t": "Plant a tree",
+      "bin": 0,
+      "why": "Clean air."
+     },
+     {
+      "t": "Leave lights on",
+      "bin": 1,
+      "why": "Wastes energy."
+     },
+     {
+      "t": "Litter on the beach",
+      "bin": 1,
+      "why": "Hurts sea animals."
+     },
+     {
+      "t": "Leave the tap running",
+      "bin": 1,
+      "why": "Wastes water."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Water in the UAE is precious because…",
+     "choices": [
+      {
+       "t": "it is a desert with little rain",
+       "ok": true,
+       "why": "So we save it."
+      },
+      {
+       "t": "it is free",
+       "why": "It takes a lot of energy to make."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Plastic in the sea can hurt…",
+     "choices": [
+      {
+       "t": "🐢 turtles",
+       "ok": true,
+       "why": "Turtles can mistake plastic for food."
+      },
+      {
+       "t": "🌵 cactuses",
+       "why": "Cactuses don't live in the sea."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which bin for a plastic bottle?",
+     "choices": [
+      {
+       "t": "♻️ Recycling",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "🔥 Fire",
+       "why": "Never burn plastic."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Planet helper",
+    "time": "1 week",
+    "materials": [
+     "A chart"
+    ],
+    "steps": [
+     "Choose one planet job: turning off lights, recycling or saving water.",
+     "Do it every day for a week.",
+     "Tick it off."
+    ]
+   },
+   "remember": "I care for the planet: save water, recycle, don't litter, plant trees."
+  }
+ ]
+}

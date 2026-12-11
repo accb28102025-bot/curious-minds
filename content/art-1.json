@@ -1,0 +1,3554 @@
+{
+ "module": "art",
+ "band": 1,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Colour fun",
+   "skill": "colour"
+  },
+  {
+   "id": "u2",
+   "title": "Lines and shapes",
+   "skill": "line"
+  },
+  {
+   "id": "u3",
+   "title": "Patterns everywhere",
+   "skill": "pattern"
+  },
+  {
+   "id": "u4",
+   "title": "Drawing what I see",
+   "skill": "drawing"
+  },
+  {
+   "id": "u5",
+   "title": "Looking at art",
+   "skill": "artists"
+  },
+  {
+   "id": "u6",
+   "title": "Making and building",
+   "skill": "making"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "art-1-01",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Rainbow colours",
+   "goal": "I can name the colours of the rainbow.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – name, explore and mix colours; express feelings with colour",
+    "uk": "EYFS Expressive Arts and Design – explore colour and colour mixing",
+    "us": "National Core Arts Standards VA:Cr1.1.PK–K – explore materials",
+    "cbse": "Balvatika – art: colours",
+    "ib": "PYP Arts – creating: colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Squawk! Hello, I'm Coco the parrot. 🦜 My feathers are every colour!"
+    ],
+    [
+     "coco",
+     "A rainbow has red, orange, yellow, green, blue, indigo and violet."
+    ],
+    [
+     "buddy",
+     "Let's find colours everywhere!"
+    ]
+   ],
+   "scene": "🦜🌈🎨",
+   "activity": {
+    "type": "order",
+    "say": "Put the rainbow colours in order.",
+    "items": [
+     "🟥 red",
+     "🟧 orange",
+     "🟨 yellow",
+     "🟩 green",
+     "🟦 blue",
+     "🟪 violet"
+    ],
+    "explain": "Red, orange, yellow, green, blue, (indigo), violet."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What colour is a banana? 🍌",
+     "choices": [
+      {
+       "t": "🟨 yellow",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "🟦 blue",
+       "why": "Bananas are yellow."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What colour is grass? 🌱",
+     "choices": [
+      {
+       "t": "🟩 green",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "🟥 red",
+       "why": "Grass is green."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What colour is in the middle of a rainbow?",
+     "choices": [
+      {
+       "t": "🟩 green",
+       "ok": true,
+       "why": "Right in the middle."
+      },
+      {
+       "t": "🟥 red",
+       "why": "Red is on the edge."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Colour hunt",
+    "time": "10 min",
+    "materials": [
+     "A basket"
+    ],
+    "steps": [
+     "Find one thing for each rainbow colour.",
+     "Line them up in rainbow order.",
+     "Take a photo!"
+    ]
+   },
+   "remember": "The rainbow: red, orange, yellow, green, blue, indigo, violet."
+  },
+  {
+   "id": "art-1-02",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Mixing magic",
+   "goal": "I can mix two colours to make a new one.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – name, explore and mix colours; express feelings with colour",
+    "uk": "EYFS Expressive Arts and Design – explore colour and colour mixing",
+    "us": "National Core Arts Standards VA:Cr1.1.PK–K – explore materials",
+    "cbse": "Balvatika – art: colours",
+    "ib": "PYP Arts – creating: colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Watch my magic! Red and yellow make… orange!"
+    ],
+    [
+     "coco",
+     "Yellow and blue make green. Blue and red make purple."
+    ],
+    [
+     "buddy",
+     "Red, yellow and blue are the \"primary\" colours. We can mix them to make lots more!"
+    ]
+   ],
+   "scene": "🦜🧪🎨",
+   "activity": {
+    "type": "match",
+    "say": "Which two colours make each new colour?",
+    "pairs": [
+     [
+      "🟥 + 🟨",
+      "🟧 orange"
+     ],
+     [
+      "🟨 + 🟦",
+      "🟩 green"
+     ],
+     [
+      "🟦 + 🟥",
+      "🟪 purple"
+     ]
+    ],
+    "explain": "Primary colours mix into secondary colours."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Red + yellow = ?",
+     "choices": [
+      {
+       "t": "🟧 orange",
+       "ok": true,
+       "why": "Like a sunset!"
+      },
+      {
+       "t": "🟩 green",
+       "why": "Green is yellow + blue."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Blue + yellow = ?",
+     "choices": [
+      {
+       "t": "🟩 green",
+       "ok": true,
+       "why": "Like leaves!"
+      },
+      {
+       "t": "🟪 purple",
+       "why": "Purple is blue + red."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a primary colour?",
+     "choices": [
+      {
+       "t": "🟥 red",
+       "ok": true,
+       "why": "Red, yellow and blue are primary."
+      },
+      {
+       "t": "🟧 orange",
+       "why": "Orange is made by mixing."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Paint mixing",
+    "time": "20 min",
+    "materials": [
+     "Red, yellow and blue paint",
+     "Paper",
+     "Brush"
+    ],
+    "steps": [
+     "Put a blob of each primary colour on a plate.",
+     "Mix two at a time.",
+     "Paint a picture with your new colours!"
+    ],
+    "safety": "Wear old clothes; paint can stain."
+   },
+   "remember": "Red + yellow = orange, yellow + blue = green, blue + red = purple."
+  },
+  {
+   "id": "art-1-03",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Warm and cool colours",
+   "goal": "I can sort colours into warm and cool.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – name, explore and mix colours; express feelings with colour",
+    "uk": "EYFS Expressive Arts and Design – explore colour and colour mixing",
+    "us": "National Core Arts Standards VA:Cr1.1.PK–K – explore materials",
+    "cbse": "Balvatika – art: colours",
+    "ib": "PYP Arts – creating: colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Some colours feel warm, like the sun and fire: red, orange, yellow."
+    ],
+    [
+     "coco",
+     "Some feel cool, like the sea and sky: blue, green, purple."
+    ],
+    [
+     "buddy",
+     "The desert at sunset is warm colours!"
+    ]
+   ],
+   "scene": "🦜🔥🌊",
+   "activity": {
+    "type": "sort",
+    "say": "Warm or cool?",
+    "bins": [
+     {
+      "name": "Warm 🔥",
+      "em": "🔥"
+     },
+     {
+      "name": "Cool 🌊",
+      "em": "🌊"
+     }
+    ],
+    "items": [
+     {
+      "t": "🟥 red",
+      "bin": 0,
+      "why": "Like fire."
+     },
+     {
+      "t": "🟧 orange",
+      "bin": 0,
+      "why": "Like the sun."
+     },
+     {
+      "t": "🟨 yellow",
+      "bin": 0,
+      "why": "Sunny."
+     },
+     {
+      "t": "🟦 blue",
+      "bin": 1,
+      "why": "Like the sea."
+     },
+     {
+      "t": "🟩 green",
+      "bin": 1,
+      "why": "Like leaves in shade."
+     },
+     {
+      "t": "🟪 purple",
+      "bin": 1,
+      "why": "Cool and calm."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which picture would use warm colours?",
+     "choices": [
+      {
+       "t": "🏜️ a desert sunset",
+       "ok": true,
+       "why": "Red, orange, yellow."
+      },
+      {
+       "t": "🌊 a deep sea",
+       "why": "That is cool colours."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cool colours often feel…",
+     "choices": [
+      {
+       "t": "😌 calm",
+       "ok": true,
+       "why": "Like the sea."
+      },
+      {
+       "t": "🔥 hot",
+       "why": "That is warm colours."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Fire is…",
+     "choices": [
+      {
+       "t": "🔥 warm colours",
+       "ok": true,
+       "why": "Red, orange, yellow."
+      },
+      {
+       "t": "🧊 cool colours",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Warm and cool pictures",
+    "time": "20 min",
+    "materials": [
+     "Crayons",
+     "Paper"
+    ],
+    "steps": [
+     "Draw a sun with only warm colours.",
+     "Draw the sea with only cool colours.",
+     "Which do you like more?"
+    ]
+   },
+   "remember": "Warm colours: red, orange, yellow. Cool colours: blue, green, purple."
+  },
+  {
+   "id": "art-1-04",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Light and dark",
+   "goal": "I can make a colour lighter or darker.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – name, explore and mix colours; express feelings with colour",
+    "uk": "EYFS Expressive Arts and Design – explore colour and colour mixing",
+    "us": "National Core Arts Standards VA:Cr1.1.PK–K – explore materials",
+    "cbse": "Balvatika – art: colours",
+    "ib": "PYP Arts – creating: colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Add white to make a colour lighter. Add black to make it darker."
+    ],
+    [
+     "buddy",
+     "Light blue like the sky, dark blue like the night!"
+    ]
+   ],
+   "scene": "🦜⚪⚫",
+   "activity": {
+    "type": "order",
+    "say": "Put the blues in order from lightest to darkest.",
+    "items": [
+     "🤍 white",
+     "🩵 light blue",
+     "🟦 blue",
+     "🌌 dark blue"
+    ],
+    "explain": "Add white for lighter, black for darker."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "To make red lighter (pink), add…",
+     "choices": [
+      {
+       "t": "⚪ white",
+       "ok": true,
+       "why": "Pink!"
+      },
+      {
+       "t": "⚫ black",
+       "why": "That makes it darker."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To make green darker, add…",
+     "choices": [
+      {
+       "t": "⚫ a little black",
+       "ok": true,
+       "why": "Darker green."
+      },
+      {
+       "t": "⚪ white",
+       "why": "That makes it lighter."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Night sky is…",
+     "choices": [
+      {
+       "t": "🌌 dark blue",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "🩵 light blue",
+       "why": "Day sky is lighter."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Light to dark strip",
+    "time": "15 min",
+    "materials": [
+     "One colour of paint",
+     "White and black paint"
+    ],
+    "steps": [
+     "Paint 5 squares in a row.",
+     "Add a little more white or black to each one.",
+     "Make a strip from light to dark."
+    ]
+   },
+   "remember": "White makes colours lighter. Black makes them darker."
+  },
+  {
+   "id": "art-1-05",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Colours and feelings",
+   "goal": "I can choose colours to show a feeling.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – name, explore and mix colours; express feelings with colour",
+    "uk": "EYFS Expressive Arts and Design – explore colour and colour mixing",
+    "us": "National Core Arts Standards VA:Cr1.1.PK–K – explore materials",
+    "cbse": "Balvatika – art: colours",
+    "ib": "PYP Arts – creating: colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Colours can show feelings! Yellow can feel happy. Blue can feel calm or sad. Red can feel excited or angry."
+    ],
+    [
+     "buddy",
+     "When I'm happy I'm a yellow parrot!"
+    ],
+    [
+     "coco",
+     "Artists choose colours to make us feel things."
+    ]
+   ],
+   "scene": "🦜😀🎨",
+   "activity": {
+    "type": "match",
+    "say": "Match the feeling to a colour many people choose.",
+    "pairs": [
+     [
+      "😀 happy",
+      "🟨 yellow"
+     ],
+     [
+      "😌 calm",
+      "🟦 blue"
+     ],
+     [
+      "😡 angry",
+      "🟥 red"
+     ],
+     [
+      "🌱 fresh",
+      "🟩 green"
+     ]
+    ],
+    "explain": "There's no wrong answer, but many people feel this way."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "To paint a calm, sleepy picture you might use…",
+     "choices": [
+      {
+       "t": "🟦 soft blues",
+       "ok": true,
+       "why": "Calm colours."
+      },
+      {
+       "t": "🟥 bright reds",
+       "why": "Red feels exciting."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Are there right or wrong feeling colours?",
+     "choices": [
+      {
+       "t": "No, everyone feels colours differently",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Yes, always",
+       "why": "Art is personal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A party picture might use…",
+     "choices": [
+      {
+       "t": "🌈 bright colours",
+       "ok": true,
+       "why": "Fun!"
+      },
+      {
+       "t": "⬛ only black",
+       "why": "Maybe not for a party."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Feelings painting",
+    "time": "20 min",
+    "materials": [
+     "Paint or crayons"
+    ],
+    "steps": [
+     "Think of how you feel today.",
+     "Paint only shapes and colours, no pictures, to show it.",
+     "Tell someone what colours you chose and why."
+    ]
+   },
+   "remember": "Colours can show feelings. Artists choose colours on purpose."
+  },
+  {
+   "id": "art-1-06",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Lines can do anything",
+   "goal": "I can draw straight, wavy, zigzag and spiral lines.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – line and shape; fine motor control",
+    "uk": "EYFS EAD – use lines to enclose a space and represent objects",
+    "us": "NCAS VA:Cr2.1.K – use tools safely to make lines and shapes",
+    "cbse": "Balvatika – drawing lines and shapes",
+    "ib": "PYP Arts – line and shape"
+   },
+   "story": [
+    [
+     "coco",
+     "A line is a dot that goes for a walk!"
+    ],
+    [
+     "coco",
+     "Lines can be straight, wavy, zigzag, curly or spiral."
+    ],
+    [
+     "buddy",
+     "Wavy like the sea, zigzag like lightning!"
+    ]
+   ],
+   "scene": "🦜〰️⚡",
+   "activity": {
+    "type": "match",
+    "say": "Match the line to what it looks like.",
+    "pairs": [
+     [
+      "〰️ wavy",
+      "the sea"
+     ],
+     [
+      "⚡ zigzag",
+      "lightning"
+     ],
+     [
+      "🌀 spiral",
+      "a snail shell"
+     ],
+     [
+      "➖ straight",
+      "the horizon"
+     ],
+     [
+      "➰ curly",
+      "a pig's tail"
+     ]
+    ],
+    "explain": "Lines are everywhere."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which line is like lightning?",
+     "choices": [
+      {
+       "t": "⚡ zigzag",
+       "ok": true,
+       "why": "Sharp turns!"
+      },
+      {
+       "t": "〰️ wavy",
+       "why": "Waves are smooth."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A snail shell has a…",
+     "choices": [
+      {
+       "t": "🌀 spiral",
+       "ok": true,
+       "why": "Round and round."
+      },
+      {
+       "t": "➖ straight line",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A line is…",
+     "choices": [
+      {
+       "t": "a dot going for a walk",
+       "ok": true,
+       "why": "A famous artist, Paul Klee, said that!"
+      },
+      {
+       "t": "a colour",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Line music",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Crayons",
+     "Music"
+    ],
+    "steps": [
+     "Play music and draw lines that move like the music.",
+     "Fast music: zigzags. Slow music: waves.",
+     "Colour in the spaces!"
+    ]
+   },
+   "remember": "Lines can be straight, wavy, zigzag, curly or spiral."
+  },
+  {
+   "id": "art-1-07",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Shapes all around",
+   "goal": "I can find circles, squares, triangles and rectangles in art and buildings.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – line and shape; fine motor control",
+    "uk": "EYFS EAD – use lines to enclose a space and represent objects",
+    "us": "NCAS VA:Cr2.1.K – use tools safely to make lines and shapes",
+    "cbse": "Balvatika – drawing lines and shapes",
+    "ib": "PYP Arts – line and shape"
+   },
+   "story": [
+    [
+     "coco",
+     "Join lines and you get shapes!"
+    ],
+    [
+     "buddy",
+     "The sun is a circle, a window is a square, a tent is a triangle!"
+    ],
+    [
+     "coco",
+     "The Louvre Abu Dhabi has a huge circle dome made of star shapes."
+    ]
+   ],
+   "scene": "🦜⭕🔺",
+   "activity": {
+    "type": "match",
+    "say": "Match the object to its shape.",
+    "pairs": [
+     [
+      "☀️ sun",
+      "⭕ circle"
+     ],
+     [
+      "🪟 window",
+      "⬛ square"
+     ],
+     [
+      "⛺ tent",
+      "🔺 triangle"
+     ],
+     [
+      "🚪 door",
+      "▭ rectangle"
+     ],
+     [
+      "⭐ star",
+      "⭐ star"
+     ]
+    ],
+    "explain": "Shapes are everywhere."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many sides does a triangle have?",
+     "answer": 3,
+     "explain": "Three sides."
+    },
+    {
+     "type": "choice",
+     "q": "A circle has…",
+     "choices": [
+      {
+       "t": "no corners",
+       "ok": true,
+       "why": "Round all the way."
+      },
+      {
+       "t": "4 corners",
+       "why": "That is a square."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A door is usually a…",
+     "choices": [
+      {
+       "t": "▭ rectangle",
+       "ok": true,
+       "why": "Tall and long."
+      },
+      {
+       "t": "⭕ circle",
+       "why": "Hobbits have round doors!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shape picture",
+    "time": "20 min",
+    "materials": [
+     "Coloured paper",
+     "Scissors",
+     "Glue"
+    ],
+    "steps": [
+     "Cut out circles, squares and triangles.",
+     "Make a picture: a house, a robot or a camel!",
+     "Count your shapes."
+    ],
+    "safety": "Ask a grown-up for help with scissors."
+   },
+   "remember": "Shapes are made of lines: circle, square, triangle, rectangle."
+  },
+  {
+   "id": "art-1-08",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Thick and thin",
+   "goal": "I can make thick and thin lines with different tools.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – line and shape; fine motor control",
+    "uk": "EYFS EAD – use lines to enclose a space and represent objects",
+    "us": "NCAS VA:Cr2.1.K – use tools safely to make lines and shapes",
+    "cbse": "Balvatika – drawing lines and shapes",
+    "ib": "PYP Arts – line and shape"
+   },
+   "story": [
+    [
+     "coco",
+     "Press hard for thick lines, press softly for thin ones."
+    ],
+    [
+     "coco",
+     "A big brush makes thick lines, a fine pen makes thin ones."
+    ],
+    [
+     "buddy",
+     "Arabic calligraphy uses thick and thin lines from one special pen!"
+    ]
+   ],
+   "scene": "🦜🖌️✒️",
+   "activity": {
+    "type": "sort",
+    "say": "Thick or thin?",
+    "bins": [
+     {
+      "name": "Thick",
+      "em": "▬"
+     },
+     {
+      "name": "Thin",
+      "em": "─"
+     }
+    ],
+    "items": [
+     {
+      "t": "Big paint brush",
+      "bin": 0,
+      "why": "Thick lines."
+     },
+     {
+      "t": "Pressing hard with a crayon",
+      "bin": 0,
+      "why": "Thick."
+     },
+     {
+      "t": "A marker on its side",
+      "bin": 0,
+      "why": "Thick."
+     },
+     {
+      "t": "Sharp pencil",
+      "bin": 1,
+      "why": "Thin."
+     },
+     {
+      "t": "Fine pen",
+      "bin": 1,
+      "why": "Thin."
+     },
+     {
+      "t": "Pressing softly",
+      "bin": 1,
+      "why": "Thin."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "For a thin line, use…",
+     "choices": [
+      {
+       "t": "✏️ a sharp pencil",
+       "ok": true,
+       "why": "Fine and thin."
+      },
+      {
+       "t": "🖌️ a big brush",
+       "why": "That is thick."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Calligraphy pens make…",
+     "choices": [
+      {
+       "t": "thick and thin lines",
+       "ok": true,
+       "why": "From one pen!"
+      },
+      {
+       "t": "only dots",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Tree trunks are drawn with…",
+     "choices": [
+      {
+       "t": "thick lines",
+       "ok": true,
+       "why": "Strong!"
+      },
+      {
+       "t": "very thin lines",
+       "why": "Branches get thinner."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Tool test",
+    "time": "15 min",
+    "materials": [
+     "Pencil, crayon, marker, brush"
+    ],
+    "steps": [
+     "Draw a line with each tool.",
+     "Which is thickest? Thinnest?",
+     "Draw a tree: thick trunk, thin branches."
+    ]
+   },
+   "remember": "Different tools and pressures make thick and thin lines."
+  },
+  {
+   "id": "art-1-09",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Texture: how things feel",
+   "goal": "I can describe textures and make rubbings.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – line and shape; fine motor control",
+    "uk": "EYFS EAD – use lines to enclose a space and represent objects",
+    "us": "NCAS VA:Cr2.1.K – use tools safely to make lines and shapes",
+    "cbse": "Balvatika – drawing lines and shapes",
+    "ib": "PYP Arts – line and shape"
+   },
+   "story": [
+    [
+     "coco",
+     "Texture is how something feels: rough, smooth, bumpy, soft, spiky."
+    ],
+    [
+     "buddy",
+     "A camel is hairy, a pebble is smooth!"
+    ],
+    [
+     "coco",
+     "We can show texture in art with lines and dots, or by making rubbings."
+    ]
+   ],
+   "scene": "🦜🪨🪶",
+   "activity": {
+    "type": "sort",
+    "say": "Rough or smooth?",
+    "bins": [
+     {
+      "name": "Rough",
+      "em": "🪨"
+     },
+     {
+      "name": "Smooth",
+      "em": "🫧"
+     }
+    ],
+    "items": [
+     {
+      "t": "Tree bark",
+      "bin": 0,
+      "why": "Rough."
+     },
+     {
+      "t": "Sandpaper",
+      "bin": 0,
+      "why": "Rough."
+     },
+     {
+      "t": "A pineapple",
+      "bin": 0,
+      "why": "Bumpy and rough."
+     },
+     {
+      "t": "Glass",
+      "bin": 1,
+      "why": "Smooth."
+     },
+     {
+      "t": "A balloon",
+      "bin": 1,
+      "why": "Smooth."
+     },
+     {
+      "t": "A pebble from the sea",
+      "bin": 1,
+      "why": "Smooth."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A feather feels…",
+     "choices": [
+      {
+       "t": "soft",
+       "ok": true,
+       "why": "Light and soft."
+      },
+      {
+       "t": "spiky",
+       "why": "Not a feather."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A cactus feels…",
+     "choices": [
+      {
+       "t": "spiky",
+       "ok": true,
+       "why": "Ouch!"
+      },
+      {
+       "t": "smooth",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A rubbing is made by…",
+     "choices": [
+      {
+       "t": "putting paper on a surface and colouring with a crayon",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "tearing paper",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Texture rubbings",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Crayons with the paper peeled off"
+    ],
+    "steps": [
+     "Put paper over a leaf, a coin, a wall.",
+     "Rub with the side of a crayon.",
+     "Can family guess each texture?"
+    ]
+   },
+   "remember": "Texture is how things feel. Rubbings show texture."
+  },
+  {
+   "id": "art-1-10",
+   "unit": "u2",
+   "skill": "line",
+   "title": "Dots, dots, dots",
+   "goal": "I can make a picture using only dots.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – line and shape; fine motor control",
+    "uk": "EYFS EAD – use lines to enclose a space and represent objects",
+    "us": "NCAS VA:Cr2.1.K – use tools safely to make lines and shapes",
+    "cbse": "Balvatika – drawing lines and shapes",
+    "ib": "PYP Arts – line and shape"
+   },
+   "story": [
+    [
+     "coco",
+     "You can make whole pictures from tiny dots!"
+    ],
+    [
+     "coco",
+     "An artist called Georges Seurat painted with dots. Yayoi Kusama loves big polka dots."
+    ],
+    [
+     "buddy",
+     "Dot, dot, dot… a parrot appears!"
+    ]
+   ],
+   "scene": "🦜⚫🔴",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 tools that can make dots.",
+    "groups": [
+     {
+      "name": "Dot makers",
+      "em": "⚫",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Cotton bud",
+      "group": 0
+     },
+     {
+      "t": "Fingertip",
+      "group": 0
+     },
+     {
+      "t": "Pencil tip",
+      "group": 0
+     },
+     {
+      "t": "A ruler",
+      "group": -1,
+      "why": "Rulers make lines."
+     },
+     {
+      "t": "Scissors",
+      "group": -1,
+      "why": "Scissors cut."
+     }
+    ],
+    "explain": "Lots of things make dots.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Close up a dot picture looks like…",
+     "choices": [
+      {
+       "t": "lots of dots",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "one big line",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Far away a dot picture looks like…",
+     "choices": [
+      {
+       "t": "a whole picture",
+       "ok": true,
+       "why": "The dots blend!"
+      },
+      {
+       "t": "nothing",
+       "why": "Step back and see!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Yayoi Kusama is famous for…",
+     "choices": [
+      {
+       "t": "polka dots",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "stripes",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Dot painting",
+    "time": "20 min",
+    "materials": [
+     "Cotton buds",
+     "Paint",
+     "Paper"
+    ],
+    "steps": [
+     "Lightly draw a simple shape: a fish or a flower.",
+     "Fill it with dots of colour.",
+     "Stand back and look!"
+    ]
+   },
+   "remember": "Dots can make whole pictures."
+  },
+  {
+   "id": "art-1-11",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "What is a pattern?",
+   "goal": "I can continue and make my own patterns.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – patterns in nature and Emirati crafts (Al Sadu, henna)",
+    "uk": "EYFS EAD / Maths – make and continue patterns",
+    "us": "NCAS VA:Cr1.2.K – patterns in art",
+    "cbse": "Balvatika – patterns",
+    "ib": "PYP Arts – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "A pattern repeats: red, blue, red, blue…"
+    ],
+    [
+     "buddy",
+     "Or big, small, big, small!"
+    ],
+    [
+     "coco",
+     "Patterns are in nature, clothes, buildings and music."
+    ]
+   ],
+   "scene": "🦜🔁🟥🟦",
+   "activity": {
+    "type": "match",
+    "say": "Match each pattern to what comes next.",
+    "pairs": [
+     [
+      "🔴🔵🔴🔵…",
+      "🔴"
+     ],
+     [
+      "⭐⭐🌙⭐⭐…",
+      "🌙"
+     ],
+     [
+      "🐪🦅🐪🦅…",
+      "🐪"
+     ],
+     [
+      "🔺⬛⬛🔺⬛…",
+      "⬛"
+     ]
+    ],
+    "explain": "Find the part that repeats, then continue it."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What comes next? ⭐🌙⭐🌙⭐…",
+     "choices": [
+      {
+       "t": "🌙",
+       "ok": true,
+       "why": "Star, moon, star, moon."
+      },
+      {
+       "t": "⭐",
+       "why": "Look: after a star comes a moon."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What comes next? 🔺🔺⬛🔺🔺…",
+     "choices": [
+      {
+       "t": "⬛",
+       "ok": true,
+       "why": "Two triangles, then a square."
+      },
+      {
+       "t": "🔺",
+       "why": "Count: two triangles first."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A pattern…",
+     "choices": [
+      {
+       "t": "repeats",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "never repeats",
+       "why": "Then it's not a pattern."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pattern necklace",
+    "time": "20 min",
+    "materials": [
+     "Pasta or beads",
+     "String"
+    ],
+    "steps": [
+     "Thread beads in a pattern: red, red, blue…",
+     "Make it long enough to wear.",
+     "Ask a friend to guess your pattern."
+    ]
+   },
+   "remember": "A pattern is something that repeats."
+  },
+  {
+   "id": "art-1-12",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Patterns in nature",
+   "goal": "I can find patterns in animals and plants.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – patterns in nature and Emirati crafts (Al Sadu, henna)",
+    "uk": "EYFS EAD / Maths – make and continue patterns",
+    "us": "NCAS VA:Cr1.2.K – patterns in art",
+    "cbse": "Balvatika – patterns",
+    "ib": "PYP Arts – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Nature is full of patterns!"
+    ],
+    [
+     "coco",
+     "Zebra stripes, leopard spots, honeycomb hexagons, pineapple spirals, palm leaves."
+    ],
+    [
+     "buddy",
+     "My feathers have patterns too!"
+    ]
+   ],
+   "scene": "🦜🦓🐝",
+   "activity": {
+    "type": "match",
+    "say": "Match the animal or plant to its pattern.",
+    "pairs": [
+     [
+      "🦓 zebra",
+      "stripes"
+     ],
+     [
+      "🐆 leopard",
+      "spots"
+     ],
+     [
+      "🐝 honeycomb",
+      "hexagons"
+     ],
+     [
+      "🌻 sunflower",
+      "spirals"
+     ],
+     [
+      "🐢 turtle shell",
+      "shapes like tiles"
+     ]
+    ],
+    "explain": "Nature makes amazing patterns."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Bees build homes from…",
+     "choices": [
+      {
+       "t": "hexagons",
+       "ok": true,
+       "why": "Six-sided shapes."
+      },
+      {
+       "t": "circles",
+       "why": "They're hexagons!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A zebra has…",
+     "choices": [
+      {
+       "t": "stripes",
+       "ok": true,
+       "why": "Black and white."
+      },
+      {
+       "t": "spots",
+       "why": "That is a leopard."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why might animals have patterns?",
+     "choices": [
+      {
+       "t": "To hide (camouflage) or to show off",
+       "ok": true,
+       "why": "Both!"
+      },
+      {
+       "t": "For no reason",
+       "why": "Patterns help animals."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Nature pattern walk",
+    "time": "20 min",
+    "materials": [
+     "A grown-up",
+     "A camera (optional)"
+    ],
+    "steps": [
+     "Find 5 patterns in nature: leaves, shells, bark.",
+     "Draw or photograph them.",
+     "Which is your favourite?"
+    ]
+   },
+   "remember": "Nature has patterns: stripes, spots, hexagons and spirals."
+  },
+  {
+   "id": "art-1-13",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Al Sadu patterns",
+   "goal": "I can make a pattern inspired by Al Sadu weaving.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – patterns in nature and Emirati crafts (Al Sadu, henna)",
+    "uk": "EYFS EAD / Maths – make and continue patterns",
+    "us": "NCAS VA:Cr1.2.K – patterns in art",
+    "cbse": "Balvatika – patterns",
+    "ib": "PYP Arts – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Remember Al Sadu, the Emirati weaving? Its patterns use triangles, diamonds and lines."
+    ],
+    [
+     "coco",
+     "Colours are often red, black, white and orange."
+    ],
+    [
+     "buddy",
+     "Each pattern has a name, like \"eye of the camel\"!"
+    ]
+   ],
+   "scene": "🦜🔺🧶",
+   "activity": {
+    "type": "match",
+    "say": "Match each Al Sadu-style row to what comes next.",
+    "pairs": [
+     [
+      "🔺🔻🔺🔻…",
+      "🔺"
+     ],
+     [
+      "🟥⬛🟥⬛…",
+      "🟥"
+     ],
+     [
+      "◆◇◆◇…",
+      "◆"
+     ],
+     [
+      "⬛⬜⬛⬜…",
+      "⬛"
+     ]
+    ],
+    "explain": "Sadu rows repeat shapes and colours, like a row of teeth."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Al Sadu patterns use…",
+     "choices": [
+      {
+       "t": "🔺 triangles and diamonds",
+       "ok": true,
+       "why": "Geometric shapes."
+      },
+      {
+       "t": "🌸 flowers",
+       "why": "Sadu is mostly geometric."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Common Al Sadu colours are…",
+     "choices": [
+      {
+       "t": "🟥⬛⬜ red, black and white",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "🩷🩵 pink and pale blue",
+       "why": "Not traditional."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Al Sadu is…",
+     "choices": [
+      {
+       "t": "woven",
+       "ok": true,
+       "why": "With wool on a loom."
+      },
+      {
+       "t": "painted on walls",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sadu strip",
+    "time": "20 min",
+    "materials": [
+     "Squared paper",
+     "Red and black pens"
+    ],
+    "steps": [
+     "Colour squares to make triangles and diamonds.",
+     "Repeat the pattern along a strip.",
+     "Use it as a bookmark!"
+    ]
+   },
+   "remember": "Al Sadu uses repeating triangles and diamonds in red, black and white."
+  },
+  {
+   "id": "art-1-14",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Henna patterns",
+   "goal": "I can draw flowing patterns inspired by henna.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – patterns in nature and Emirati crafts (Al Sadu, henna)",
+    "uk": "EYFS EAD / Maths – make and continue patterns",
+    "us": "NCAS VA:Cr1.2.K – patterns in art",
+    "cbse": "Balvatika – patterns",
+    "ib": "PYP Arts – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Henna is a plant. Its paste makes orange-brown patterns on hands for Eid and weddings."
+    ],
+    [
+     "coco",
+     "Henna patterns use flowers, leaves, swirls, dots and lines."
+    ],
+    [
+     "buddy",
+     "They flow like vines!"
+    ]
+   ],
+   "scene": "🦜🌿🖐️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 shapes often used in henna patterns.",
+    "groups": [
+     {
+      "name": "Henna",
+      "em": "🌿",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Flowers",
+      "group": 0
+     },
+     {
+      "t": "Leaves",
+      "group": 0
+     },
+     {
+      "t": "Swirls",
+      "group": 0
+     },
+     {
+      "t": "Dots",
+      "group": 0
+     },
+     {
+      "t": "Cars",
+      "group": -1,
+      "why": "Not traditional henna!"
+     },
+     {
+      "t": "Robots",
+      "group": -1,
+      "why": "Not traditional."
+     }
+    ],
+    "explain": "Flowers, leaves, swirls and dots.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Henna comes from…",
+     "choices": [
+      {
+       "t": "🌿 a plant",
+       "ok": true,
+       "why": "Its leaves are dried and ground."
+      },
+      {
+       "t": "🪨 a rock",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Henna is often worn for…",
+     "choices": [
+      {
+       "t": "Eid and weddings",
+       "ok": true,
+       "why": "Celebrations!"
+      },
+      {
+       "t": "sleeping",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Henna patterns are mostly…",
+     "choices": [
+      {
+       "t": "flowing and curvy",
+       "ok": true,
+       "why": "Like vines."
+      },
+      {
+       "t": "square and blocky",
+       "why": "That is more like Kufic."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Hand pattern",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "A brown felt pen"
+    ],
+    "steps": [
+     "Draw around your hand on paper.",
+     "Fill it with henna-style patterns.",
+     "Start with a flower in the middle."
+    ]
+   },
+   "remember": "Henna patterns use flowers, leaves, swirls and dots."
+  },
+  {
+   "id": "art-1-15",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Mirror magic: symmetry",
+   "goal": "I can make a symmetrical picture.",
+   "tags": {
+    "uae": "MoE Visual Arts KG – patterns in nature and Emirati crafts (Al Sadu, henna)",
+    "uk": "EYFS EAD / Maths – make and continue patterns",
+    "us": "NCAS VA:Cr1.2.K – patterns in art",
+    "cbse": "Balvatika – patterns",
+    "ib": "PYP Arts – pattern"
+   },
+   "story": [
+    [
+     "coco",
+     "Symmetry means both sides match, like a mirror."
+    ],
+    [
+     "coco",
+     "Butterflies, faces and many buildings are symmetrical."
+    ],
+    [
+     "buddy",
+     "The Sheikh Zayed Grand Mosque is symmetrical!"
+    ]
+   ],
+   "scene": "🦜🦋🪞",
+   "activity": {
+    "type": "sort",
+    "say": "Symmetrical or not?",
+    "bins": [
+     {
+      "name": "Symmetrical",
+      "em": "🦋"
+     },
+     {
+      "name": "Not",
+      "em": "🌊"
+     }
+    ],
+    "items": [
+     {
+      "t": "🦋 butterfly",
+      "bin": 0,
+      "why": "Both wings match."
+     },
+     {
+      "t": "❤️ heart",
+      "bin": 0,
+      "why": "Both sides match."
+     },
+     {
+      "t": "⭐ star",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "🌊 wave",
+      "bin": 1,
+      "why": "Not the same on both sides."
+     },
+     {
+      "t": "☁️ cloud",
+      "bin": 1,
+      "why": "Clouds are random."
+     },
+     {
+      "t": "🍂 crumpled leaf",
+      "bin": 1,
+      "why": "Not matching."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Symmetry means…",
+     "choices": [
+      {
+       "t": "both sides match",
+       "ok": true,
+       "why": "Like a mirror."
+      },
+      {
+       "t": "all one colour",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is a butterfly symmetrical?",
+     "choices": [
+      {
+       "t": "Yes",
+       "ok": true,
+       "why": "Both wings match."
+      },
+      {
+       "t": "No",
+       "why": "Look again!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A mirror line is…",
+     "choices": [
+      {
+       "t": "the line down the middle",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a wobbly line",
+       "why": "Not usually."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Paint blot butterfly",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Paint"
+    ],
+    "steps": [
+     "Fold paper in half and open it.",
+     "Put paint blobs on one side.",
+     "Fold, press, open: a symmetrical butterfly!"
+    ]
+   },
+   "remember": "Symmetry means both sides match, like a mirror."
+  },
+  {
+   "id": "art-1-16",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Look closely",
+   "goal": "I can draw what I see by looking carefully.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – observational drawing; draw people, animals, places",
+    "uk": "KS1 Art – use drawing to share ideas and experiences",
+    "us": "NCAS VA:Cr2.1.1 – draw from observation and imagination",
+    "cbse": "Class 1 Art – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Artists look more than they draw!"
+    ],
+    [
+     "coco",
+     "Look at the shape, the lines, the details. Then draw slowly."
+    ],
+    [
+     "buddy",
+     "Let's draw a date from the bowl. It's oval and wrinkly!"
+    ]
+   ],
+   "scene": "🦜👀✏️",
+   "activity": {
+    "type": "order",
+    "say": "Put the drawing steps in order.",
+    "items": [
+     "👀 Look carefully",
+     "✏️ Draw the big shape",
+     "🔍 Add details",
+     "🎨 Add colour"
+    ],
+    "explain": "Look, big shape, details, colour."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Before drawing, you should…",
+     "choices": [
+      {
+       "t": "👀 look carefully",
+       "ok": true,
+       "why": "Artists look a lot!"
+      },
+      {
+       "t": "🏃 rush",
+       "why": "Slow is better."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Start with…",
+     "choices": [
+      {
+       "t": "the big shape",
+       "ok": true,
+       "why": "Then details."
+      },
+      {
+       "t": "the tiniest detail",
+       "why": "Big shapes first."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A magnifying glass helps you see…",
+     "choices": [
+      {
+       "t": "tiny details",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "nothing",
+       "why": "It makes things bigger!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fruit drawing",
+    "time": "15 min",
+    "materials": [
+     "A piece of fruit",
+     "Pencil",
+     "Paper"
+    ],
+    "steps": [
+     "Look at the fruit for one whole minute.",
+     "Draw its shape, then details.",
+     "Colour it in. Then eat it!"
+    ]
+   },
+   "remember": "Look, draw the big shape, add details, then colour."
+  },
+  {
+   "id": "art-1-17",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Drawing faces",
+   "goal": "I can draw a face with features in the right places.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – observational drawing; draw people, animals, places",
+    "uk": "KS1 Art – use drawing to share ideas and experiences",
+    "us": "NCAS VA:Cr2.1.1 – draw from observation and imagination",
+    "cbse": "Class 1 Art – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Faces have eyes, nose, mouth, ears and hair."
+    ],
+    [
+     "coco",
+     "Eyes are halfway down the head! Ears are level with the eyes and nose."
+    ],
+    [
+     "buddy",
+     "Most people draw eyes too high. Now you know the secret!"
+    ]
+   ],
+   "scene": "🦜🙂✏️",
+   "activity": {
+    "type": "order",
+    "say": "Put the face drawing steps in order.",
+    "items": [
+     "⭕ Draw an oval head",
+     "👀 Eyes halfway down",
+     "👃 Nose below the eyes",
+     "👄 Mouth below the nose",
+     "💇 Hair and ears"
+    ],
+    "explain": "Oval, eyes, nose, mouth, hair."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where do the eyes go?",
+     "choices": [
+      {
+       "t": "Halfway down the head",
+       "ok": true,
+       "why": "Surprising, but true!"
+      },
+      {
+       "t": "At the very top",
+       "why": "That leaves no room for hair."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Ears are level with…",
+     "choices": [
+      {
+       "t": "the eyes and nose",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the chin",
+       "why": "Too low."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A self-portrait is…",
+     "choices": [
+      {
+       "t": "a picture of yourself",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a picture of a cat",
+       "why": "Unless you're a cat!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mirror portrait",
+    "time": "20 min",
+    "materials": [
+     "A mirror",
+     "Paper",
+     "Pencil"
+    ],
+    "steps": [
+     "Look in a mirror.",
+     "Draw your face using the halfway rule.",
+     "Add your real eye and hair colour."
+    ]
+   },
+   "remember": "Eyes go halfway down the head. Ears line up with eyes and nose."
+  },
+  {
+   "id": "art-1-18",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Animals from shapes",
+   "goal": "I can draw an animal by starting with simple shapes.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – observational drawing; draw people, animals, places",
+    "uk": "KS1 Art – use drawing to share ideas and experiences",
+    "us": "NCAS VA:Cr2.1.1 – draw from observation and imagination",
+    "cbse": "Class 1 Art – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Every animal is made of simple shapes!"
+    ],
+    [
+     "coco",
+     "A camel: an oval body, a bump on top, a long neck, a small head, four legs."
+    ],
+    [
+     "buddy",
+     "A parrot: an oval body, a circle head, a triangle beak!"
+    ]
+   ],
+   "scene": "🦜🐪🔺",
+   "activity": {
+    "type": "match",
+    "say": "Match the animal part to the shape.",
+    "pairs": [
+     [
+      "camel hump",
+      "half circle"
+     ],
+     [
+      "parrot beak",
+      "triangle"
+     ],
+     [
+      "fish body",
+      "oval"
+     ],
+     [
+      "cat ears",
+      "triangles"
+     ],
+     [
+      "turtle shell",
+      "dome"
+     ]
+    ],
+    "explain": "Shapes build animals."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A falcon's beak is like a…",
+     "choices": [
+      {
+       "t": "hook",
+       "ok": true,
+       "why": "Curved and sharp."
+      },
+      {
+       "t": "square",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Start an animal drawing with…",
+     "choices": [
+      {
+       "t": "simple shapes",
+       "ok": true,
+       "why": "Then join them."
+      },
+      {
+       "t": "tiny fur",
+       "why": "That comes last."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A snake is mostly a…",
+     "choices": [
+      {
+       "t": "long wavy line",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "square",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shape zoo",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Draw 3 animals using only circles, ovals and triangles first.",
+     "Then join them up and add details.",
+     "Name your animals!"
+    ]
+   },
+   "remember": "Draw animals by starting with simple shapes."
+  },
+  {
+   "id": "art-1-19",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "My favourite place",
+   "goal": "I can draw a place with things near and far.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – observational drawing; draw people, animals, places",
+    "uk": "KS1 Art – use drawing to share ideas and experiences",
+    "us": "NCAS VA:Cr2.1.1 – draw from observation and imagination",
+    "cbse": "Class 1 Art – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Things near you look big; things far away look small."
+    ],
+    [
+     "coco",
+     "Things at the bottom of the page look close; things higher up look far."
+    ],
+    [
+     "buddy",
+     "A palm tree close by is big, the one far away is tiny!"
+    ]
+   ],
+   "scene": "🦜🏝️🌴",
+   "activity": {
+    "type": "sort",
+    "say": "Draw it big (near) or small (far)?",
+    "bins": [
+     {
+      "name": "Near (big, low)",
+      "em": "🔍"
+     },
+     {
+      "name": "Far (small, high)",
+      "em": "🔭"
+     }
+    ],
+    "items": [
+     {
+      "t": "A palm tree right in front of you",
+      "bin": 0,
+      "why": "Near: big."
+     },
+     {
+      "t": "Your friend next to you",
+      "bin": 0,
+      "why": "Near."
+     },
+     {
+      "t": "A flower at your feet",
+      "bin": 0,
+      "why": "Near."
+     },
+     {
+      "t": "Mountains on the horizon",
+      "bin": 1,
+      "why": "Far: small."
+     },
+     {
+      "t": "A boat far out at sea",
+      "bin": 1,
+      "why": "Far."
+     },
+     {
+      "t": "A plane in the sky",
+      "bin": 1,
+      "why": "Far."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Far-away things look…",
+     "choices": [
+      {
+       "t": "smaller",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "bigger",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The horizon is…",
+     "choices": [
+      {
+       "t": "where land meets sky",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of bird",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To make a tree look close, draw it…",
+     "choices": [
+      {
+       "t": "big and low on the page",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "tiny at the top",
+       "why": "That makes it far."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Window view",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Look out of a window.",
+     "Draw near things big and far things small.",
+     "Add the horizon line."
+    ]
+   },
+   "remember": "Near things look big and low; far things look small and high."
+  },
+  {
+   "id": "art-1-20",
+   "unit": "u4",
+   "skill": "drawing",
+   "title": "Draw from your imagination",
+   "goal": "I can draw an imaginary creature and tell its story.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – observational drawing; draw people, animals, places",
+    "uk": "KS1 Art – use drawing to share ideas and experiences",
+    "us": "NCAS VA:Cr2.1.1 – draw from observation and imagination",
+    "cbse": "Class 1 Art – drawing",
+    "ib": "PYP Arts – drawing"
+   },
+   "story": [
+    [
+     "coco",
+     "Artists draw what they see AND what they imagine!"
+    ],
+    [
+     "coco",
+     "What if a camel had wings? What if a fish lived in the desert?"
+    ],
+    [
+     "buddy",
+     "Let's make a \"falcamel\"!"
+    ]
+   ],
+   "scene": "🦜🦄💭",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 parts for your imaginary creature.",
+    "groups": [
+     {
+      "name": "My creature",
+      "em": "💭",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Falcon wings",
+      "group": 0
+     },
+     {
+      "t": "Camel hump",
+      "group": 0
+     },
+     {
+      "t": "Fish tail",
+      "group": 0
+     },
+     {
+      "t": "Parrot feathers",
+      "group": 0
+     },
+     {
+      "t": "Rabbit ears",
+      "group": 0
+     },
+     {
+      "t": "Nothing at all",
+      "group": -1,
+      "why": "Your creature needs some parts!"
+     }
+    ],
+    "explain": "Mix and match!",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Imagination means…",
+     "choices": [
+      {
+       "t": "making up new ideas",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "copying exactly",
+       "why": "That is observation."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is there a wrong imaginary creature?",
+     "choices": [
+      {
+       "t": "No!",
+       "ok": true,
+       "why": "Be as creative as you like."
+      },
+      {
+       "t": "Yes",
+       "why": "Imagination has no wrong answers."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good creature story says…",
+     "choices": [
+      {
+       "t": "where it lives and what it eats",
+       "ok": true,
+       "why": "Fun details!"
+      },
+      {
+       "t": "nothing",
+       "why": "Tell us more!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Creature story",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Crayons"
+    ],
+    "steps": [
+     "Draw your imaginary creature.",
+     "Give it a name.",
+     "Tell your family where it lives and what it eats."
+    ]
+   },
+   "remember": "Artists draw from life and from imagination."
+  },
+  {
+   "id": "art-1-21",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Looking at a painting",
+   "goal": "I can talk about a painting: what I see, think and wonder.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – respond to artworks; Emirati and world artists",
+    "uk": "KS1 Art – learn about a range of artists, describing differences and similarities",
+    "us": "NCAS VA:Re7.1.K – respond to art",
+    "cbse": "Class 1 Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "When we look at art we ask: What do I see? What do I think? What do I wonder?"
+    ],
+    [
+     "buddy",
+     "Let's look at \"The Starry Night\" by Vincent van Gogh. Swirly sky!"
+    ],
+    [
+     "coco",
+     "There are no wrong answers when you share what you notice."
+    ]
+   ],
+   "scene": "🦜🖼️🌌",
+   "activity": {
+    "type": "order",
+    "say": "Put the art-talk steps in order.",
+    "items": [
+     "👀 What do I see?",
+     "🤔 What do I think?",
+     "❓ What do I wonder?"
+    ],
+    "explain": "See, think, wonder."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In \"The Starry Night\", the sky is…",
+     "choices": [
+      {
+       "t": "swirly",
+       "ok": true,
+       "why": "Full of swirls!"
+      },
+      {
+       "t": "flat and empty",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who painted \"The Starry Night\"?",
+     "choices": [
+      {
+       "t": "Vincent van Gogh",
+       "ok": true,
+       "why": "In 1889."
+      },
+      {
+       "t": "Coco the parrot",
+       "why": "Not me!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "When you talk about art, are there wrong answers?",
+     "choices": [
+      {
+       "t": "No, share what you notice",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Yes, lots",
+       "why": "Your ideas matter."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Art talk",
+    "time": "15 min",
+    "materials": [
+     "A picture book or art book"
+    ],
+    "steps": [
+     "Choose a picture.",
+     "Say: I see… I think… I wonder…",
+     "Ask a grown-up to do it too."
+    ]
+   },
+   "remember": "See, think, wonder: how to look at art."
+  },
+  {
+   "id": "art-1-22",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Emirati artists",
+   "goal": "I can name an Emirati artist and describe their art.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – respond to artworks; Emirati and world artists",
+    "uk": "KS1 Art – learn about a range of artists, describing differences and similarities",
+    "us": "NCAS VA:Re7.1.K – respond to art",
+    "cbse": "Class 1 Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "The UAE has many artists!"
+    ],
+    [
+     "coco",
+     "Abdul Qader Al Rais paints beautiful watercolours of old houses and Arabic letters."
+    ],
+    [
+     "coco",
+     "Hassan Sharif made art from everyday objects, like weaving together ropes and spoons."
+    ],
+    [
+     "buddy",
+     "Art can be made from anything!"
+    ]
+   ],
+   "scene": "🦜🎨🇦🇪",
+   "activity": {
+    "type": "match",
+    "say": "Match the artist to their art.",
+    "pairs": [
+     [
+      "Abdul Qader Al Rais",
+      "watercolours and Arabic letters"
+     ],
+     [
+      "Hassan Sharif",
+      "art from everyday objects"
+     ],
+     [
+      "Vincent van Gogh",
+      "swirly skies"
+     ]
+    ],
+    "explain": "Artists have different styles."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Hassan Sharif used…",
+     "choices": [
+      {
+       "t": "everyday objects",
+       "ok": true,
+       "why": "Ropes, spoons, flip-flops!"
+      },
+      {
+       "t": "only gold",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Watercolour paint is mixed with…",
+     "choices": [
+      {
+       "t": "💧 water",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "🥛 milk",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see Emirati art?",
+     "choices": [
+      {
+       "t": "In museums and galleries like those in Sharjah and Abu Dhabi",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Nowhere",
+       "why": "There are many places!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Found-object art",
+    "time": "20 min",
+    "materials": [
+     "Safe objects: lids, string, spoons"
+    ],
+    "steps": [
+     "Collect safe everyday objects.",
+     "Arrange them into a picture or sculpture.",
+     "Give it a title."
+    ]
+   },
+   "remember": "Emirati artists include Abdul Qader Al Rais and Hassan Sharif."
+  },
+  {
+   "id": "art-1-23",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Shapes and colours art",
+   "goal": "I can make art like Kandinsky and Mondrian.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – respond to artworks; Emirati and world artists",
+    "uk": "KS1 Art – learn about a range of artists, describing differences and similarities",
+    "us": "NCAS VA:Re7.1.K – respond to art",
+    "cbse": "Class 1 Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Some artists paint no pictures at all, just shapes and colours! This is abstract art."
+    ],
+    [
+     "coco",
+     "Wassily Kandinsky painted circles in circles. Piet Mondrian painted black lines and red, yellow and blue squares."
+    ],
+    [
+     "buddy",
+     "Squawk! I could do that!"
+    ]
+   ],
+   "scene": "🦜🟥⭕",
+   "activity": {
+    "type": "match",
+    "say": "Match the artist to their style.",
+    "pairs": [
+     [
+      "Kandinsky",
+      "circles in circles"
+     ],
+     [
+      "Mondrian",
+      "black lines and primary squares"
+     ],
+     [
+      "Kusama",
+      "polka dots"
+     ],
+     [
+      "Van Gogh",
+      "swirly brush strokes"
+     ]
+    ],
+    "explain": "Every artist has a style."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Abstract art shows…",
+     "choices": [
+      {
+       "t": "shapes and colours, not real things",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only photos",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Mondrian used…",
+     "choices": [
+      {
+       "t": "red, yellow and blue",
+       "ok": true,
+       "why": "The primary colours!"
+      },
+      {
+       "t": "pink and brown",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Is abstract art \"real\" art?",
+     "choices": [
+      {
+       "t": "Yes!",
+       "ok": true,
+       "why": "Art can be anything that expresses ideas."
+      },
+      {
+       "t": "No",
+       "why": "It is real art."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Circles art",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Crayons or paint",
+     "Cups to trace"
+    ],
+    "steps": [
+     "Trace circles inside circles like Kandinsky.",
+     "Colour each ring differently.",
+     "Make a grid of 6 squares."
+    ]
+   },
+   "remember": "Abstract art uses shapes and colours to make us feel and think."
+  },
+  {
+   "id": "art-1-24",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Art in museums",
+   "goal": "I can explain what museums do and how to behave in one.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – respond to artworks; Emirati and world artists",
+    "uk": "KS1 Art – learn about a range of artists, describing differences and similarities",
+    "us": "NCAS VA:Re7.1.K – respond to art",
+    "cbse": "Class 1 Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "Museums keep precious art and objects safe so everyone can see them."
+    ],
+    [
+     "coco",
+     "The Louvre Abu Dhabi has art from all over the world. Its dome makes a \"rain of light\"!"
+    ],
+    [
+     "buddy",
+     "In a museum we look with our eyes, not our hands!"
+    ]
+   ],
+   "scene": "🦜🏛️✨",
+   "activity": {
+    "type": "sort",
+    "say": "Good museum manners or not?",
+    "bins": [
+     {
+      "name": "Good",
+      "em": "✅"
+     },
+     {
+      "name": "Not good",
+      "em": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "Walk calmly",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "Look with your eyes",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "Talk quietly",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "Touch the paintings",
+      "bin": 1,
+      "why": "Oils on fingers damage art."
+     },
+     {
+      "t": "Run around",
+      "bin": 1,
+      "why": "Could knock something."
+     },
+     {
+      "t": "Shout",
+      "bin": 1,
+      "why": "Others are enjoying the art."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The Louvre Abu Dhabi dome makes…",
+     "choices": [
+      {
+       "t": "a \"rain of light\"",
+       "ok": true,
+       "why": "Light through star patterns."
+      },
+      {
+       "t": "real rain",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why not touch paintings?",
+     "choices": [
+      {
+       "t": "Fingers can damage them",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "They are hot",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A museum guard's job is to…",
+     "choices": [
+      {
+       "t": "keep the art safe",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "paint the art",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Home museum",
+    "time": "30 min",
+    "materials": [
+     "Your drawings",
+     "Labels"
+    ],
+    "steps": [
+     "Choose 5 of your artworks.",
+     "Hang them up with a title label.",
+     "Give your family a tour!"
+    ]
+   },
+   "remember": "Museums keep art safe. Look with your eyes, walk calmly, talk quietly."
+  },
+  {
+   "id": "art-1-25",
+   "unit": "u5",
+   "skill": "artists",
+   "title": "Art from around the world",
+   "goal": "I can describe art from different cultures.",
+   "tags": {
+    "uae": "MoE Visual Arts KG–Grade 1 – respond to artworks; Emirati and world artists",
+    "uk": "KS1 Art – learn about a range of artists, describing differences and similarities",
+    "us": "NCAS VA:Re7.1.K – respond to art",
+    "cbse": "Class 1 Art appreciation",
+    "ib": "PYP Arts – responding"
+   },
+   "story": [
+    [
+     "coco",
+     "People everywhere make art!"
+    ],
+    [
+     "coco",
+     "Aboriginal Australian dot painting, Japanese woodblock prints, African masks, Indian rangoli, Mexican papel picado."
+    ],
+    [
+     "buddy",
+     "And Arabic calligraphy and geometric patterns!"
+    ]
+   ],
+   "scene": "🦜🌍🎨",
+   "activity": {
+    "type": "match",
+    "say": "Match the art to where it comes from.",
+    "pairs": [
+     [
+      "Dot painting",
+      "Aboriginal Australia"
+     ],
+     [
+      "Rangoli",
+      "India"
+     ],
+     [
+      "Woodblock prints",
+      "Japan"
+     ],
+     [
+      "Papel picado (cut paper)",
+      "Mexico"
+     ],
+     [
+      "Calligraphy art",
+      "Arab world"
+     ]
+    ],
+    "explain": "Art from many cultures."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Rangoli is made with…",
+     "choices": [
+      {
+       "t": "coloured powder or rice on the floor",
+       "ok": true,
+       "why": "For Diwali."
+      },
+      {
+       "t": "ice",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Japanese woodblock prints are made by…",
+     "choices": [
+      {
+       "t": "carving wood and printing",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "taking photos",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Learning about art from other cultures helps us…",
+     "choices": [
+      {
+       "t": "understand people",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "forget our own culture",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Culture art",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Choose one art style from another culture.",
+     "Make your own version.",
+     "Tell your family where it comes from."
+    ]
+   },
+   "remember": "People all over the world make art in their own ways."
+  },
+  {
+   "id": "art-1-26",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Collage",
+   "goal": "I can make a collage with cut and torn paper.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design KG–Grade 1 – collage, junk modelling, clay",
+    "uk": "KS1 Art and DT – make products using a range of materials",
+    "us": "NCAS VA:Cr2.1.1 – 3D making",
+    "cbse": "Class 1 Art and craft",
+    "ib": "PYP Arts – making"
+   },
+   "story": [
+    [
+     "coco",
+     "A collage is a picture made by sticking things down: paper, fabric, leaves."
+    ],
+    [
+     "coco",
+     "Henri Matisse made giant collages with cut paper shapes when he was old!"
+    ],
+    [
+     "buddy",
+     "Snip, tear, stick!"
+    ]
+   ],
+   "scene": "🦜✂️📄",
+   "activity": {
+    "type": "order",
+    "say": "Put the collage steps in order.",
+    "items": [
+     "💭 Plan your picture",
+     "✂️ Cut or tear shapes",
+     "🔀 Arrange them",
+     "🧴 Glue them down",
+     "🖼️ Show your collage"
+    ],
+    "explain": "Plan, cut, arrange, glue, show."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A collage is made by…",
+     "choices": [
+      {
+       "t": "sticking things down",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only painting",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Matisse made collages from…",
+     "choices": [
+      {
+       "t": "✂️ cut paper",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "🍝 pasta",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Arrange first, then…",
+     "choices": [
+      {
+       "t": "glue",
+       "ok": true,
+       "why": "So you can change your mind!"
+      },
+      {
+       "t": "throw away",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Magazine collage",
+    "time": "30 min",
+    "materials": [
+     "Old magazines",
+     "Scissors",
+     "Glue",
+     "Paper"
+    ],
+    "steps": [
+     "Cut out colours and shapes from magazines.",
+     "Arrange them into a picture.",
+     "Glue and give it a title."
+    ],
+    "safety": "Ask a grown-up for help with scissors."
+   },
+   "remember": "A collage is made by cutting, arranging and sticking."
+  },
+  {
+   "id": "art-1-27",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Junk modelling",
+   "goal": "I can build a model from recycled materials.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design KG–Grade 1 – collage, junk modelling, clay",
+    "uk": "KS1 Art and DT – make products using a range of materials",
+    "us": "NCAS VA:Cr2.1.1 – 3D making",
+    "cbse": "Class 1 Art and craft",
+    "ib": "PYP Arts – making"
+   },
+   "story": [
+    [
+     "coco",
+     "Boxes, tubes and lids can become robots, rockets and castles!"
+    ],
+    [
+     "buddy",
+     "Reusing junk helps the planet too!"
+    ],
+    [
+     "coco",
+     "Plan it, collect, join with tape or glue, decorate."
+    ]
+   ],
+   "scene": "🦜📦🤖",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 good junk-model materials.",
+    "groups": [
+     {
+      "name": "Junk",
+      "em": "📦",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Cardboard boxes",
+      "group": 0
+     },
+     {
+      "t": "Toilet roll tubes",
+      "group": 0
+     },
+     {
+      "t": "Bottle lids",
+      "group": 0
+     },
+     {
+      "t": "Egg boxes",
+      "group": 0
+     },
+     {
+      "t": "Broken glass",
+      "group": -1,
+      "why": "Not safe!"
+     },
+     {
+      "t": "Food scraps",
+      "group": -1,
+      "why": "Messy and smelly!"
+     }
+    ],
+    "explain": "Clean, safe recycled things.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Junk modelling is good for the planet because…",
+     "choices": [
+      {
+       "t": "it reuses rubbish",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "it makes more rubbish",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To join two boxes you can use…",
+     "choices": [
+      {
+       "t": "tape or glue",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "water",
+       "why": "That won't stick."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Before building, you should…",
+     "choices": [
+      {
+       "t": "plan your idea",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "throw everything together",
+       "why": "Plan first!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rocket build",
+    "time": "30 min",
+    "materials": [
+     "Tubes",
+     "Boxes",
+     "Tape",
+     "Paint"
+    ],
+    "steps": [
+     "Plan a rocket, robot or camel.",
+     "Build it from recycled materials.",
+     "Paint and name it!"
+    ]
+   },
+   "remember": "Junk modelling turns recycled materials into art."
+  },
+  {
+   "id": "art-1-28",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Clay and playdough",
+   "goal": "I can roll, pinch and shape clay.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design KG–Grade 1 – collage, junk modelling, clay",
+    "uk": "KS1 Art and DT – make products using a range of materials",
+    "us": "NCAS VA:Cr2.1.1 – 3D making",
+    "cbse": "Class 1 Art and craft",
+    "ib": "PYP Arts – making"
+   },
+   "story": [
+    [
+     "coco",
+     "Clay can be rolled, squeezed, pinched and shaped."
+    ],
+    [
+     "coco",
+     "Long ago, people in the UAE made pots from clay. Archaeologists still find them!"
+    ],
+    [
+     "buddy",
+     "Let's make a pinch pot!"
+    ]
+   ],
+   "scene": "🦜🏺👐",
+   "activity": {
+    "type": "match",
+    "say": "Match the clay move to what it makes.",
+    "pairs": [
+     [
+      "roll",
+      "snakes and coils"
+     ],
+     [
+      "pinch",
+      "a little pot"
+     ],
+     [
+      "squash flat",
+      "a pancake tile"
+     ],
+     [
+      "roll in your palms",
+      "a ball"
+     ]
+    ],
+    "explain": "Clay skills."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A pinch pot starts as a…",
+     "choices": [
+      {
+       "t": "⚪ ball",
+       "ok": true,
+       "why": "Then push your thumb in."
+      },
+      {
+       "t": "🔺 triangle",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Clay pots were made long ago to…",
+     "choices": [
+      {
+       "t": "store food and water",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "play video games",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To make clay hard you can…",
+     "choices": [
+      {
+       "t": "let it dry or fire it in a kiln",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "put it in water",
+       "why": "That makes it softer."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pinch pot",
+    "time": "20 min",
+    "materials": [
+     "Clay or playdough"
+    ],
+    "steps": [
+     "Roll a ball.",
+     "Push your thumb in and pinch the sides around.",
+     "Make it into a pot or a little bowl for treasures."
+    ]
+   },
+   "remember": "Clay can be rolled, pinched and shaped. People have made pots for thousands of years."
+  },
+  {
+   "id": "art-1-29",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Printing",
+   "goal": "I can print patterns using everyday objects.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design KG–Grade 1 – collage, junk modelling, clay",
+    "uk": "KS1 Art and DT – make products using a range of materials",
+    "us": "NCAS VA:Cr2.1.1 – 3D making",
+    "cbse": "Class 1 Art and craft",
+    "ib": "PYP Arts – making"
+   },
+   "story": [
+    [
+     "coco",
+     "Printing means pressing something with paint onto paper to copy its shape."
+    ],
+    [
+     "coco",
+     "You can print with sponges, leaves, potatoes, bottle tops and fingers!"
+    ],
+    [
+     "buddy",
+     "Print, print, print… a pattern appears!"
+    ]
+   ],
+   "scene": "🦜🖐️🎨",
+   "activity": {
+    "type": "order",
+    "say": "Put the printing steps in order.",
+    "items": [
+     "🎨 Put paint on a plate",
+     "🍋 Dip the object in paint",
+     "📄 Press onto paper",
+     "⬆️ Lift it carefully",
+     "🔁 Repeat to make a pattern"
+    ],
+    "explain": "Dip, press, lift, repeat."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Printing lets you…",
+     "choices": [
+      {
+       "t": "repeat the same shape many times",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only make one shape",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which makes a good print?",
+     "choices": [
+      {
+       "t": "🍃 a leaf with veins",
+       "ok": true,
+       "why": "Lovely texture."
+      },
+      {
+       "t": "💧 water",
+       "why": "No paint shape!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To make a pattern with prints you…",
+     "choices": [
+      {
+       "t": "repeat them",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "print once",
+       "why": "Repeat!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Leaf prints",
+    "time": "20 min",
+    "materials": [
+     "Leaves",
+     "Paint",
+     "Paper"
+    ],
+    "steps": [
+     "Paint the bumpy side of a leaf.",
+     "Press it onto paper.",
+     "Make a repeating pattern of leaves."
+    ]
+   },
+   "remember": "Printing copies shapes again and again."
+  },
+  {
+   "id": "art-1-30",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Design a toy",
+   "goal": "I can design and make a simple toy for a friend.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design KG–Grade 1 – collage, junk modelling, clay",
+    "uk": "KS1 Art and DT – make products using a range of materials",
+    "us": "NCAS VA:Cr2.1.1 – 3D making",
+    "cbse": "Class 1 Art and craft",
+    "ib": "PYP Arts – making"
+   },
+   "story": [
+    [
+     "coco",
+     "Designers make things for people. First they ask: who is it for? What do they like?"
+    ],
+    [
+     "coco",
+     "Then they draw ideas, make it, test it and improve it."
+    ],
+    [
+     "buddy",
+     "Let's design a toy for a friend!"
+    ]
+   ],
+   "scene": "🦜🧸📝",
+   "activity": {
+    "type": "order",
+    "say": "Put the design steps in order.",
+    "items": [
+     "🙋 Ask who it is for",
+     "💭 Draw ideas",
+     "🛠️ Make it",
+     "🧪 Test it",
+     "✨ Make it better"
+    ],
+    "explain": "Ask, imagine, make, test, improve."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The first step in design is…",
+     "choices": [
+      {
+       "t": "asking who it is for",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "buying things",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If your toy breaks when tested, you…",
+     "choices": [
+      {
+       "t": "improve it",
+       "ok": true,
+       "why": "That's what designers do!"
+      },
+      {
+       "t": "give up",
+       "why": "Never!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A designer thinks about…",
+     "choices": [
+      {
+       "t": "what people need and like",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only themselves",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Toy for a friend",
+    "time": "45 min",
+    "materials": [
+     "Craft materials",
+     "A friend or sibling"
+    ],
+    "steps": [
+     "Ask a friend what they like.",
+     "Draw 2 toy ideas and choose one.",
+     "Make it, let them test it, and improve it!"
+    ]
+   },
+   "remember": "Designers ask, imagine, make, test and improve."
+  }
+ ]
+}

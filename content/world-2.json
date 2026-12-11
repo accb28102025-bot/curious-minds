@@ -1,0 +1,3696 @@
+{
+ "module": "world",
+ "band": 2,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Maps and the land of the UAE",
+   "skill": "geography"
+  },
+  {
+   "id": "u2",
+   "title": "Life long ago",
+   "skill": "history"
+  },
+  {
+   "id": "u3",
+   "title": "Traditions we keep",
+   "skill": "heritage"
+  },
+  {
+   "id": "u4",
+   "title": "Rules, rights and community",
+   "skill": "civic"
+  },
+  {
+   "id": "u5",
+   "title": "Moral Education: strong character",
+   "skill": "values"
+  },
+  {
+   "id": "u6",
+   "title": "Countries and cultures",
+   "skill": "cultures"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "world-2-01",
+   "unit": "u1",
+   "skill": "geography",
+   "title": "Bird's-eye view",
+   "goal": "I can read a simple map and its key.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – maps, symbols, compass directions, landforms of the UAE (desert, Hajar mountains, coast, oasis)",
+    "uk": "KS1/Y3 Geography – simple maps, compass directions, physical and human features",
+    "us": "C3 D2.Geo.1–3.K-2/3-5 – maps and places",
+    "cbse": "EVS Class 2–3 – maps and directions",
+    "ib": "PYP Where we are in place and time – maps"
+   },
+   "story": [
+    [
+     "saqr",
+     "From the sky I see the world like a map: from above!"
+    ],
+    [
+     "saqr",
+     "A map uses symbols, little pictures, to show things. A key tells you what each symbol means."
+    ],
+    [
+     "buddy",
+     "🌳 for a park, 🕌 for a mosque, 🏫 for a school!"
+    ]
+   ],
+   "scene": "🦅🗺️🔑",
+   "activity": {
+    "type": "match",
+    "say": "Match each map symbol to its meaning.",
+    "pairs": [
+     [
+      "🌳",
+      "park"
+     ],
+     [
+      "🕌",
+      "mosque"
+     ],
+     [
+      "🏫",
+      "school"
+     ],
+     [
+      "🏥",
+      "hospital"
+     ],
+     [
+      "〰️ blue line",
+      "river or creek"
+     ],
+     [
+      "⛽",
+      "petrol station"
+     ]
+    ],
+    "explain": "Symbols make maps quick to read."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is a map key for?",
+     "choices": [
+      {
+       "t": "Explaining the symbols",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Unlocking the door",
+       "why": "Ha! A map key unlocks the meaning."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A map shows places from…",
+     "choices": [
+      {
+       "t": "above, like a bird's-eye view",
+       "ok": true,
+       "why": "Like me!"
+      },
+      {
+       "t": "underneath",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Blue on a map usually means…",
+     "choices": [
+      {
+       "t": "water",
+       "ok": true,
+       "why": "Sea, rivers, lakes."
+      },
+      {
+       "t": "sky",
+       "why": "Maps show the ground."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Map my room",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Draw your bedroom from above.",
+     "Use symbols for bed, desk and door.",
+     "Add a key."
+    ]
+   },
+   "remember": "Maps show places from above. A key explains the symbols."
+  },
+  {
+   "id": "world-2-02",
+   "unit": "u1",
+   "skill": "geography",
+   "title": "North, south, east, west",
+   "goal": "I can use a compass to give directions.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – maps, symbols, compass directions, landforms of the UAE (desert, Hajar mountains, coast, oasis)",
+    "uk": "KS1/Y3 Geography – simple maps, compass directions, physical and human features",
+    "us": "C3 D2.Geo.1–3.K-2/3-5 – maps and places",
+    "cbse": "EVS Class 2–3 – maps and directions",
+    "ib": "PYP Where we are in place and time – maps"
+   },
+   "story": [
+    [
+     "saqr",
+     "A compass shows four directions: north, east, south, west."
+    ],
+    [
+     "saqr",
+     "A trick: \"Never Eat Soggy Waffles\", going clockwise from the top."
+    ],
+    [
+     "buddy",
+     "The sun rises in the east and sets in the west!"
+    ],
+    [
+     "saqr",
+     "Mosques face the qibla, towards Makkah, which from the UAE is to the west."
+    ]
+   ],
+   "scene": "🦅🧭☀️",
+   "activity": {
+    "type": "order",
+    "say": "Put the directions in order, going clockwise from north.",
+    "items": [
+     "North",
+     "East",
+     "South",
+     "West"
+    ],
+    "explain": "Never Eat Soggy Waffles."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where does the sun rise?",
+     "choices": [
+      {
+       "t": "🌅 East",
+       "ok": true,
+       "why": "Every morning."
+      },
+      {
+       "t": "🌇 West",
+       "why": "It sets in the west."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "From Dubai, Abu Dhabi is to the…",
+     "choices": [
+      {
+       "t": "south-west",
+       "ok": true,
+       "why": "Along the coast."
+      },
+      {
+       "t": "north",
+       "why": "Sharjah and Ajman are north-east of Dubai."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Turn around from facing north. Now you face…",
+     "choices": [
+      {
+       "t": "south",
+       "ok": true,
+       "why": "Opposite of north."
+      },
+      {
+       "t": "east",
+       "why": "That is a quarter turn."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sun compass",
+    "time": "10 min (two times)",
+    "materials": [
+     "A window or garden"
+    ],
+    "steps": [
+     "In the morning, find where the sun is: that is roughly east.",
+     "In the evening, see where it sets: west.",
+     "Label your windows N, E, S, W."
+    ]
+   },
+   "remember": "North, east, south, west. The sun rises in the east."
+  },
+  {
+   "id": "world-2-03",
+   "unit": "u1",
+   "skill": "geography",
+   "title": "Deserts, mountains and coasts",
+   "goal": "I can name the landforms of the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – maps, symbols, compass directions, landforms of the UAE (desert, Hajar mountains, coast, oasis)",
+    "uk": "KS1/Y3 Geography – simple maps, compass directions, physical and human features",
+    "us": "C3 D2.Geo.1–3.K-2/3-5 – maps and places",
+    "cbse": "EVS Class 2–3 – maps and directions",
+    "ib": "PYP Where we are in place and time – maps"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE has more than just desert!"
+    ],
+    [
+     "saqr",
+     "Sand dunes in the Empty Quarter (Rub' al Khali), the Hajar Mountains in the east, long coasts on two seas, and green oases."
+    ],
+    [
+     "buddy",
+     "Two seas?"
+    ],
+    [
+     "saqr",
+     "Yes! The Arabian Gulf in the west and the Gulf of Oman by Fujairah."
+    ]
+   ],
+   "scene": "🦅🏜️⛰️",
+   "activity": {
+    "type": "match",
+    "say": "Match each landform to a UAE place.",
+    "pairs": [
+     [
+      "🏜️ sand dunes",
+      "Liwa and the Empty Quarter"
+     ],
+     [
+      "⛰️ mountains",
+      "Hajar Mountains (Ras Al Khaimah, Fujairah)"
+     ],
+     [
+      "🌴 oasis",
+      "Al Ain"
+     ],
+     [
+      "🏖️ east coast",
+      "Fujairah, on the Gulf of Oman"
+     ],
+     [
+      "🌿 mangroves",
+      "Abu Dhabi and Umm Al Quwain"
+     ]
+    ],
+    "explain": "The UAE has many landforms."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The highest mountains in the UAE are the…",
+     "choices": [
+      {
+       "t": "Hajar Mountains",
+       "ok": true,
+       "why": "With Jebel Jais."
+      },
+      {
+       "t": "Alps",
+       "why": "The Alps are in Europe."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which emirate is on the Gulf of Oman?",
+     "choices": [
+      {
+       "t": "Fujairah",
+       "ok": true,
+       "why": "On the east coast."
+      },
+      {
+       "t": "Abu Dhabi",
+       "why": "Abu Dhabi is on the Arabian Gulf."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An oasis has water because…",
+     "choices": [
+      {
+       "t": "water comes up from under the ground",
+       "ok": true,
+       "why": "Springs and wells."
+      },
+      {
+       "t": "it rains every day",
+       "why": "It rarely rains."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Landform model",
+    "time": "30 min",
+    "materials": [
+     "A tray",
+     "Sand or playdough",
+     "Water"
+    ],
+    "steps": [
+     "Build a desert, a mountain and a coast in a tray.",
+     "Add a little water for the sea and an oasis.",
+     "Label each part."
+    ]
+   },
+   "remember": "The UAE has dunes, mountains, coasts, mangroves and oases."
+  },
+  {
+   "id": "world-2-04",
+   "unit": "u1",
+   "skill": "geography",
+   "title": "Weather and seasons in the UAE",
+   "goal": "I can describe the UAE's hot summers and mild winters.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – maps, symbols, compass directions, landforms of the UAE (desert, Hajar mountains, coast, oasis)",
+    "uk": "KS1/Y3 Geography – simple maps, compass directions, physical and human features",
+    "us": "C3 D2.Geo.1–3.K-2/3-5 – maps and places",
+    "cbse": "EVS Class 2–3 – maps and directions",
+    "ib": "PYP Where we are in place and time – maps"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE has a hot desert climate."
+    ],
+    [
+     "saqr",
+     "Summer (June to September) can be over 45°C! Winter (December to February) is warm and lovely."
+    ],
+    [
+     "buddy",
+     "That's why we go camping in winter!"
+    ],
+    [
+     "saqr",
+     "Rain is rare, but sometimes there are big storms and wadis flow."
+    ]
+   ],
+   "scene": "🦅🌡️🏕️",
+   "activity": {
+    "type": "sort",
+    "say": "Summer or winter in the UAE?",
+    "bins": [
+     {
+      "name": "Summer ☀️",
+      "em": "☀️"
+     },
+     {
+      "name": "Winter 🌤️",
+      "em": "🌤️"
+     }
+    ],
+    "items": [
+     {
+      "t": "45°C afternoons",
+      "bin": 0,
+      "why": "Summer heat!"
+     },
+     {
+      "t": "Staying indoors at midday",
+      "bin": 0,
+      "why": "Too hot outside."
+     },
+     {
+      "t": "Swimming pools are warm",
+      "bin": 0,
+      "why": "Summer."
+     },
+     {
+      "t": "Desert camping",
+      "bin": 1,
+      "why": "Winter is perfect."
+     },
+     {
+      "t": "Cool evenings needing a jacket",
+      "bin": 1,
+      "why": "Winter nights."
+     },
+     {
+      "t": "Outdoor festivals",
+      "bin": 1,
+      "why": "Winter is festival season."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The UAE climate is…",
+     "choices": [
+      {
+       "t": "hot desert",
+       "ok": true,
+       "why": "Hot and dry."
+      },
+      {
+       "t": "cold and snowy",
+       "why": "No snow (except rarely on Jebel Jais!)."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "When is the best season for camping?",
+     "choices": [
+      {
+       "t": "Winter",
+       "ok": true,
+       "why": "Cool and pleasant."
+      },
+      {
+       "t": "Summer",
+       "why": "Much too hot."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A wadi is…",
+     "choices": [
+      {
+       "t": "a valley that fills with water after rain",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of camel",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Weather diary",
+    "time": "1 week",
+    "materials": [
+     "A notebook",
+     "A thermometer or weather app"
+    ],
+    "steps": [
+     "Record the temperature each day.",
+     "Draw the weather.",
+     "Compare with a country your family comes from."
+    ]
+   },
+   "remember": "The UAE has hot summers, warm winters and rare rain."
+  },
+  {
+   "id": "world-2-05",
+   "unit": "u1",
+   "skill": "geography",
+   "title": "Cities and countryside",
+   "goal": "I can compare city life and life in a village or the desert.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – maps, symbols, compass directions, landforms of the UAE (desert, Hajar mountains, coast, oasis)",
+    "uk": "KS1/Y3 Geography – simple maps, compass directions, physical and human features",
+    "us": "C3 D2.Geo.1–3.K-2/3-5 – maps and places",
+    "cbse": "EVS Class 2–3 – maps and directions",
+    "ib": "PYP Where we are in place and time – maps"
+   },
+   "story": [
+    [
+     "saqr",
+     "Most people in the UAE live in cities like Dubai, Abu Dhabi and Sharjah."
+    ],
+    [
+     "saqr",
+     "Some live in smaller towns, farms in oases, or mountain villages."
+    ],
+    [
+     "buddy",
+     "Cities have tall buildings and metros. The countryside has farms and space!"
+    ]
+   ],
+   "scene": "🦅🏙️🌾",
+   "activity": {
+    "type": "sort",
+    "say": "City or countryside?",
+    "bins": [
+     {
+      "name": "City 🏙️",
+      "em": "🏙️"
+     },
+     {
+      "name": "Countryside 🌾",
+      "em": "🌾"
+     }
+    ],
+    "items": [
+     {
+      "t": "Metro trains",
+      "bin": 0,
+      "why": "Dubai Metro!"
+     },
+     {
+      "t": "Skyscrapers",
+      "bin": 0,
+      "why": "Tall buildings."
+     },
+     {
+      "t": "Big shopping malls",
+      "bin": 0,
+      "why": "City life."
+     },
+     {
+      "t": "Date farms",
+      "bin": 1,
+      "why": "Oasis farms."
+     },
+     {
+      "t": "Goats and camels",
+      "bin": 1,
+      "why": "Countryside."
+     },
+     {
+      "t": "Quiet starry nights",
+      "bin": 1,
+      "why": "Less light pollution."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a city in the UAE?",
+     "choices": [
+      {
+       "t": "Sharjah",
+       "ok": true,
+       "why": "A big city."
+      },
+      {
+       "t": "Liwa",
+       "why": "Liwa is a desert oasis area."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "One good thing about cities:",
+     "choices": [
+      {
+       "t": "Lots of shops and services close by",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Lots of empty space",
+       "why": "That is the countryside."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "One good thing about the countryside:",
+     "choices": [
+      {
+       "t": "Fresh air and quiet",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Traffic jams",
+       "why": "That is not a good thing!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Compare chart",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Draw a line down the middle.",
+     "Write city on one side, countryside on the other.",
+     "Add 3 good things for each."
+    ]
+   },
+   "remember": "Cities are busy and full of services; the countryside has space and farms."
+  },
+  {
+   "id": "world-2-06",
+   "unit": "u2",
+   "skill": "history",
+   "title": "Before oil",
+   "goal": "I can describe how people lived in the UAE before oil.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – life before the union: pearling, falaj, barasti houses, trade, Bedouin life",
+    "uk": "KS1/KS2 History – changes within living memory and beyond; local history",
+    "us": "C3 D2.His.2.K-2 – compare life in the past and today",
+    "cbse": "EVS Class 3 – past and present",
+    "ib": "PYP Where we are in place and time – history"
+   },
+   "story": [
+    [
+     "saqr",
+     "Not long ago, about 70 years, life in the UAE was very different."
+    ],
+    [
+     "saqr",
+     "No electricity, no air-conditioning, no cars. People fished, dived for pearls, farmed dates and raised camels."
+    ],
+    [
+     "buddy",
+     "How did they keep cool?"
+    ],
+    [
+     "saqr",
+     "With barasti houses and wind towers (barjeel)!"
+    ]
+   ],
+   "scene": "🦅🏚️🐪",
+   "activity": {
+    "type": "sort",
+    "say": "Long ago or today?",
+    "bins": [
+     {
+      "name": "Long ago",
+      "em": "⏳"
+     },
+     {
+      "name": "Today",
+      "em": "📱"
+     }
+    ],
+    "items": [
+     {
+      "t": "Barasti palm-leaf houses",
+      "bin": 0,
+      "why": "Long ago."
+     },
+     {
+      "t": "Travel by camel",
+      "bin": 0,
+      "why": "Long ago."
+     },
+     {
+      "t": "Wind towers for cooling",
+      "bin": 0,
+      "why": "Long ago (some still stand!)."
+     },
+     {
+      "t": "Air-conditioning",
+      "bin": 1,
+      "why": "Today."
+     },
+     {
+      "t": "Metro trains",
+      "bin": 1,
+      "why": "Today."
+     },
+     {
+      "t": "Tablets and phones",
+      "bin": 1,
+      "why": "Today."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How did people cool houses before electricity?",
+     "choices": [
+      {
+       "t": "Wind towers (barjeel)",
+       "ok": true,
+       "why": "They catch the breeze."
+      },
+      {
+       "t": "Air-conditioners",
+       "why": "There was no electricity."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What did people do for work before oil?",
+     "choices": [
+      {
+       "t": "Pearl diving, fishing, farming",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Building skyscrapers",
+       "why": "That came later."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see an old wind-tower neighbourhood?",
+     "choices": [
+      {
+       "t": "Al Fahidi (Al Bastakiya) in Dubai",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "On the Moon",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Then and now",
+    "time": "20 min",
+    "materials": [
+     "An older relative or neighbour"
+    ],
+    "steps": [
+     "Ask: what was different when you were young?",
+     "Write or draw 3 differences.",
+     "Which would you miss most today?"
+    ]
+   },
+   "remember": "Before oil, people lived from pearls, fish, dates and camels, and cooled homes with wind towers."
+  },
+  {
+   "id": "world-2-07",
+   "unit": "u2",
+   "skill": "history",
+   "title": "Pearl diving",
+   "goal": "I can explain the life of a pearl diver.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – life before the union: pearling, falaj, barasti houses, trade, Bedouin life",
+    "uk": "KS1/KS2 History – changes within living memory and beyond; local history",
+    "us": "C3 D2.His.2.K-2 – compare life in the past and today",
+    "cbse": "EVS Class 3 – past and present",
+    "ib": "PYP Where we are in place and time – history"
+   },
+   "story": [
+    [
+     "saqr",
+     "Pearl diving was hard work. Boats sailed for months in summer."
+    ],
+    [
+     "saqr",
+     "The diver (ghais) wore a nose clip and held his breath. The puller (saib) pulled him up with a rope."
+    ],
+    [
+     "buddy",
+     "And a singer (naham) sang songs to keep the crew going!"
+    ],
+    [
+     "saqr",
+     "In the 1930s, cultured pearls from Japan made natural pearls less valuable, and pearling slowly ended."
+    ]
+   ],
+   "scene": "🦅🦪🤿",
+   "activity": {
+    "type": "match",
+    "say": "Match each person on the pearling boat to their job.",
+    "pairs": [
+     [
+      "ghais (diver)",
+      "dives for oysters"
+     ],
+     [
+      "saib (puller)",
+      "pulls the diver up"
+     ],
+     [
+      "naham (singer)",
+      "sings to keep spirits up"
+     ],
+     [
+      "nokhada (captain)",
+      "leads the boat"
+     ]
+    ],
+    "explain": "A pearling boat was a team."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What did divers use to stop water going up their nose?",
+     "choices": [
+      {
+       "t": "A nose clip (fattam)",
+       "ok": true,
+       "why": "Made from turtle shell or bone."
+      },
+      {
+       "t": "A snorkel",
+       "why": "No snorkels then."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why did pearling end?",
+     "choices": [
+      {
+       "t": "Cultured pearls and then oil",
+       "ok": true,
+       "why": "Big changes."
+      },
+      {
+       "t": "The sea dried up",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How long did a pearling season last?",
+     "choices": [
+      {
+       "t": "About four months in summer",
+       "ok": true,
+       "why": "Long and hard."
+      },
+      {
+       "t": "One day",
+       "why": "Much longer."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Breath test",
+    "time": "10 min",
+    "materials": [
+     "A timer"
+    ],
+    "steps": [
+     "Time how long you can hold your breath (stop if uncomfortable!).",
+     "Divers held their breath for over a minute.",
+     "Draw a pearling boat."
+    ],
+    "safety": "Never practise holding your breath in water. Do this on dry land only."
+   },
+   "remember": "Pearl divers worked as a team: diver, puller, singer and captain."
+  },
+  {
+   "id": "world-2-08",
+   "unit": "u2",
+   "skill": "history",
+   "title": "The falaj: water in the desert",
+   "goal": "I can explain how the falaj brought water to farms.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – life before the union: pearling, falaj, barasti houses, trade, Bedouin life",
+    "uk": "KS1/KS2 History – changes within living memory and beyond; local history",
+    "us": "C3 D2.His.2.K-2 – compare life in the past and today",
+    "cbse": "EVS Class 3 – past and present",
+    "ib": "PYP Where we are in place and time – history"
+   },
+   "story": [
+    [
+     "saqr",
+     "How do you grow dates in the desert? With a falaj!"
+    ],
+    [
+     "saqr",
+     "A falaj is a channel that carries water from mountains or underground to farms, using gravity."
+    ],
+    [
+     "buddy",
+     "Some are thousands of years old!"
+    ],
+    [
+     "saqr",
+     "The falaj system in Al Ain is a UNESCO World Heritage Site."
+    ]
+   ],
+   "scene": "🦅💧🌴",
+   "activity": {
+    "type": "order",
+    "say": "Put the falaj in order, from start to end.",
+    "items": [
+     "⛰️ Water underground near the mountains",
+     "🕳️ Tunnel carries water downhill",
+     "〰️ Open channel in the village",
+     "🌴 Water flows to the date farms"
+    ],
+    "explain": "Gravity moves the water downhill."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What moves the water in a falaj?",
+     "choices": [
+      {
+       "t": "Gravity, flowing downhill",
+       "ok": true,
+       "why": "No pumps needed."
+      },
+      {
+       "t": "Electric pumps",
+       "why": "They were made long before electricity."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see a falaj today?",
+     "choices": [
+      {
+       "t": "Al Ain",
+       "ok": true,
+       "why": "Al Ain Oasis."
+      },
+      {
+       "t": "In a shopping mall",
+       "why": "Maybe as decoration!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Water was shared fairly by…",
+     "choices": [
+      {
+       "t": "giving each farm a turn by time",
+       "ok": true,
+       "why": "A careful schedule."
+      },
+      {
+       "t": "whoever was fastest",
+       "why": "No, it was fair."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mini falaj",
+    "time": "20 min",
+    "materials": [
+     "Foil or a plastic channel",
+     "Water",
+     "Books to make a slope"
+    ],
+    "steps": [
+     "Make a sloped channel.",
+     "Pour water at the top.",
+     "Watch gravity carry it down to your \"farm\"."
+    ],
+    "safety": "Do this outside or in a tray."
+   },
+   "remember": "A falaj uses gravity to carry water to farms. Al Ain's falaj is UNESCO heritage."
+  },
+  {
+   "id": "world-2-09",
+   "unit": "u2",
+   "skill": "history",
+   "title": "The Bedouin",
+   "goal": "I can describe the life of the Bedouin in the desert.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – life before the union: pearling, falaj, barasti houses, trade, Bedouin life",
+    "uk": "KS1/KS2 History – changes within living memory and beyond; local history",
+    "us": "C3 D2.His.2.K-2 – compare life in the past and today",
+    "cbse": "EVS Class 3 – past and present",
+    "ib": "PYP Where we are in place and time – history"
+   },
+   "story": [
+    [
+     "saqr",
+     "The Bedouin moved around the desert with their camels, goats and tents."
+    ],
+    [
+     "saqr",
+     "In winter they moved to find grass for animals; in summer they camped near oases."
+    ],
+    [
+     "buddy",
+     "They knew how to find the way by the stars!"
+    ],
+    [
+     "saqr",
+     "They were famous for hospitality: every visitor was welcome."
+    ]
+   ],
+   "scene": "🦅⛺🌟",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things in a Bedouin camp.",
+    "groups": [
+     {
+      "name": "Bedouin camp",
+      "em": "⛺",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Tent woven from goat hair",
+      "group": 0
+     },
+     {
+      "t": "Camels",
+      "group": 0
+     },
+     {
+      "t": "Coffee pot (dallah)",
+      "group": 0
+     },
+     {
+      "t": "Television",
+      "group": -1,
+      "why": "No electricity in the desert long ago."
+     },
+     {
+      "t": "Refrigerator",
+      "group": -1,
+      "why": "No."
+     }
+    ],
+    "explain": "Tents, animals and coffee.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why did the Bedouin move?",
+     "choices": [
+      {
+       "t": "To find grass and water for animals",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "For holidays",
+       "why": "They moved to survive."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How did they find the way at night?",
+     "choices": [
+      {
+       "t": "⭐ By the stars",
+       "ok": true,
+       "why": "Great navigators."
+      },
+      {
+       "t": "📱 By phone",
+       "why": "No phones then."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A dallah is…",
+     "choices": [
+      {
+       "t": "a coffee pot",
+       "ok": true,
+       "why": "A symbol of hospitality."
+      },
+      {
+       "t": "a tent",
+       "why": "Tent is bayt al-sha'ar."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Star gazing",
+    "time": "20 min (evening)",
+    "materials": [
+     "A dark place",
+     "A grown-up"
+    ],
+    "steps": [
+     "Look at the night sky.",
+     "Find the brightest star.",
+     "Find a star pattern and give it your own name."
+    ]
+   },
+   "remember": "The Bedouin moved with their animals, read the stars and welcomed every guest."
+  },
+  {
+   "id": "world-2-10",
+   "unit": "u2",
+   "skill": "history",
+   "title": "Time detectives",
+   "goal": "I can put events in UAE history in order on a timeline.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 2–3 – life before the union: pearling, falaj, barasti houses, trade, Bedouin life",
+    "uk": "KS1/KS2 History – changes within living memory and beyond; local history",
+    "us": "C3 D2.His.2.K-2 – compare life in the past and today",
+    "cbse": "EVS Class 3 – past and present",
+    "ib": "PYP Where we are in place and time – history"
+   },
+   "story": [
+    [
+     "saqr",
+     "A timeline shows events in order."
+    ],
+    [
+     "saqr",
+     "Let's put UAE events in order, from long ago to now!"
+    ],
+    [
+     "buddy",
+     "Like a story of our country!"
+    ]
+   ],
+   "scene": "🦅📅⏳",
+   "activity": {
+    "type": "order",
+    "say": "Put these events in order, oldest first.",
+    "items": [
+     "🪨 Stone tools at Jebel Faya (very long ago)",
+     "🦪 Pearl diving in the Gulf",
+     "🛢️ Oil found in Abu Dhabi (1958)",
+     "🇦🇪 UAE formed (1971)",
+     "🚀 Hope Probe reaches Mars (2021)"
+    ],
+    "explain": "From the Stone Age to space!"
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which came first?",
+     "choices": [
+      {
+       "t": "Pearl diving",
+       "ok": true,
+       "why": "Pearling is very old."
+      },
+      {
+       "t": "The Hope Probe",
+       "why": "That was in 2021."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "In which year was the UAE formed?",
+     "answer": 1971,
+     "explain": "2 December 1971."
+    },
+    {
+     "type": "choice",
+     "q": "A timeline shows events…",
+     "choices": [
+      {
+       "t": "in time order",
+       "ok": true,
+       "why": "Oldest to newest."
+      },
+      {
+       "t": "in colour order",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "My life timeline",
+    "time": "20 min",
+    "materials": [
+     "Paper strip",
+     "Photos (optional)"
+    ],
+    "steps": [
+     "Draw a long line.",
+     "Mark: born, first steps, first school day, today.",
+     "Add one thing you hope for in the future."
+    ]
+   },
+   "remember": "A timeline shows events in order. The UAE was formed in 1971."
+  },
+  {
+   "id": "world-2-11",
+   "unit": "u3",
+   "skill": "heritage",
+   "title": "Al Ayyala: the stick dance",
+   "goal": "I can describe Al Ayyala, a traditional performance.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – intangible heritage: Al Ayyala, Al Sadu, Al Talli, Arabic coffee, majlis, falconry (UNESCO-listed)",
+    "uk": "KS1/KS2 History and RE – traditions and celebrations",
+    "us": "NCSS Culture – traditions and practices",
+    "cbse": "EVS – festivals and traditions",
+    "ib": "PYP How we express ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Al Ayyala is a performance with two rows of men holding thin bamboo sticks, moving to drums and poetry."
+    ],
+    [
+     "saqr",
+     "It shows unity and courage. It is on UNESCO's list of world heritage."
+    ],
+    [
+     "buddy",
+     "I saw it on National Day!"
+    ]
+   ],
+   "scene": "🦅🥁🎋",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things in Al Ayyala.",
+    "groups": [
+     {
+      "name": "Al Ayyala",
+      "em": "🥁",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Two rows of performers",
+      "group": 0
+     },
+     {
+      "t": "Thin bamboo sticks",
+      "group": 0
+     },
+     {
+      "t": "Drums and poetry",
+      "group": 0
+     },
+     {
+      "t": "Ice skates",
+      "group": -1,
+      "why": "No ice!"
+     },
+     {
+      "t": "Electric guitars",
+      "group": -1,
+      "why": "It uses traditional drums."
+     }
+    ],
+    "explain": "Rows, sticks, drums and poetry.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Al Ayyala shows…",
+     "choices": [
+      {
+       "t": "unity and courage",
+       "ok": true,
+       "why": "Moving together as one."
+      },
+      {
+       "t": "cooking skills",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where can you see Al Ayyala?",
+     "choices": [
+      {
+       "t": "At celebrations like National Day and weddings",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Only on the Moon",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "UNESCO lists Al Ayyala as…",
+     "choices": [
+      {
+       "t": "world cultural heritage",
+       "ok": true,
+       "why": "Precious to protect."
+      },
+      {
+       "t": "a sport",
+       "why": "It is a performance."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rhythm rows",
+    "time": "10 min",
+    "materials": [
+     "Family",
+     "Rolled newspapers as sticks"
+    ],
+    "steps": [
+     "Stand in two rows facing each other.",
+     "Clap or tap a slow drumbeat.",
+     "Move your \"sticks\" together in time."
+    ]
+   },
+   "remember": "Al Ayyala is a stick performance showing unity, listed by UNESCO."
+  },
+  {
+   "id": "world-2-12",
+   "unit": "u3",
+   "skill": "heritage",
+   "title": "Arabic coffee and the majlis",
+   "goal": "I can explain the customs of Arabic coffee and the majlis.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – intangible heritage: Al Ayyala, Al Sadu, Al Talli, Arabic coffee, majlis, falconry (UNESCO-listed)",
+    "uk": "KS1/KS2 History and RE – traditions and celebrations",
+    "us": "NCSS Culture – traditions and practices",
+    "cbse": "EVS – festivals and traditions",
+    "ib": "PYP How we express ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "In the majlis people sit, talk, solve problems and share news."
+    ],
+    [
+     "saqr",
+     "Arabic coffee (gahwa) is poured from a dallah into small cups, served with the right hand."
+    ],
+    [
+     "buddy",
+     "Shake the cup when you've had enough!"
+    ],
+    [
+     "saqr",
+     "Both the majlis and Arabic coffee are on UNESCO's heritage list."
+    ]
+   ],
+   "scene": "🦅☕🛋️",
+   "activity": {
+    "type": "order",
+    "say": "Put the coffee custom in order.",
+    "items": [
+     "Host pours a little coffee into a small cup",
+     "Host gives it with the right hand",
+     "Guest drinks it",
+     "Guest shakes the cup to say \"enough, thank you\""
+    ],
+    "explain": "The famous coffee custom."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A majlis is used for…",
+     "choices": [
+      {
+       "t": "meeting, talking and welcoming guests",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only sleeping",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Arabic coffee is often flavoured with…",
+     "choices": [
+      {
+       "t": "cardamom",
+       "ok": true,
+       "why": "And sometimes saffron."
+      },
+      {
+       "t": "chocolate",
+       "why": "Not traditionally."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To say you don't want more coffee…",
+     "choices": [
+      {
+       "t": "gently shake the cup",
+       "ok": true,
+       "why": "The custom!"
+      },
+      {
+       "t": "pour it on the floor",
+       "why": "Definitely not!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family majlis",
+    "time": "20 min",
+    "materials": [
+     "Cushions"
+    ],
+    "steps": [
+     "Set up a majlis with cushions.",
+     "Invite family to sit and share news.",
+     "Serve water or juice the traditional way."
+    ]
+   },
+   "remember": "The majlis is for meeting and sharing. Arabic coffee is served with the right hand."
+  },
+  {
+   "id": "world-2-13",
+   "unit": "u3",
+   "skill": "heritage",
+   "title": "Crafts: Al Talli and Al Sadu",
+   "goal": "I can describe traditional crafts made by Emirati women.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – intangible heritage: Al Ayyala, Al Sadu, Al Talli, Arabic coffee, majlis, falconry (UNESCO-listed)",
+    "uk": "KS1/KS2 History and RE – traditions and celebrations",
+    "us": "NCSS Culture – traditions and practices",
+    "cbse": "EVS – festivals and traditions",
+    "ib": "PYP How we express ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Al Talli is a colourful braided trim, made with cotton and silver or gold thread, for dresses."
+    ],
+    [
+     "saqr",
+     "Al Sadu is woven wool with bold geometric patterns."
+    ],
+    [
+     "buddy",
+     "Both are UNESCO heritage!"
+    ],
+    [
+     "saqr",
+     "Crafts were passed from grandmothers to granddaughters."
+    ]
+   ],
+   "scene": "🦅🧵✨",
+   "activity": {
+    "type": "match",
+    "say": "Match the craft to what it is.",
+    "pairs": [
+     [
+      "Al Talli",
+      "braided trim with shiny thread"
+     ],
+     [
+      "Al Sadu",
+      "woven wool with geometric patterns"
+     ],
+     [
+      "Khoos",
+      "woven palm-leaf baskets and mats"
+     ],
+     [
+      "Henna",
+      "patterns painted on hands"
+     ]
+    ],
+    "explain": "Traditional crafts and arts."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Al Talli decorates…",
+     "choices": [
+      {
+       "t": "dresses",
+       "ok": true,
+       "why": "Necklines and sleeves."
+      },
+      {
+       "t": "cars",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How were crafts learned?",
+     "choices": [
+      {
+       "t": "Passed down by older women",
+       "ok": true,
+       "why": "From grandmothers."
+      },
+      {
+       "t": "From videos",
+       "why": "Not long ago!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Khoos uses…",
+     "choices": [
+      {
+       "t": "🌴 palm leaves",
+       "ok": true,
+       "why": "The date palm again!"
+      },
+      {
+       "t": "🧶 plastic",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Braid it",
+    "time": "15 min",
+    "materials": [
+     "Three strands of wool or string"
+    ],
+    "steps": [
+     "Tie three strands together.",
+     "Braid them: left over middle, right over middle.",
+     "Use it as a bracelet."
+    ]
+   },
+   "remember": "Al Talli (braided trim), Al Sadu (weaving) and Khoos (palm weaving) are Emirati crafts."
+  },
+  {
+   "id": "world-2-14",
+   "unit": "u3",
+   "skill": "heritage",
+   "title": "Ramadan and Eid",
+   "goal": "I can describe how Ramadan and Eid are celebrated.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – intangible heritage: Al Ayyala, Al Sadu, Al Talli, Arabic coffee, majlis, falconry (UNESCO-listed)",
+    "uk": "KS1/KS2 History and RE – traditions and celebrations",
+    "us": "NCSS Culture – traditions and practices",
+    "cbse": "EVS – festivals and traditions",
+    "ib": "PYP How we express ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "In Ramadan, Muslims fast from dawn to sunset. They pray, read the Quran and give to others."
+    ],
+    [
+     "saqr",
+     "At sunset families break the fast (iftar), often with dates and water."
+    ],
+    [
+     "saqr",
+     "Ramadan ends with Eid al-Fitr: new clothes, visiting family and eidiya, gifts of money for children!"
+    ],
+    [
+     "buddy",
+     "And Haq Al Laila, when children collect sweets before Ramadan!"
+    ]
+   ],
+   "scene": "🦅🌙🏮",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order.",
+    "items": [
+     "Haq Al Laila: children collect sweets",
+     "Ramadan begins with the new moon",
+     "Fasting each day, iftar at sunset",
+     "Eid al-Fitr celebrations"
+    ],
+    "explain": "Haq Al Laila, Ramadan, then Eid."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Iftar is…",
+     "choices": [
+      {
+       "t": "the meal at sunset to break the fast",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "breakfast at 7am",
+       "why": "No, at sunset."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Eidiya is…",
+     "choices": [
+      {
+       "t": "gift money for children at Eid",
+       "ok": true,
+       "why": "Yay!"
+      },
+      {
+       "t": "a type of date",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A big part of Ramadan is…",
+     "choices": [
+      {
+       "t": "kindness and giving to others",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "eating all day",
+       "why": "Muslims fast during the day."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Giving box",
+    "time": "1 week",
+    "materials": [
+     "A box"
+    ],
+    "steps": [
+     "Make a giving box as a family.",
+     "Fill it with things to donate: books, clothes, food.",
+     "Give it to a charity together."
+    ]
+   },
+   "remember": "Ramadan is a month of fasting, prayer and giving. Eid al-Fitr celebrates its end."
+  },
+  {
+   "id": "world-2-15",
+   "unit": "u3",
+   "skill": "heritage",
+   "title": "Traditional dress",
+   "goal": "I can name traditional Emirati clothing.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – intangible heritage: Al Ayyala, Al Sadu, Al Talli, Arabic coffee, majlis, falconry (UNESCO-listed)",
+    "uk": "KS1/KS2 History and RE – traditions and celebrations",
+    "us": "NCSS Culture – traditions and practices",
+    "cbse": "EVS – festivals and traditions",
+    "ib": "PYP How we express ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Emirati men often wear a kandura (long white robe), a ghutra (head cloth) and an agal (black cord)."
+    ],
+    [
+     "saqr",
+     "Women often wear an abaya (black cloak) and a sheila (head scarf), with colourful dresses underneath."
+    ],
+    [
+     "buddy",
+     "White kanduras keep you cool in the sun!"
+    ]
+   ],
+   "scene": "🦅👘🧕",
+   "activity": {
+    "type": "match",
+    "say": "Match each piece of clothing.",
+    "pairs": [
+     [
+      "kandura",
+      "long white robe"
+     ],
+     [
+      "ghutra",
+      "head cloth"
+     ],
+     [
+      "agal",
+      "black cord on the head cloth"
+     ],
+     [
+      "abaya",
+      "black cloak"
+     ],
+     [
+      "sheila",
+      "head scarf"
+     ]
+    ],
+    "explain": "Traditional dress."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why is the kandura often white?",
+     "choices": [
+      {
+       "t": "White reflects heat and keeps you cool",
+       "ok": true,
+       "why": "Smart!"
+      },
+      {
+       "t": "It is easy to keep clean",
+       "why": "Not really, but it is cool!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The agal is…",
+     "choices": [
+      {
+       "t": "a black cord",
+       "ok": true,
+       "why": "It holds the ghutra."
+      },
+      {
+       "t": "a shoe",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Traditional clothes are worn…",
+     "choices": [
+      {
+       "t": "every day and at celebrations",
+       "ok": true,
+       "why": "Both!"
+      },
+      {
+       "t": "only on the Moon",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Clothes around the world",
+    "time": "15 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Ask your family about traditional clothes from their culture.",
+     "Draw two outfits side by side.",
+     "What is the same? What is different?"
+    ]
+   },
+   "remember": "kandura, ghutra and agal; abaya and sheila: traditional Emirati dress."
+  },
+  {
+   "id": "world-2-16",
+   "unit": "u4",
+   "skill": "civic",
+   "title": "Why we have rules",
+   "goal": "I can explain why rules keep us safe and fair.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – civic studies: rules, rights and responsibilities, community, how decisions are made",
+    "uk": "KS1/KS2 PSHE and Citizenship – rules, rights, responsibilities, democracy",
+    "us": "C3 D2.Civ.1–3 – rules, rights, civic participation",
+    "cbse": "EVS / Social Science – our community",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Rules help everyone be safe and treated fairly."
+    ],
+    [
+     "saqr",
+     "At home, school, on the road and in games."
+    ],
+    [
+     "buddy",
+     "What if football had no rules?"
+    ],
+    [
+     "saqr",
+     "Chaos! Rules make it fair and fun."
+    ]
+   ],
+   "scene": "🦅📜⚖️",
+   "activity": {
+    "type": "match",
+    "say": "Match the rule to why we have it.",
+    "pairs": [
+     [
+      "Walk in corridors",
+      "so nobody gets hurt"
+     ],
+     [
+      "Raise your hand to speak",
+      "so everyone is heard"
+     ],
+     [
+      "Wear a seat belt",
+      "to stay safe in a crash"
+     ],
+     [
+      "Take turns",
+      "so it is fair"
+     ],
+     [
+      "No littering",
+      "to keep places clean"
+     ]
+    ],
+    "explain": "Every rule has a reason."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Rules are mostly for…",
+     "choices": [
+      {
+       "t": "safety and fairness",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "making life boring",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who makes the laws of a country?",
+     "choices": [
+      {
+       "t": "The government and leaders",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Children",
+       "why": "Children can share ideas though!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A rule that is unfair should be…",
+     "choices": [
+      {
+       "t": "talked about politely and maybe changed",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "broken secretly",
+       "why": "Speak up instead."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family rules",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Family"
+    ],
+    "steps": [
+     "Make 5 family rules together.",
+     "Write a reason next to each.",
+     "Everyone signs!"
+    ]
+   },
+   "remember": "Rules keep us safe and make things fair."
+  },
+  {
+   "id": "world-2-17",
+   "unit": "u4",
+   "skill": "civic",
+   "title": "Rights and responsibilities",
+   "goal": "I can match rights with responsibilities.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – civic studies: rules, rights and responsibilities, community, how decisions are made",
+    "uk": "KS1/KS2 PSHE and Citizenship – rules, rights, responsibilities, democracy",
+    "us": "C3 D2.Civ.1–3 – rules, rights, civic participation",
+    "cbse": "EVS / Social Science – our community",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Every child has rights: to be safe, to learn, to play, to be heard."
+    ],
+    [
+     "saqr",
+     "With rights come responsibilities: if I have the right to learn, I should let others learn too."
+    ],
+    [
+     "buddy",
+     "Rights and responsibilities are like two wings. You need both to fly!"
+    ]
+   ],
+   "scene": "🦅⚖️🪽",
+   "activity": {
+    "type": "match",
+    "say": "Match each right to a responsibility.",
+    "pairs": [
+     [
+      "Right to learn",
+      "let others learn too"
+     ],
+     [
+      "Right to be safe",
+      "don't hurt others"
+     ],
+     [
+      "Right to be heard",
+      "listen to others"
+     ],
+     [
+      "Right to play",
+      "share and include others"
+     ],
+     [
+      "Right to clean surroundings",
+      "don't litter"
+     ]
+    ],
+    "explain": "Rights and responsibilities go together."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a right of every child?",
+     "choices": [
+      {
+       "t": "To go to school",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To have every toy they want",
+       "why": "That is a wish, not a right."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If you have the right to be heard, you should…",
+     "choices": [
+      {
+       "t": "listen to others too",
+       "ok": true,
+       "why": "Fair!"
+      },
+      {
+       "t": "shout loudest",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who protects children's rights?",
+     "choices": [
+      {
+       "t": "Families, schools and governments",
+       "ok": true,
+       "why": "Everyone helps."
+      },
+      {
+       "t": "Nobody",
+       "why": "Many people do."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rights poster",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Draw two wings.",
+     "Write a right on one and the matching responsibility on the other.",
+     "Do this for 3 pairs."
+    ]
+   },
+   "remember": "Rights come with responsibilities, like two wings."
+  },
+  {
+   "id": "world-2-18",
+   "unit": "u4",
+   "skill": "civic",
+   "title": "Making decisions together",
+   "goal": "I can explain voting and shura (consultation).",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – civic studies: rules, rights and responsibilities, community, how decisions are made",
+    "uk": "KS1/KS2 PSHE and Citizenship – rules, rights, responsibilities, democracy",
+    "us": "C3 D2.Civ.1–3 – rules, rights, civic participation",
+    "cbse": "EVS / Social Science – our community",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "How do groups decide? One way is voting: everyone chooses and the most votes win."
+    ],
+    [
+     "saqr",
+     "In the UAE there is a tradition called shura: leaders ask people for advice before deciding."
+    ],
+    [
+     "buddy",
+     "Like our class choosing a trip by voting!"
+    ],
+    [
+     "saqr",
+     "Some members of the UAE's Federal National Council are elected by votes."
+    ]
+   ],
+   "scene": "🦅🗳️🤝",
+   "activity": {
+    "type": "order",
+    "say": "Put a class vote in order.",
+    "items": [
+     "Share the choices",
+     "Talk about each choice",
+     "Everyone votes",
+     "Count the votes",
+     "Announce the result and respect it"
+    ],
+    "explain": "A fair vote."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Shura means…",
+     "choices": [
+      {
+       "t": "asking for advice before deciding",
+       "ok": true,
+       "why": "Consultation."
+      },
+      {
+       "t": "deciding alone",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "A class votes: trip to the zoo gets 14 votes, museum 9. How many votes in all?",
+     "answer": 23,
+     "explain": "14 + 9 = 23."
+    },
+    {
+     "type": "choice",
+     "q": "If your choice loses a fair vote, you…",
+     "choices": [
+      {
+       "t": "accept it kindly",
+       "ok": true,
+       "why": "Respect the result."
+      },
+      {
+       "t": "refuse to join",
+       "why": "Be a good sport."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family vote",
+    "time": "15 min",
+    "materials": [
+     "Paper slips"
+    ],
+    "steps": [
+     "Choose a family decision: dinner, a game, a weekend trip.",
+     "Talk about options (shura!).",
+     "Vote secretly and count."
+    ]
+   },
+   "remember": "Groups decide by voting and by shura, asking for advice."
+  },
+  {
+   "id": "world-2-19",
+   "unit": "u4",
+   "skill": "civic",
+   "title": "My community",
+   "goal": "I can name places and services in my community.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – civic studies: rules, rights and responsibilities, community, how decisions are made",
+    "uk": "KS1/KS2 PSHE and Citizenship – rules, rights, responsibilities, democracy",
+    "us": "C3 D2.Civ.1–3 – rules, rights, civic participation",
+    "cbse": "EVS / Social Science – our community",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "A community is people living and working together."
+    ],
+    [
+     "saqr",
+     "It has homes, schools, mosques, hospitals, parks, shops, a police station, a fire station."
+    ],
+    [
+     "buddy",
+     "And people of many backgrounds!"
+    ]
+   ],
+   "scene": "🦅🏘️🤝",
+   "activity": {
+    "type": "match",
+    "say": "Match each place to its service.",
+    "pairs": [
+     [
+      "🏥 hospital",
+      "health care"
+     ],
+     [
+      "🏫 school",
+      "learning"
+     ],
+     [
+      "📚 library",
+      "books"
+     ],
+     [
+      "🚒 fire station",
+      "fire safety"
+     ],
+     [
+      "🌳 park",
+      "play and nature"
+     ],
+     [
+      "🕌 mosque",
+      "prayer"
+     ]
+    ],
+    "explain": "A community has many services."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where do you borrow books?",
+     "choices": [
+      {
+       "t": "📚 library",
+       "ok": true,
+       "why": "Free books!"
+      },
+      {
+       "t": "🏦 bank",
+       "why": "Banks keep money."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How can you help your community?",
+     "choices": [
+      {
+       "t": "🧹 Join a clean-up",
+       "ok": true,
+       "why": "Great idea."
+      },
+      {
+       "t": "🗑️ Drop litter",
+       "why": "That hurts the community."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Volunteering means…",
+     "choices": [
+      {
+       "t": "helping without being paid",
+       "ok": true,
+       "why": "Kind work."
+      },
+      {
+       "t": "working for money",
+       "why": "That is a job."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Community walk",
+    "time": "30 min",
+    "materials": [
+     "A grown-up",
+     "Paper"
+    ],
+    "steps": [
+     "Walk around your area.",
+     "List 5 services you see.",
+     "Which one would you like to help?"
+    ]
+   },
+   "remember": "A community has many places and services. I can help it."
+  },
+  {
+   "id": "world-2-20",
+   "unit": "u4",
+   "skill": "civic",
+   "title": "Money: needs and wants",
+   "goal": "I can tell needs from wants and plan to save.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – civic studies: rules, rights and responsibilities, community, how decisions are made",
+    "uk": "KS1/KS2 PSHE and Citizenship – rules, rights, responsibilities, democracy",
+    "us": "C3 D2.Civ.1–3 – rules, rights, civic participation",
+    "cbse": "EVS / Social Science – our community",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Needs are things we must have: food, water, home, clothes."
+    ],
+    [
+     "saqr",
+     "Wants are things that are nice to have: toys, sweets, games."
+    ],
+    [
+     "buddy",
+     "I want a new game… but do I need it?"
+    ],
+    [
+     "saqr",
+     "Smart people spend on needs first and save for wants."
+    ]
+   ],
+   "scene": "🦅💰🛒",
+   "activity": {
+    "type": "sort",
+    "say": "Need or want?",
+    "bins": [
+     {
+      "name": "Need",
+      "em": "🏠"
+     },
+     {
+      "name": "Want",
+      "em": "🎮"
+     }
+    ],
+    "items": [
+     {
+      "t": "Water",
+      "bin": 0,
+      "why": "We need water."
+     },
+     {
+      "t": "Healthy food",
+      "bin": 0,
+      "why": "We need food."
+     },
+     {
+      "t": "A home",
+      "bin": 0,
+      "why": "We need shelter."
+     },
+     {
+      "t": "A new video game",
+      "bin": 1,
+      "why": "Nice, but a want."
+     },
+     {
+      "t": "Sweets",
+      "bin": 1,
+      "why": "A want."
+     },
+     {
+      "t": "A third pair of trainers",
+      "bin": 1,
+      "why": "A want."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a need?",
+     "choices": [
+      {
+       "t": "Clothes to wear",
+       "ok": true,
+       "why": "A need."
+      },
+      {
+       "t": "A toy robot",
+       "why": "A want."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "You save 5 dirhams a week. How much after 4 weeks?",
+     "answer": 20,
+     "explain": "5 × 4 = 20 dirhams."
+    },
+    {
+     "type": "choice",
+     "q": "A smart way to buy a want:",
+     "choices": [
+      {
+       "t": "Save up for it",
+       "ok": true,
+       "why": "Patience pays!"
+      },
+      {
+       "t": "Take someone else's money",
+       "why": "Never."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Savings jar",
+    "time": "1 month",
+    "materials": [
+     "A jar",
+     "Labels"
+    ],
+    "steps": [
+     "Make three jars: Save, Spend, Give.",
+     "Split any money you get.",
+     "Watch the Save jar grow!"
+    ]
+   },
+   "remember": "Needs come first. Save for wants. Share some too."
+  },
+  {
+   "id": "world-2-21",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Fairness",
+   "goal": "I can explain the difference between equal and fair.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – character and morality: fairness, gratitude, tolerance, resilience, honesty",
+    "uk": "KS1/KS2 PSHE – relationships, respect, resilience",
+    "us": "CASEL SEL – self-management, social awareness",
+    "cbse": "Value education – good habits",
+    "ib": "PYP Learner profile – principled, caring, open-minded, risk-takers"
+   },
+   "story": [
+    [
+     "saqr",
+     "Fair does not always mean the same."
+    ],
+    [
+     "saqr",
+     "If one friend can't reach a shelf, giving them a step stool is fair, even if others don't need one."
+    ],
+    [
+     "buddy",
+     "Fair means everyone gets what they need to succeed!"
+    ]
+   ],
+   "scene": "🦅⚖️🪜",
+   "activity": {
+    "type": "scenario",
+    "say": "Is it fair?",
+    "scenes": [
+     {
+      "em": "🍕",
+      "text": "Four friends share a pizza with four slices. Each gets one.",
+      "options": [
+       {
+        "t": "Fair",
+        "good": true,
+        "result": "Equal and fair."
+       },
+       {
+        "t": "Unfair",
+        "good": false,
+        "result": "Everyone got the same."
+       }
+      ]
+     },
+     {
+      "em": "👓",
+      "text": "Only one child wears glasses in class.",
+      "options": [
+       {
+        "t": "Fair: she needs them to see",
+        "good": true,
+        "result": "Fair means meeting needs."
+       },
+       {
+        "t": "Unfair: everyone should have glasses",
+        "good": false,
+        "result": "Others don't need them."
+       }
+      ]
+     },
+     {
+      "em": "⚽",
+      "text": "The team captain always picks only best friends.",
+      "options": [
+       {
+        "t": "Unfair",
+        "good": true,
+        "result": "Everyone deserves a chance."
+       },
+       {
+        "t": "Fair",
+        "good": false,
+        "result": "Others are left out."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Fair means…",
+     "choices": [
+      {
+       "t": "everyone gets what they need",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "everyone gets exactly the same always",
+       "why": "Not always."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In a game, a fair rule is…",
+     "choices": [
+      {
+       "t": "the same rule for every player",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "special rules for me only",
+       "why": "Unfair!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If something is unfair, you can…",
+     "choices": [
+      {
+       "t": "speak up kindly",
+       "ok": true,
+       "why": "Brave and right."
+      },
+      {
+       "t": "cheat back",
+       "why": "Two wrongs don't make a right."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fair or not?",
+    "time": "15 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Each person tells a time something felt unfair.",
+     "Talk: was it unfair, or just different?",
+     "What would make it fair?"
+    ]
+   },
+   "remember": "Fair means everyone gets what they need, not always the same."
+  },
+  {
+   "id": "world-2-22",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Gratitude",
+   "goal": "I can notice and say what I am thankful for.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – character and morality: fairness, gratitude, tolerance, resilience, honesty",
+    "uk": "KS1/KS2 PSHE – relationships, respect, resilience",
+    "us": "CASEL SEL – self-management, social awareness",
+    "cbse": "Value education – good habits",
+    "ib": "PYP Learner profile – principled, caring, open-minded, risk-takers"
+   },
+   "story": [
+    [
+     "saqr",
+     "Gratitude means noticing good things and saying thank you."
+    ],
+    [
+     "saqr",
+     "Grateful people are happier and kinder."
+    ],
+    [
+     "buddy",
+     "I'm thankful for my family and for dates!"
+    ],
+    [
+     "saqr",
+     "In Arabic we say \"al-hamdu lillah\" and \"shukran\"."
+    ]
+   ],
+   "scene": "🦅🙏💛",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways to show gratitude.",
+    "groups": [
+     {
+      "name": "Gratitude",
+      "em": "🙏",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Say thank you",
+      "group": 0
+     },
+     {
+      "t": "Write a thank-you note",
+      "group": 0
+     },
+     {
+      "t": "Help someone who helped you",
+      "group": 0
+     },
+     {
+      "t": "Complain about everything",
+      "group": -1,
+      "why": "That is the opposite!"
+     },
+     {
+      "t": "Forget who helped you",
+      "group": -1,
+      "why": "Remember and thank them."
+     }
+    ],
+    "explain": "Say it, write it, show it.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Gratitude makes people feel…",
+     "choices": [
+      {
+       "t": "happier",
+       "ok": true,
+       "why": "Science agrees!"
+      },
+      {
+       "t": "grumpier",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a gratitude habit?",
+     "choices": [
+      {
+       "t": "Writing 3 good things each day",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Only noticing bad things",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who can you thank today?",
+     "choices": [
+      {
+       "t": "A teacher, parent or helper",
+       "ok": true,
+       "why": "Everyone!"
+      },
+      {
+       "t": "Nobody",
+       "why": "There is always someone."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Gratitude diary",
+    "time": "1 week",
+    "materials": [
+     "A notebook"
+    ],
+    "steps": [
+     "Each night write or draw 3 things you are grateful for.",
+     "Share one at breakfast.",
+     "Notice how you feel by the end of the week."
+    ]
+   },
+   "remember": "Gratitude means noticing good things and saying thank you."
+  },
+  {
+   "id": "world-2-23",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Bouncing back: resilience",
+   "goal": "I can keep trying when things are hard.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – character and morality: fairness, gratitude, tolerance, resilience, honesty",
+    "uk": "KS1/KS2 PSHE – relationships, respect, resilience",
+    "us": "CASEL SEL – self-management, social awareness",
+    "cbse": "Value education – good habits",
+    "ib": "PYP Learner profile – principled, caring, open-minded, risk-takers"
+   },
+   "story": [
+    [
+     "saqr",
+     "Resilience means bouncing back after a fall, like a ball."
+    ],
+    [
+     "saqr",
+     "Mistakes help our brains grow."
+    ],
+    [
+     "buddy",
+     "I couldn't fly at first. I fell lots of times!"
+    ],
+    [
+     "saqr",
+     "Say \"I can't do it YET\". Try a new way, ask for help, keep going."
+    ]
+   ],
+   "scene": "🦅🏀💪",
+   "activity": {
+    "type": "sort",
+    "say": "Bounce-back words or give-up words?",
+    "bins": [
+     {
+      "name": "Bounce back 🏀",
+      "em": "🏀"
+     },
+     {
+      "name": "Give up 🛑",
+      "em": "🛑"
+     }
+    ],
+    "items": [
+     {
+      "t": "I can't do it yet",
+      "bin": 0,
+      "why": "Yet!"
+     },
+     {
+      "t": "Let me try another way",
+      "bin": 0,
+      "why": "Smart."
+     },
+     {
+      "t": "Mistakes help me learn",
+      "bin": 0,
+      "why": "True."
+     },
+     {
+      "t": "I'm just bad at this",
+      "bin": 1,
+      "why": "Change it to \"not yet\"."
+     },
+     {
+      "t": "I quit",
+      "bin": 1,
+      "why": "Take a break, then try again."
+     },
+     {
+      "t": "It's too hard, so why try",
+      "bin": 1,
+      "why": "Hard things make us stronger."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "When you make a mistake, your brain…",
+     "choices": [
+      {
+       "t": "learns and grows",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "gets smaller",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A resilient person…",
+     "choices": [
+      {
+       "t": "keeps trying and asks for help",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "never fails",
+       "why": "Everyone fails sometimes."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"I can't do it ___\"",
+     "choices": [
+      {
+       "t": "yet",
+       "ok": true,
+       "why": "The magic word."
+      },
+      {
+       "t": "ever",
+       "why": "Try \"yet\"!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Hard thing challenge",
+    "time": "1 week",
+    "materials": [
+     "Something tricky to learn"
+    ],
+    "steps": [
+     "Pick something hard: a skill, a puzzle, riding a bike.",
+     "Practise a little every day.",
+     "Notice how you improve."
+    ]
+   },
+   "remember": "Resilience means bouncing back. I can't do it YET."
+  },
+  {
+   "id": "world-2-24",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Respect and tolerance",
+   "goal": "I can respect people with different beliefs and cultures.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – character and morality: fairness, gratitude, tolerance, resilience, honesty",
+    "uk": "KS1/KS2 PSHE – relationships, respect, resilience",
+    "us": "CASEL SEL – self-management, social awareness",
+    "cbse": "Value education – good habits",
+    "ib": "PYP Learner profile – principled, caring, open-minded, risk-takers"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE has a Ministry of Tolerance and Coexistence, and 2019 was the \"Year of Tolerance\"."
+    ],
+    [
+     "saqr",
+     "Tolerance means respecting people's beliefs, languages and customs, even if they are different from ours."
+    ],
+    [
+     "buddy",
+     "Different is not wrong. It's just different!"
+    ]
+   ],
+   "scene": "🦅🤝🌍",
+   "activity": {
+    "type": "scenario",
+    "say": "What is the tolerant thing to do?",
+    "scenes": [
+     {
+      "em": "🍱",
+      "text": "A friend brings a lunch you've never seen.",
+      "options": [
+       {
+        "t": "Ask about it kindly",
+        "good": true,
+        "result": "Curious and respectful."
+       },
+       {
+        "t": "Say \"Eww!\"",
+        "good": false,
+        "result": "That would hurt."
+       }
+      ]
+     },
+     {
+      "em": "🙏",
+      "text": "A classmate prays differently from you.",
+      "options": [
+       {
+        "t": "Respect it",
+        "good": true,
+        "result": "Yes."
+       },
+       {
+        "t": "Make fun of it",
+        "good": false,
+        "result": "Never."
+       }
+      ]
+     },
+     {
+      "em": "🗣️",
+      "text": "Someone speaks with a different accent.",
+      "options": [
+       {
+        "t": "Listen carefully",
+        "good": true,
+        "result": "Respect!"
+       },
+       {
+        "t": "Copy them to laugh",
+        "good": false,
+        "result": "That is unkind."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Tolerance means…",
+     "choices": [
+      {
+       "t": "respecting differences",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "everyone must be the same",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The UAE's Year of Tolerance was…",
+     "choices": [
+      {
+       "t": "2019",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "1800",
+       "why": "The UAE didn't exist yet."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If someone is teased for being different, you can…",
+     "choices": [
+      {
+       "t": "stand with them and tell an adult",
+       "ok": true,
+       "why": "Upstander!"
+      },
+      {
+       "t": "join in",
+       "why": "Never."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Culture swap",
+    "time": "20 min",
+    "materials": [
+     "A friend or neighbour"
+    ],
+    "steps": [
+     "Ask about one tradition from their culture.",
+     "Share one from yours.",
+     "Find something you have in common."
+    ]
+   },
+   "remember": "Tolerance means respecting differences. Different is not wrong."
+  },
+  {
+   "id": "world-2-25",
+   "unit": "u5",
+   "skill": "values",
+   "title": "Upstander, not bystander",
+   "goal": "I can help when someone is being unkind or bullied.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 2–3 – character and morality: fairness, gratitude, tolerance, resilience, honesty",
+    "uk": "KS1/KS2 PSHE – relationships, respect, resilience",
+    "us": "CASEL SEL – self-management, social awareness",
+    "cbse": "Value education – good habits",
+    "ib": "PYP Learner profile – principled, caring, open-minded, risk-takers"
+   },
+   "story": [
+    [
+     "saqr",
+     "A bystander watches and does nothing. An upstander helps!"
+    ],
+    [
+     "saqr",
+     "Upstanders: stand with the person, say \"Stop, that's not kind\", and tell a trusted adult."
+    ],
+    [
+     "buddy",
+     "Telling a grown-up is not telling tales. It's keeping someone safe!"
+    ]
+   ],
+   "scene": "🦅🦸🛡️",
+   "activity": {
+    "type": "order",
+    "say": "Put the upstander steps in order.",
+    "items": [
+     "Notice someone is being hurt",
+     "Stay safe yourself",
+     "Say \"Stop, that's not kind\" or stand with them",
+     "Tell a trusted adult",
+     "Check on the person later"
+    ],
+    "explain": "Notice, safety, speak, tell, check."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "An upstander…",
+     "choices": [
+      {
+       "t": "helps",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "watches and laughs",
+       "why": "That is not helping."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Telling an adult about bullying is…",
+     "choices": [
+      {
+       "t": "the right thing to do",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "telling tales",
+       "why": "It keeps people safe."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If you're being bullied online you should…",
+     "choices": [
+      {
+       "t": "tell a trusted adult and don't reply",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "keep it secret",
+       "why": "Always tell."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Trusted adults hand",
+    "time": "10 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Draw around your hand.",
+     "On each finger write a trusted adult you could tell.",
+     "Keep it somewhere safe."
+    ]
+   },
+   "remember": "Be an upstander: stand with them, speak up, tell a trusted adult."
+  },
+  {
+   "id": "world-2-26",
+   "unit": "u6",
+   "skill": "geography",
+   "title": "Continents and oceans",
+   "goal": "I can name the 7 continents and 5 oceans.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – cultural studies: continents, countries, cultures in the UAE, tolerance",
+    "uk": "KS1/KS2 Geography – continents and oceans; comparing places",
+    "us": "C3 D2.Geo – human-environment interaction; global connections",
+    "cbse": "EVS / Social Science – our world",
+    "ib": "PYP Who we are; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Earth has 7 continents: Asia, Africa, North America, South America, Antarctica, Europe, Australia (Oceania)."
+    ],
+    [
+     "saqr",
+     "And 5 oceans: Pacific, Atlantic, Indian, Southern, Arctic."
+    ],
+    [
+     "buddy",
+     "The UAE is in Asia, by the Indian Ocean!"
+    ]
+   ],
+   "scene": "🦅🌍🌊",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 7 continents.",
+    "groups": [
+     {
+      "name": "Continents",
+      "em": "🌍",
+      "need": 7
+     }
+    ],
+    "items": [
+     {
+      "t": "Asia",
+      "group": 0
+     },
+     {
+      "t": "Africa",
+      "group": 0
+     },
+     {
+      "t": "Europe",
+      "group": 0
+     },
+     {
+      "t": "North America",
+      "group": 0
+     },
+     {
+      "t": "South America",
+      "group": 0
+     },
+     {
+      "t": "Antarctica",
+      "group": 0
+     },
+     {
+      "t": "Australia (Oceania)",
+      "group": 0
+     },
+     {
+      "t": "Pacific",
+      "group": -1,
+      "why": "That is an ocean."
+     },
+     {
+      "t": "Dubai",
+      "group": -1,
+      "why": "That is a city."
+     }
+    ],
+    "explain": "Seven continents.",
+    "max": 7
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many oceans are there?",
+     "answer": 5,
+     "explain": "Pacific, Atlantic, Indian, Southern, Arctic."
+    },
+    {
+     "type": "choice",
+     "q": "The biggest ocean is the…",
+     "choices": [
+      {
+       "t": "Pacific",
+       "ok": true,
+       "why": "The biggest and deepest."
+      },
+      {
+       "t": "Arctic",
+       "why": "The Arctic is the smallest."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The coldest continent is…",
+     "choices": [
+      {
+       "t": "Antarctica",
+       "ok": true,
+       "why": "Covered in ice."
+      },
+      {
+       "t": "Africa",
+       "why": "Africa is mostly warm."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Continent song",
+    "time": "10 min",
+    "materials": [
+     "A world map"
+    ],
+    "steps": [
+     "Point to each continent as you say it.",
+     "Make up a song with the 7 names.",
+     "Which continent has your family lived in?"
+    ]
+   },
+   "remember": "7 continents, 5 oceans. The UAE is in Asia."
+  },
+  {
+   "id": "world-2-27",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "A day in another country",
+   "goal": "I can compare a child's day in another country with mine.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – cultural studies: continents, countries, cultures in the UAE, tolerance",
+    "uk": "KS1/KS2 Geography – continents and oceans; comparing places",
+    "us": "C3 D2.Geo – human-environment interaction; global connections",
+    "cbse": "EVS / Social Science – our world",
+    "ib": "PYP Who we are; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Let's fly to Japan! Children there often walk to school, eat rice and fish at lunch, and help clean their classroom."
+    ],
+    [
+     "saqr",
+     "In Kenya, some children run long distances to school and learn in English and Swahili."
+    ],
+    [
+     "buddy",
+     "Same: we all go to school and play. Different: food, language, weather!"
+    ]
+   ],
+   "scene": "🦅🇯🇵🇰🇪",
+   "activity": {
+    "type": "sort",
+    "say": "Same for most children, or different from place to place?",
+    "bins": [
+     {
+      "name": "Same everywhere",
+      "em": "🤝"
+     },
+     {
+      "name": "Different",
+      "em": "🎨"
+     }
+    ],
+    "items": [
+     {
+      "t": "Children like to play",
+      "bin": 0,
+      "why": "Kids everywhere play!"
+     },
+     {
+      "t": "Children go to school",
+      "bin": 0,
+      "why": "Most do."
+     },
+     {
+      "t": "Children love their families",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "The language they speak",
+      "bin": 1,
+      "why": "Thousands of languages!"
+     },
+     {
+      "t": "The food at lunch",
+      "bin": 1,
+      "why": "So many dishes."
+     },
+     {
+      "t": "The weather",
+      "bin": 1,
+      "why": "Hot, cold, rainy…"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Japanese children often help…",
+     "choices": [
+      {
+       "t": "clean their classroom",
+       "ok": true,
+       "why": "Part of the school day."
+      },
+      {
+       "t": "drive the bus",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Swahili is spoken in…",
+     "choices": [
+      {
+       "t": "Kenya and Tanzania",
+       "ok": true,
+       "why": "East Africa."
+      },
+      {
+       "t": "Iceland",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Learning about other countries helps us…",
+     "choices": [
+      {
+       "t": "understand and respect others",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "feel better than others",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pen pal letter",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Imagine a child in another country.",
+     "Write them a letter about your day.",
+     "Ask them 3 questions."
+    ]
+   },
+   "remember": "Children everywhere play, learn and love their families. Food, language and weather differ."
+  },
+  {
+   "id": "world-2-28",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Languages of the world",
+   "goal": "I can say hello in several languages spoken in the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – cultural studies: continents, countries, cultures in the UAE, tolerance",
+    "uk": "KS1/KS2 Geography – continents and oceans; comparing places",
+    "us": "C3 D2.Geo – human-environment interaction; global connections",
+    "cbse": "EVS / Social Science – our world",
+    "ib": "PYP Who we are; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Arabic is the official language of the UAE. English is widely used too."
+    ],
+    [
+     "saqr",
+     "You can also hear Hindi, Urdu, Malayalam, Tagalog, Bengali, Persian, French, Chinese and many more!"
+    ],
+    [
+     "buddy",
+     "Marhaba, namaste, salaam, kumusta, ni hao, bonjour!"
+    ]
+   ],
+   "scene": "🦅🗣️🌐",
+   "activity": {
+    "type": "match",
+    "say": "Match hello to its language.",
+    "pairs": [
+     [
+      "Marhaba",
+      "Arabic"
+     ],
+     [
+      "Namaste",
+      "Hindi"
+     ],
+     [
+      "Kumusta",
+      "Tagalog (Filipino)"
+     ],
+     [
+      "Ni hao",
+      "Chinese (Mandarin)"
+     ],
+     [
+      "Bonjour",
+      "French"
+     ],
+     [
+      "Hola",
+      "Spanish"
+     ]
+    ],
+    "explain": "Many hellos!"
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The official language of the UAE is…",
+     "choices": [
+      {
+       "t": "Arabic",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "French",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Malayalam comes from…",
+     "choices": [
+      {
+       "t": "Kerala, India",
+       "ok": true,
+       "why": "Many people in the UAE speak it."
+      },
+      {
+       "t": "Brazil",
+       "why": "Brazil speaks Portuguese."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Knowing more than one language helps you…",
+     "choices": [
+      {
+       "t": "make friends and think flexibly",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "forget your first language",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Language map",
+    "time": "20 min",
+    "materials": [
+     "A world map",
+     "Sticky notes"
+    ],
+    "steps": [
+     "Ask friends and family which languages they speak.",
+     "Put a note on the country where each language comes from.",
+     "Learn thank you in two of them."
+    ]
+   },
+   "remember": "Arabic is the UAE's official language. People here speak many others too."
+  },
+  {
+   "id": "world-2-29",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Food around the world",
+   "goal": "I can name foods from different countries and their stories.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – cultural studies: continents, countries, cultures in the UAE, tolerance",
+    "uk": "KS1/KS2 Geography – continents and oceans; comparing places",
+    "us": "C3 D2.Geo – human-environment interaction; global connections",
+    "cbse": "EVS / Social Science – our world",
+    "ib": "PYP Who we are; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Food tells the story of a place."
+    ],
+    [
+     "saqr",
+     "Machboos (spiced rice with meat or fish) from the UAE, biryani from South Asia, sushi from Japan, pasta from Italy, injera from Ethiopia."
+    ],
+    [
+     "buddy",
+     "And luqaimat, sweet dumplings with date syrup. Yum!"
+    ]
+   ],
+   "scene": "🦅🍛🍣",
+   "activity": {
+    "type": "match",
+    "say": "Match each dish to its home country or region.",
+    "pairs": [
+     [
+      "Machboos",
+      "UAE and the Gulf"
+     ],
+     [
+      "Sushi",
+      "Japan"
+     ],
+     [
+      "Pasta",
+      "Italy"
+     ],
+     [
+      "Injera",
+      "Ethiopia"
+     ],
+     [
+      "Tacos",
+      "Mexico"
+     ],
+     [
+      "Biryani",
+      "South Asia"
+     ]
+    ],
+    "explain": "Dishes from around the world."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Luqaimat are…",
+     "choices": [
+      {
+       "t": "sweet dumplings with date syrup",
+       "ok": true,
+       "why": "An Emirati treat."
+      },
+      {
+       "t": "a fish dish",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Rice is important in…",
+     "choices": [
+      {
+       "t": "many countries in Asia and the Gulf",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "no countries",
+       "why": "It feeds billions!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Trying a new food politely, you can say…",
+     "choices": [
+      {
+       "t": "\"Thank you, I'll try a little\"",
+       "ok": true,
+       "why": "Good manners."
+      },
+      {
+       "t": "\"Yuck!\"",
+       "why": "Unkind."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "World dinner",
+    "time": "1 meal",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Cook or try one dish from another country.",
+     "Find the country on a map.",
+     "Rate it out of 5 stars!"
+    ],
+    "safety": "Ask a grown-up to help with any cooking."
+   },
+   "remember": "Food tells the story of a place: machboos, sushi, pasta, injera."
+  },
+  {
+   "id": "world-2-30",
+   "unit": "u6",
+   "skill": "civic",
+   "title": "One world, many friends",
+   "goal": "I can explain how countries help each other.",
+   "tags": {
+    "uae": "MoE Social Studies / Moral Education Grades 2–3 – cultural studies: continents, countries, cultures in the UAE, tolerance",
+    "uk": "KS1/KS2 Geography – continents and oceans; comparing places",
+    "us": "C3 D2.Geo – human-environment interaction; global connections",
+    "cbse": "EVS / Social Science – our world",
+    "ib": "PYP Who we are; Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Countries help each other in hard times, like floods and earthquakes."
+    ],
+    [
+     "saqr",
+     "The UAE gives a lot of humanitarian aid around the world."
+    ],
+    [
+     "saqr",
+     "The United Nations helps countries work together. The UAE joined it in 1971."
+    ],
+    [
+     "buddy",
+     "The world is like one big family!"
+    ]
+   ],
+   "scene": "🦅🌍🤲",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 ways countries help each other.",
+    "groups": [
+     {
+      "name": "Helping",
+      "em": "🤲",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Sending food and medicine after disasters",
+      "group": 0
+     },
+     {
+      "t": "Sharing science and medicine",
+      "group": 0
+     },
+     {
+      "t": "Building schools and hospitals",
+      "group": 0
+     },
+     {
+      "t": "Ignoring problems",
+      "group": -1,
+      "why": "That doesn't help."
+     },
+     {
+      "t": "Taking things without asking",
+      "group": -1,
+      "why": "That is not helping."
+     }
+    ],
+    "explain": "Aid, science, building.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The UN is…",
+     "choices": [
+      {
+       "t": "an organisation where countries work together",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a football team",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Humanitarian aid means…",
+     "choices": [
+      {
+       "t": "help for people in need",
+       "ok": true,
+       "why": "Food, water, shelter, medicine."
+      },
+      {
+       "t": "a holiday",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "You can help the world by…",
+     "choices": [
+      {
+       "t": "donating, sharing and being kind",
+       "ok": true,
+       "why": "Every bit helps."
+      },
+      {
+       "t": "doing nothing",
+       "why": "Small actions count."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Help one person",
+    "time": "1 week",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "As a family, choose a way to help: donate, volunteer or make a card for someone.",
+     "Do it together.",
+     "Talk about how it felt."
+    ]
+   },
+   "remember": "Countries help each other through aid, science and the United Nations."
+  }
+ ]
+}

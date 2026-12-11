@@ -1,0 +1,979 @@
+{
+ "version": 1,
+ "projects": [
+  {
+   "id": "p1-garden",
+   "band": 1,
+   "theme": "Sharing the planet",
+   "em": "🌱",
+   "title": "Grow a seed",
+   "question": "What does a seed need to grow?",
+   "modules": [
+    "biology",
+    "maths",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Look at different seeds. Which do you think will grow fastest? Why?"
+    },
+    {
+     "k": "Find out",
+     "t": "Ask a grown-up or look in a book: what do plants need?"
+    },
+    {
+     "k": "Plan",
+     "t": "Plant 2 seeds: one by a window and one in a dark cupboard."
+    },
+    {
+     "k": "Make",
+     "t": "Water them and draw them every 2 days. Measure with blocks or a ruler."
+    },
+    {
+     "k": "Reflect",
+     "t": "Which grew better? What did the seed need?"
+    }
+   ],
+   "share": "Show your plant drawings in order and tell your family what seeds need.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Sharing the planet",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-camel",
+   "band": 1,
+   "theme": "Where we are in place and time",
+   "em": "🐪",
+   "title": "Camel facts book",
+   "question": "How is a camel made for the desert?",
+   "modules": [
+    "biology",
+    "world",
+    "english",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What do you already know about camels? What do you wonder?"
+    },
+    {
+     "k": "Find out",
+     "t": "Look at pictures or visit a camel farm. Find 3 desert superpowers."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a 4-page book: cover, body, food, fun fact."
+    },
+    {
+     "k": "Make",
+     "t": "Draw and label each page. Write or say one sentence per page."
+    },
+    {
+     "k": "Reflect",
+     "t": "What surprised you most? What else do you wonder?"
+    }
+   ],
+   "share": "Read your camel book aloud to your family.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Where we are in place and time",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-shop",
+   "band": 1,
+   "theme": "How we organise ourselves",
+   "em": "🛒",
+   "title": "Pretend shop",
+   "question": "How does a shop work?",
+   "modules": [
+    "money",
+    "maths",
+    "arabic"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Think about a shop you visit. Who works there? What happens?"
+    },
+    {
+     "k": "Find out",
+     "t": "Visit a shop with a grown-up. Look at prices, the till, the shelves."
+    },
+    {
+     "k": "Plan",
+     "t": "Choose what your shop sells. Make price tags (1 to 10 dirhams)."
+    },
+    {
+     "k": "Make",
+     "t": "Set up the shop. Take turns being shopkeeper and customer. Say \"shukran\"!"
+    },
+    {
+     "k": "Reflect",
+     "t": "Was it easy to give change? What would you sell next time?"
+    }
+   ],
+   "share": "Invite your family to shop at your store!",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we organise ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-feelings",
+   "band": 1,
+   "theme": "Who we are",
+   "em": "💛",
+   "title": "My feelings book",
+   "question": "How can I understand my feelings?",
+   "modules": [
+    "feelings",
+    "english",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Which feelings do you know? Make faces in a mirror."
+    },
+    {
+     "k": "Find out",
+     "t": "Ask family: what makes you happy? What helps when you feel sad?"
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a page for each of 4 feelings."
+    },
+    {
+     "k": "Make",
+     "t": "Draw each feeling and something that helps with it."
+    },
+    {
+     "k": "Reflect",
+     "t": "Which feeling is hardest? What helps you most?"
+    }
+   ],
+   "share": "Share your feelings book and teach someone a calm-down trick.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Who we are",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-music",
+   "band": 1,
+   "theme": "How we express ourselves",
+   "em": "🥁",
+   "title": "Make a band",
+   "question": "How do instruments make sounds?",
+   "modules": [
+    "music",
+    "physics",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Tap, shake and blow different things. What sounds do they make?"
+    },
+    {
+     "k": "Find out",
+     "t": "Find out: sounds are vibrations. Feel your throat when you hum."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan 3 instruments: a shaker, a drum and a guitar."
+    },
+    {
+     "k": "Make",
+     "t": "Make them from boxes, rice, rubber bands and tubes."
+    },
+    {
+     "k": "Reflect",
+     "t": "Which made the loudest sound? The highest?"
+    }
+   ],
+   "share": "Play a song for your family with your homemade band!",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we express ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-uae",
+   "band": 1,
+   "theme": "Where we are in place and time",
+   "em": "🇦🇪",
+   "title": "My UAE scrapbook",
+   "question": "What makes the UAE special?",
+   "modules": [
+    "world",
+    "arabic",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What do you love about the UAE? Ask your family too."
+    },
+    {
+     "k": "Find out",
+     "t": "Find pictures of the flag, the falcon, famous places and food."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan 5 scrapbook pages."
+    },
+    {
+     "k": "Make",
+     "t": "Draw, cut and stick. Add a word in Arabic on each page."
+    },
+    {
+     "k": "Reflect",
+     "t": "What is your favourite page? What would you add?"
+    }
+   ],
+   "share": "Present your scrapbook, especially around National Day.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Where we are in place and time",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-weather",
+   "band": 1,
+   "theme": "How the world works",
+   "em": "🌤️",
+   "title": "Weather watcher",
+   "question": "How does the weather change?",
+   "modules": [
+    "earth",
+    "maths",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What weather do you see today? What weather do you like?"
+    },
+    {
+     "k": "Find out",
+     "t": "Look outside every morning. Is it sunny, cloudy, windy?"
+    },
+    {
+     "k": "Plan",
+     "t": "Make a weather chart with pictures for each day."
+    },
+    {
+     "k": "Make",
+     "t": "Fill it in for 5 days. Make a wind sock from a bag and string."
+    },
+    {
+     "k": "Reflect",
+     "t": "Count: which weather happened most?"
+    }
+   ],
+   "share": "Give your family a weather report like on TV!",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How the world works",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p1-robot",
+   "band": 1,
+   "theme": "How the world works",
+   "em": "🤖",
+   "title": "Be a robot programmer",
+   "question": "How do robots follow instructions?",
+   "modules": [
+    "coding",
+    "maths",
+    "ai"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What can robots do? Have you seen one?"
+    },
+    {
+     "k": "Find out",
+     "t": "Play: a grown-up is the robot and follows your exact words."
+    },
+    {
+     "k": "Plan",
+     "t": "Draw arrow cards: forward, left, right."
+    },
+    {
+     "k": "Make",
+     "t": "Make a path on the floor and program the \"robot\" to reach a toy."
+    },
+    {
+     "k": "Reflect",
+     "t": "What happened when an instruction was wrong? How did you fix the bug?"
+    }
+   ],
+   "share": "Challenge your family to program you through a maze!",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How the world works",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-water",
+   "band": 2,
+   "theme": "Sharing the planet",
+   "em": "💧",
+   "title": "Water savers",
+   "question": "How can our family save water?",
+   "modules": [
+    "earth",
+    "maths",
+    "world",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Where does UAE water come from? Why is it precious?"
+    },
+    {
+     "k": "Find out",
+     "t": "Find out about desalination. Count how often your family uses water in a day."
+    },
+    {
+     "k": "Plan",
+     "t": "Pick 3 water-saving actions and make a tally chart."
+    },
+    {
+     "k": "Make",
+     "t": "Make posters and do the actions for a week. Measure a shower or tap with a bucket."
+    },
+    {
+     "k": "Reflect",
+     "t": "How much water did you save? What will you keep doing?"
+    }
+   ],
+   "share": "Present your chart and posters to your family or class.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Sharing the planet",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-heritage",
+   "band": 2,
+   "theme": "Where we are in place and time",
+   "em": "🏺",
+   "title": "Heritage museum",
+   "question": "How did people live in the UAE long ago?",
+   "modules": [
+    "world",
+    "arabic",
+    "art",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What do you wonder about life before oil?"
+    },
+    {
+     "k": "Find out",
+     "t": "Interview a grandparent or visit a heritage village or museum."
+    },
+    {
+     "k": "Plan",
+     "t": "Choose 5 objects to show: a dallah, a pearl, a fishing net…"
+    },
+    {
+     "k": "Make",
+     "t": "Make models or drawings with labels in English and Arabic."
+    },
+    {
+     "k": "Reflect",
+     "t": "What was harder then? What was better?"
+    }
+   ],
+   "share": "Open your mini museum and give a guided tour.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Where we are in place and time",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-bridge",
+   "band": 2,
+   "theme": "How the world works",
+   "em": "🌉",
+   "title": "Build a bridge",
+   "question": "What makes a bridge strong?",
+   "modules": [
+    "physics",
+    "maths",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Look at bridges like the Sheikh Zayed Bridge. What shapes do you see?"
+    },
+    {
+     "k": "Find out",
+     "t": "Test: fold paper in different ways. Which holds the most coins?"
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a bridge from paper, straws or lolly sticks across a 20 cm gap."
+    },
+    {
+     "k": "Make",
+     "t": "Build it and test with coins. Improve it!"
+    },
+    {
+     "k": "Reflect",
+     "t": "How many coins did it hold? Which shape helped most?"
+    }
+   ],
+   "share": "Show your bridge and test it live with your family.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How the world works",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-market",
+   "band": 2,
+   "theme": "How we organise ourselves",
+   "em": "🧁",
+   "title": "Bake sale for charity",
+   "question": "How can we raise money to help others?",
+   "modules": [
+    "money",
+    "maths",
+    "health",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Who would you like to help? Why?"
+    },
+    {
+     "k": "Find out",
+     "t": "Find a recipe and work out what ingredients cost."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan prices, posters and a cash box. Work out profit."
+    },
+    {
+     "k": "Make",
+     "t": "Bake with a grown-up and hold the sale."
+    },
+    {
+     "k": "Reflect",
+     "t": "How much did you raise? What would you change?"
+    }
+   ],
+   "share": "Give the money to your chosen charity and tell your family how it will help.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we organise ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-stories",
+   "band": 2,
+   "theme": "How we express ourselves",
+   "em": "📚",
+   "title": "Write a picture book",
+   "question": "What makes a great story?",
+   "modules": [
+    "english",
+    "art",
+    "arabic"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What are your favourite picture books? Why?"
+    },
+    {
+     "k": "Find out",
+     "t": "Look at how they start, the problem, and the ending."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan characters, setting, problem and solution."
+    },
+    {
+     "k": "Make",
+     "t": "Write and illustrate 6 pages. Add one Arabic word on each page."
+    },
+    {
+     "k": "Reflect",
+     "t": "Read it to someone. What did they like? What would you improve?"
+    }
+   ],
+   "share": "Read your book to a younger child or a grandparent.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we express ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-body",
+   "band": 2,
+   "theme": "Who we are",
+   "em": "🫀",
+   "title": "Healthy me plan",
+   "question": "How do food, sleep and exercise change how I feel?",
+   "modules": [
+    "health",
+    "biology",
+    "maths",
+    "feelings"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "How do you feel after running? After a big sleep?"
+    },
+    {
+     "k": "Find out",
+     "t": "Find out about the heart, food groups and sleep."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a week of healthy habits and a tracker."
+    },
+    {
+     "k": "Make",
+     "t": "Track your sleep, water, fruit and veg and exercise for a week."
+    },
+    {
+     "k": "Reflect",
+     "t": "What changed? How did you feel?"
+    }
+   ],
+   "share": "Share your tracker and one tip for your family.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Who we are",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-ai",
+   "band": 2,
+   "theme": "How the world works",
+   "em": "🧠",
+   "title": "Teach a computer",
+   "question": "How do computers learn from examples?",
+   "modules": [
+    "ai",
+    "coding",
+    "maths"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "How does a phone know your face? What do you wonder?"
+    },
+    {
+     "k": "Find out",
+     "t": "Find out: computers learn from many examples (data)."
+    },
+    {
+     "k": "Plan",
+     "t": "Collect 20 pictures or drawings of two things, like cats and dogs."
+    },
+    {
+     "k": "Make",
+     "t": "Sort them into training and test groups and make rules. Test your rules on new pictures."
+    },
+    {
+     "k": "Reflect",
+     "t": "When did your rules make mistakes? Why might AI make mistakes too?"
+    }
+   ],
+   "share": "Explain to your family how AI learns, and why it can be wrong.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How the world works",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p2-world",
+   "band": 2,
+   "theme": "Who we are",
+   "em": "🌍",
+   "title": "Culture day",
+   "question": "What can we learn from cultures around us?",
+   "modules": [
+    "world",
+    "english",
+    "art",
+    "music"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Which countries are your friends and neighbours from?"
+    },
+    {
+     "k": "Find out",
+     "t": "Interview 3 people about food, greetings, music and festivals."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a culture day with stations."
+    },
+    {
+     "k": "Make",
+     "t": "Make food labels, flags, a music playlist and greeting cards."
+    },
+    {
+     "k": "Reflect",
+     "t": "What surprised you? What do all the cultures share?"
+    }
+   ],
+   "share": "Hold your culture day for your family!",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Who we are",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-energy",
+   "band": 3,
+   "theme": "Sharing the planet",
+   "em": "☀️",
+   "title": "Solar-powered future",
+   "question": "How could our home use cleaner energy?",
+   "modules": [
+    "physics",
+    "earth",
+    "world",
+    "maths"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What uses the most energy in your home? Guess first."
+    },
+    {
+     "k": "Find out",
+     "t": "Read electricity labels and a bill with a grown-up. Research UAE solar parks and Net Zero 2050."
+    },
+    {
+     "k": "Plan",
+     "t": "Make a home energy plan with 5 changes and a cost-benefit table."
+    },
+    {
+     "k": "Make",
+     "t": "Build a simple solar oven from a box and foil and test it."
+    },
+    {
+     "k": "Reflect",
+     "t": "Which change saves most? What surprised you?"
+    }
+   ],
+   "share": "Present your energy plan as a short talk with charts.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Sharing the planet",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-newspaper",
+   "band": 3,
+   "theme": "How we express ourselves",
+   "em": "📰",
+   "title": "Family newspaper",
+   "question": "How do journalists tell true stories?",
+   "modules": [
+    "english",
+    "world",
+    "art",
+    "ai"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What makes news trustworthy? What is fake news?"
+    },
+    {
+     "k": "Find out",
+     "t": "Interview family members for 3 real stories."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan sections: news, interview, sport, opinion, puzzles."
+    },
+    {
+     "k": "Make",
+     "t": "Write, edit and lay out your newspaper (paper or digital). Fact-check everything."
+    },
+    {
+     "k": "Reflect",
+     "t": "How did you check facts? What was hardest to write?"
+    }
+   ],
+   "share": "Publish and hand out your newspaper to family.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we express ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-app",
+   "band": 3,
+   "theme": "How the world works",
+   "em": "📱",
+   "title": "Design an app",
+   "question": "How could an app solve a real problem?",
+   "modules": [
+    "coding",
+    "ai",
+    "art",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What problem do people near you have? Interview them."
+    },
+    {
+     "k": "Find out",
+     "t": "Look at apps you know. What makes them easy to use?"
+    },
+    {
+     "k": "Plan",
+     "t": "Sketch screens on paper and write the algorithm for one feature."
+    },
+    {
+     "k": "Make",
+     "t": "Build a clickable paper prototype or a simple Scratch project. Test with 2 users."
+    },
+    {
+     "k": "Reflect",
+     "t": "What did users struggle with? What did you change?"
+    }
+   ],
+   "share": "Pitch your app like on a TV show, with your prototype.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How the world works",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-business",
+   "band": 3,
+   "theme": "How we organise ourselves",
+   "em": "💼",
+   "title": "Mini business",
+   "question": "How do businesses make a profit fairly?",
+   "modules": [
+    "money",
+    "maths",
+    "english",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What could you make or do that people want?"
+    },
+    {
+     "k": "Find out",
+     "t": "Survey 10 people about what they would buy and for how much."
+    },
+    {
+     "k": "Plan",
+     "t": "Make a business plan: costs, price, profit, logo."
+    },
+    {
+     "k": "Make",
+     "t": "Make a small batch and sell to family (or pretend-sell)."
+    },
+    {
+     "k": "Reflect",
+     "t": "Did you make a profit? Was your price fair?"
+    }
+   ],
+   "share": "Present your accounts and what you learned.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we organise ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-history",
+   "band": 3,
+   "theme": "Where we are in place and time",
+   "em": "🗺️",
+   "title": "History documentary",
+   "question": "How did the UAE change in 50 years?",
+   "modules": [
+    "world",
+    "english",
+    "arabic",
+    "ai"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What do you think was different 50 years ago?"
+    },
+    {
+     "k": "Find out",
+     "t": "Interview an older person and research old photos (primary sources)."
+    },
+    {
+     "k": "Plan",
+     "t": "Storyboard a 3-minute documentary: then, change, now."
+    },
+    {
+     "k": "Make",
+     "t": "Record narration and photos as a slideshow or video with a grown-up."
+    },
+    {
+     "k": "Reflect",
+     "t": "What sources did you trust most? Why?"
+    }
+   ],
+   "share": "Hold a film premiere for your family.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Where we are in place and time",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-ecosystem",
+   "band": 3,
+   "theme": "Sharing the planet",
+   "em": "🐢",
+   "title": "Protect a species",
+   "question": "How can we help an endangered UAE animal?",
+   "modules": [
+    "biology",
+    "world",
+    "english",
+    "art"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "Which UAE animals are endangered? Choose one (dugong, hawksbill turtle, Arabian leopard…)."
+    },
+    {
+     "k": "Find out",
+     "t": "Research its habitat, threats and conservation work."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a campaign: poster, fact sheet and one action."
+    },
+    {
+     "k": "Make",
+     "t": "Make your campaign and do your action (e.g. beach clean-up with family)."
+    },
+    {
+     "k": "Reflect",
+     "t": "What difference did your action make?"
+    }
+   ],
+   "share": "Present your campaign and invite your family to take action.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Sharing the planet",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-health",
+   "band": 3,
+   "theme": "Who we are",
+   "em": "🧘",
+   "title": "Wellbeing toolkit",
+   "question": "What helps people feel calm and happy?",
+   "modules": [
+    "feelings",
+    "health",
+    "biology",
+    "english"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What helps you when you feel stressed?"
+    },
+    {
+     "k": "Find out",
+     "t": "Research sleep, exercise, breathing, gratitude and kindness."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a toolkit with 6 strategies and how to use each."
+    },
+    {
+     "k": "Make",
+     "t": "Make the toolkit (cards or a booklet) and test each idea for a day."
+    },
+    {
+     "k": "Reflect",
+     "t": "Which strategy worked best for you? For your family?"
+    }
+   ],
+   "share": "Teach your family two strategies from your toolkit.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: Who we are",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  },
+  {
+   "id": "p3-arabic",
+   "band": 3,
+   "theme": "How we express ourselves",
+   "em": "🖋️",
+   "title": "Arabic Language Day festival",
+   "question": "Why is the Arabic language a treasure?",
+   "modules": [
+    "arabic",
+    "art",
+    "world",
+    "music"
+   ],
+   "steps": [
+    {
+     "k": "Wonder",
+     "t": "What do you love about Arabic? What do you find hard?"
+    },
+    {
+     "k": "Find out",
+     "t": "Research Arabic calligraphy, poetry, proverbs and English words from Arabic."
+    },
+    {
+     "k": "Plan",
+     "t": "Plan a mini festival for 18 December with 4 stations."
+    },
+    {
+     "k": "Make",
+     "t": "Make calligraphy art, a proverb wall and a poem to recite."
+    },
+    {
+     "k": "Reflect",
+     "t": "What did your guests learn? What did you learn?"
+    }
+   ],
+   "share": "Run your Arabic Language Day festival for family and friends.",
+   "tags": {
+    "ib": "PYP transdisciplinary theme: How we express ourselves",
+    "uae": "MoE cross-curricular project (inquiry and PBL)"
+   }
+  }
+ ]
+}

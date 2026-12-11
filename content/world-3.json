@@ -1,0 +1,3598 @@
+{
+ "module": "world",
+ "band": 3,
+ "units": [
+  {
+   "id": "u1",
+   "title": "The making of the UAE",
+   "skill": "history"
+  },
+  {
+   "id": "u2",
+   "title": "How the UAE is governed",
+   "skill": "civic"
+  },
+  {
+   "id": "u3",
+   "title": "From pearls to planets: the economy",
+   "skill": "uae"
+  },
+  {
+   "id": "u4",
+   "title": "Environment and sustainability",
+   "skill": "geography"
+  },
+  {
+   "id": "u5",
+   "title": "Ancient Arabia and archaeology",
+   "skill": "history"
+  },
+  {
+   "id": "u6",
+   "title": "Global citizens",
+   "skill": "cultures"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "world-3-01",
+   "unit": "u1",
+   "skill": "history",
+   "title": "The Trucial States",
+   "goal": "I can explain what the area was like before the union.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – Trucial States, the union of 1971, founding fathers, national symbols",
+    "uk": "KS2 History – a non-European society; chronology and change",
+    "us": "C3 D2.His.1–3.3-5 – chronology, change and continuity",
+    "cbse": "Social Science (EVS) Class 4–5 – our nation's history",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "Before 1971 the emirates were separate sheikhdoms called the Trucial States."
+    ],
+    [
+     "saqr",
+     "They had treaties (truces) with Britain, which handled their foreign affairs. Each ruler governed his own sheikhdom."
+    ],
+    [
+     "buddy",
+     "So no single country yet!"
+    ],
+    [
+     "saqr",
+     "In 1968 Britain announced it would leave. The rulers had to decide their future."
+    ]
+   ],
+   "scene": "🦅📜🏝️",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order.",
+    "items": [
+     "Separate sheikhdoms along the coast",
+     "Treaties with Britain (the Trucial States)",
+     "Britain announces it will leave (1968)",
+     "Rulers meet to plan a union",
+     "The UAE is formed (1971)"
+    ],
+    "explain": "From separate sheikhdoms to one nation."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why were they called the \"Trucial\" States?",
+     "choices": [
+      {
+       "t": "Because of truces (treaties) with Britain",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Because they had trucks",
+       "why": "Ha, no."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "In which year did Britain announce it would leave?",
+     "answer": 1968,
+     "explain": "1968; the union followed in 1971."
+    },
+    {
+     "type": "choice",
+     "q": "Before the union, each emirate…",
+     "choices": [
+      {
+       "t": "had its own ruler",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "was ruled from Dubai",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Map then and now",
+    "time": "20 min",
+    "materials": [
+     "Printed maps or a book"
+    ],
+    "steps": [
+     "Find an old map of the Trucial States with a grown-up.",
+     "Compare it with a map of the UAE today.",
+     "Write 2 changes you notice."
+    ]
+   },
+   "remember": "Before 1971 the emirates were the Trucial States, with treaties with Britain."
+  },
+  {
+   "id": "world-3-02",
+   "unit": "u1",
+   "skill": "history",
+   "title": "The union of 1971",
+   "goal": "I can explain how and when the UAE was formed.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – Trucial States, the union of 1971, founding fathers, national symbols",
+    "uk": "KS2 History – a non-European society; chronology and change",
+    "us": "C3 D2.His.1–3.3-5 – chronology, change and continuity",
+    "cbse": "Social Science (EVS) Class 4–5 – our nation's history",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "On 2 December 1971, six emirates joined to form the United Arab Emirates."
+    ],
+    [
+     "saqr",
+     "Ras Al Khaimah joined on 10 February 1972, making seven."
+    ],
+    [
+     "saqr",
+     "Sheikh Zayed of Abu Dhabi became the first President and Sheikh Rashid of Dubai the first Vice President."
+    ],
+    [
+     "buddy",
+     "Unity made them stronger!"
+    ]
+   ],
+   "scene": "🦅🤝🇦🇪",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order.",
+    "items": [
+     "Sheikh Zayed and Sheikh Rashid agree to work together (1968)",
+     "Six emirates form the UAE (2 Dec 1971)",
+     "Ras Al Khaimah joins (Feb 1972)",
+     "The UAE celebrates 50 years (2021)"
+    ],
+    "explain": "Union step by step."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many emirates formed the UAE on 2 December 1971?",
+     "answer": 6,
+     "explain": "Six; Ras Al Khaimah joined in 1972.",
+     "traps": {
+      "7": "Ras Al Khaimah joined a little later, in 1972."
+     }
+    },
+    {
+     "type": "choice",
+     "q": "The first President of the UAE was…",
+     "choices": [
+      {
+       "t": "Sheikh Zayed bin Sultan Al Nahyan",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Sheikh Rashid",
+       "why": "Sheikh Rashid was the first Vice President."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which emirate joined last?",
+     "choices": [
+      {
+       "t": "Ras Al Khaimah",
+       "ok": true,
+       "why": "In February 1972."
+      },
+      {
+       "t": "Dubai",
+       "why": "Dubai was a founder."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Union diorama",
+    "time": "30 min",
+    "materials": [
+     "A shoebox",
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Make a scene of the union day: flag, leaders, people celebrating.",
+     "Label the date.",
+     "Explain it to your family."
+    ]
+   },
+   "remember": "Six emirates formed the UAE on 2 December 1971; Ras Al Khaimah joined in 1972."
+  },
+  {
+   "id": "world-3-03",
+   "unit": "u1",
+   "skill": "history",
+   "title": "The founding fathers",
+   "goal": "I can describe the role of the rulers who founded the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – Trucial States, the union of 1971, founding fathers, national symbols",
+    "uk": "KS2 History – a non-European society; chronology and change",
+    "us": "C3 D2.His.1–3.3-5 – chronology, change and continuity",
+    "cbse": "Social Science (EVS) Class 4–5 – our nation's history",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "The rulers of the seven emirates are remembered as the founding fathers."
+    ],
+    [
+     "saqr",
+     "Sheikh Zayed shared Abu Dhabi's oil wealth to build roads, schools and hospitals across the country."
+    ],
+    [
+     "saqr",
+     "Sheikh Rashid built Dubai into a trading hub with ports and the World Trade Centre."
+    ],
+    [
+     "buddy",
+     "Leaders who think about everyone!"
+    ]
+   ],
+   "scene": "🦅👥🏗️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 things the founders did that helped people.",
+    "groups": [
+     {
+      "name": "Helped",
+      "em": "🏗️",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Built schools and hospitals",
+      "group": 0
+     },
+     {
+      "t": "Built roads and ports",
+      "group": 0
+     },
+     {
+      "t": "Gave free education to citizens",
+      "group": 0
+     },
+     {
+      "t": "Closed all the schools",
+      "group": -1,
+      "why": "They opened many!"
+     },
+     {
+      "t": "Stopped trade",
+      "group": -1,
+      "why": "They grew trade."
+     }
+    ],
+    "explain": "Schools, hospitals, roads, ports.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Sheikh Rashid is known for building…",
+     "choices": [
+      {
+       "t": "Dubai's ports and trade",
+       "ok": true,
+       "why": "Like Port Rashid and Jebel Ali."
+      },
+      {
+       "t": "the pyramids",
+       "why": "Those are in Egypt."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good leader…",
+     "choices": [
+      {
+       "t": "thinks about the needs of all people",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only thinks about himself",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why is Sheikh Zayed called \"Baba Zayed\"?",
+     "choices": [
+      {
+       "t": "He cared for the people like a father",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "He was everyone's real dad",
+       "why": "No, it shows love."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Leader qualities",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "List 5 qualities of a good leader.",
+     "Give an example of each from the founders.",
+     "Which quality do you have?"
+    ]
+   },
+   "remember": "The founding fathers used oil wealth to build schools, hospitals, roads and ports."
+  },
+  {
+   "id": "world-3-04",
+   "unit": "u1",
+   "skill": "history",
+   "title": "National symbols",
+   "goal": "I can explain the meaning of UAE national symbols.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – Trucial States, the union of 1971, founding fathers, national symbols",
+    "uk": "KS2 History – a non-European society; chronology and change",
+    "us": "C3 D2.His.1–3.3-5 – chronology, change and continuity",
+    "cbse": "Social Science (EVS) Class 4–5 – our nation's history",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "The flag: designed by Abdullah Mohammed Al Maainah in 1971."
+    ],
+    [
+     "saqr",
+     "The emblem: a golden falcon with seven stars for the seven emirates."
+    ],
+    [
+     "saqr",
+     "The anthem: \"Ishy Bilady\" (Long Live My Country)."
+    ],
+    [
+     "buddy",
+     "The falcon! That's me!"
+    ]
+   ],
+   "scene": "🦅🇦🇪⭐",
+   "activity": {
+    "type": "match",
+    "say": "Match each symbol to its fact.",
+    "pairs": [
+     [
+      "Flag",
+      "red, green, white and black"
+     ],
+     [
+      "Emblem",
+      "golden falcon with 7 stars"
+     ],
+     [
+      "Anthem",
+      "Ishy Bilady"
+     ],
+     [
+      "National bird",
+      "falcon"
+     ],
+     [
+      "National animal",
+      "Arabian oryx"
+     ]
+    ],
+    "explain": "Symbols of the UAE."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many stars are on the emblem?",
+     "answer": 7,
+     "explain": "One for each emirate."
+    },
+    {
+     "type": "choice",
+     "q": "\"Ishy Bilady\" means…",
+     "choices": [
+      {
+       "t": "Long live my country",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Good morning",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Flag Day is celebrated in…",
+     "choices": [
+      {
+       "t": "November",
+       "ok": true,
+       "why": "Flags fly across the country."
+      },
+      {
+       "t": "July",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Design an emblem",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Coloured pencils"
+    ],
+    "steps": [
+     "Design an emblem for your family.",
+     "Use symbols that stand for your values.",
+     "Explain each symbol."
+    ]
+   },
+   "remember": "Symbols: the flag, the falcon emblem with 7 stars, and the anthem Ishy Bilady."
+  },
+  {
+   "id": "world-3-05",
+   "unit": "u1",
+   "skill": "history",
+   "title": "Fifty years and beyond",
+   "goal": "I can describe how the UAE changed in 50 years and its plans for the next 50.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – Trucial States, the union of 1971, founding fathers, national symbols",
+    "uk": "KS2 History – a non-European society; chronology and change",
+    "us": "C3 D2.His.1–3.3-5 – chronology, change and continuity",
+    "cbse": "Social Science (EVS) Class 4–5 – our nation's history",
+    "ib": "PYP Where we are in place and time"
+   },
+   "story": [
+    [
+     "saqr",
+     "In 2021 the UAE celebrated 50 years."
+    ],
+    [
+     "saqr",
+     "From desert towns to modern cities, from pearls to planets."
+    ],
+    [
+     "saqr",
+     "The \"Principles of the 50\" plan the next 50 years: economy, people, innovation, good neighbours and peace."
+    ],
+    [
+     "buddy",
+     "What will the UAE be like when I grow up?"
+    ]
+   ],
+   "scene": "🦅5️⃣0️⃣🚀",
+   "activity": {
+    "type": "sort",
+    "say": "1971 or today?",
+    "bins": [
+     {
+      "name": "1971",
+      "em": "📻"
+     },
+     {
+      "name": "Today",
+      "em": "📱"
+     }
+    ],
+    "items": [
+     {
+      "t": "Few paved roads",
+      "bin": 0,
+      "why": "Roads were being built."
+     },
+     {
+      "t": "Few hospitals",
+      "bin": 0,
+      "why": "Now there are many."
+     },
+     {
+      "t": "Mostly small towns",
+      "bin": 0,
+      "why": "Yes."
+     },
+     {
+      "t": "A space programme",
+      "bin": 1,
+      "why": "The UAE now builds its own satellites!"
+     },
+     {
+      "t": "Metro and trams",
+      "bin": 1,
+      "why": "Today."
+     },
+     {
+      "t": "World-famous museums",
+      "bin": 1,
+      "why": "Louvre Abu Dhabi, Museum of the Future."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "The UAE was 50 years old in which year?",
+     "answer": 2021,
+     "explain": "1971 + 50 = 2021."
+    },
+    {
+     "type": "choice",
+     "q": "The plans for the next 50 years are called…",
+     "choices": [
+      {
+       "t": "the Principles of the 50",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the Rules of 5",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "One big change since 1971:",
+     "choices": [
+      {
+       "t": "Free schools for children everywhere",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "More camels in cities",
+       "why": "No!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Letter to the future",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "An envelope"
+    ],
+    "steps": [
+     "Write a letter to yourself in 2071, when the UAE is 100.",
+     "What do you hope has happened?",
+     "Seal it and keep it safe!"
+    ]
+   },
+   "remember": "The UAE changed hugely in 50 years and has plans for the next 50."
+  },
+  {
+   "id": "world-3-06",
+   "unit": "u2",
+   "skill": "civic",
+   "title": "A federation",
+   "goal": "I can explain what a federation is.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – civic studies: federal system, Federal Supreme Council, Federal National Council, citizenship and law",
+    "uk": "KS2 Citizenship – how government works, democracy, rule of law",
+    "us": "C3 D2.Civ.1–8.3-5 – government, civic virtues",
+    "cbse": "Social Science – local and national government",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE is a federation: seven emirates that share one national government but also keep their own local governments."
+    ],
+    [
+     "saqr",
+     "The federal government handles defence, foreign affairs, money, and education policy."
+    ],
+    [
+     "saqr",
+     "Each emirate handles local matters like city services."
+    ],
+    [
+     "buddy",
+     "Like a team with seven players and one captain!"
+    ]
+   ],
+   "scene": "🦅🏛️7️⃣",
+   "activity": {
+    "type": "sort",
+    "say": "Federal (whole country) or local (each emirate)?",
+    "bins": [
+     {
+      "name": "Federal",
+      "em": "🇦🇪"
+     },
+     {
+      "name": "Local",
+      "em": "🏙️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Defence and the armed forces",
+      "bin": 0,
+      "why": "Federal."
+     },
+     {
+      "t": "Foreign affairs (relations with other countries)",
+      "bin": 0,
+      "why": "Federal."
+     },
+     {
+      "t": "The currency (dirham)",
+      "bin": 0,
+      "why": "Federal."
+     },
+     {
+      "t": "City parks and roads",
+      "bin": 1,
+      "why": "Local municipality."
+     },
+     {
+      "t": "Local building permits",
+      "bin": 1,
+      "why": "Local."
+     },
+     {
+      "t": "Rubbish collection",
+      "bin": 1,
+      "why": "Local municipality."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A federation is…",
+     "choices": [
+      {
+       "t": "states sharing a national government",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "one city",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The capital of the federation is…",
+     "choices": [
+      {
+       "t": "Abu Dhabi",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Sharjah",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which other country is a federation?",
+     "choices": [
+      {
+       "t": "Germany, India or the USA",
+       "ok": true,
+       "why": "All federations!"
+      },
+      {
+       "t": "No other country",
+       "why": "Many are!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Who does what?",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "List 5 services you use (roads, schools, parks…).",
+     "Guess: federal or local?",
+     "Check with a grown-up or online."
+    ]
+   },
+   "remember": "A federation shares a national government while each emirate keeps local powers."
+  },
+  {
+   "id": "world-3-07",
+   "unit": "u2",
+   "skill": "civic",
+   "title": "Leaders and councils",
+   "goal": "I can name the main parts of the UAE government.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – civic studies: federal system, Federal Supreme Council, Federal National Council, citizenship and law",
+    "uk": "KS2 Citizenship – how government works, democracy, rule of law",
+    "us": "C3 D2.Civ.1–8.3-5 – government, civic virtues",
+    "cbse": "Social Science – local and national government",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "The Federal Supreme Council is made up of the seven rulers. It is the highest authority and elects the President."
+    ],
+    [
+     "saqr",
+     "The Council of Ministers (the Cabinet) runs the government, led by the Prime Minister."
+    ],
+    [
+     "saqr",
+     "The Federal National Council (FNC) has 40 members. It discusses laws and gives advice."
+    ],
+    [
+     "saqr",
+     "The President today is Sheikh Mohamed bin Zayed Al Nahyan."
+    ]
+   ],
+   "scene": "🦅🏛️👥",
+   "activity": {
+    "type": "match",
+    "say": "Match each body to its role.",
+    "pairs": [
+     [
+      "Federal Supreme Council",
+      "the seven rulers; elects the President"
+     ],
+     [
+      "Council of Ministers",
+      "runs the government day to day"
+     ],
+     [
+      "Federal National Council",
+      "discusses laws, 40 members"
+     ],
+     [
+      "Federal courts",
+      "judge cases by the law"
+     ]
+    ],
+    "explain": "Each part has a job."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many members does the Federal National Council have?",
+     "answer": 40,
+     "explain": "40 members."
+    },
+    {
+     "type": "choice",
+     "q": "Who elects the UAE President?",
+     "choices": [
+      {
+       "t": "The Federal Supreme Council",
+       "ok": true,
+       "why": "The seven rulers."
+      },
+      {
+       "t": "Only children",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who is the President of the UAE today?",
+     "choices": [
+      {
+       "t": "Sheikh Mohamed bin Zayed Al Nahyan",
+       "ok": true,
+       "why": "Since 2022."
+      },
+      {
+       "t": "Sheikh Zayed",
+       "why": "He was the first President (1971–2004)."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mock council",
+    "time": "20 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Hold a family council about a real issue.",
+     "Each person speaks; listen to all.",
+     "Decide together, then explain why."
+    ]
+   },
+   "remember": "Federal Supreme Council (rulers), Cabinet (government), FNC (40 members), courts."
+  },
+  {
+   "id": "world-3-08",
+   "unit": "u2",
+   "skill": "civic",
+   "title": "Laws and why they matter",
+   "goal": "I can explain how laws protect people.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – civic studies: federal system, Federal Supreme Council, Federal National Council, citizenship and law",
+    "uk": "KS2 Citizenship – how government works, democracy, rule of law",
+    "us": "C3 D2.Civ.1–8.3-5 – government, civic virtues",
+    "cbse": "Social Science – local and national government",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Laws are rules for a whole country. They protect people, property and the environment."
+    ],
+    [
+     "saqr",
+     "In the UAE, laws protect children's rights (Wadeema's Law, 2016), keep roads safe, and protect animals and nature."
+    ],
+    [
+     "buddy",
+     "Even littering has a fine!"
+    ],
+    [
+     "saqr",
+     "Good citizens follow laws and respect them."
+    ]
+   ],
+   "scene": "🦅⚖️🛡️",
+   "activity": {
+    "type": "match",
+    "say": "Match each law to what it protects.",
+    "pairs": [
+     [
+      "Child protection law",
+      "children's safety and rights"
+     ],
+     [
+      "Traffic laws",
+      "people on roads"
+     ],
+     [
+      "Anti-littering rules",
+      "clean public places"
+     ],
+     [
+      "Wildlife laws",
+      "animals and nature"
+     ]
+    ],
+    "explain": "Laws protect people and places."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Wadeema's Law protects…",
+     "choices": [
+      {
+       "t": "children's rights",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "camels",
+       "why": "There are other laws for animals."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A fine is…",
+     "choices": [
+      {
+       "t": "money paid for breaking a rule",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a prize",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Laws are made to…",
+     "choices": [
+      {
+       "t": "protect everyone",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "stop all fun",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Law spotter",
+    "time": "1 day",
+    "materials": [
+     "Eyes!"
+    ],
+    "steps": [
+     "Spot signs that show laws: speed limits, no littering, no smoking.",
+     "Write down 5.",
+     "Explain who each one protects."
+    ]
+   },
+   "remember": "Laws protect people, property, children and nature."
+  },
+  {
+   "id": "world-3-09",
+   "unit": "u2",
+   "skill": "civic",
+   "title": "Being a good citizen",
+   "goal": "I can describe the responsibilities of a good citizen or resident.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – civic studies: federal system, Federal Supreme Council, Federal National Council, citizenship and law",
+    "uk": "KS2 Citizenship – how government works, democracy, rule of law",
+    "us": "C3 D2.Civ.1–8.3-5 – government, civic virtues",
+    "cbse": "Social Science – local and national government",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "Good citizens and residents follow the law, respect others, and help their community."
+    ],
+    [
+     "saqr",
+     "They protect the environment, volunteer, and share ideas politely."
+    ],
+    [
+     "buddy",
+     "Even children can be great citizens!"
+    ]
+   ],
+   "scene": "🦅🧑‍🤝‍🧑🏅",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 actions of a good citizen.",
+    "groups": [
+     {
+      "name": "Good citizen",
+      "em": "🏅",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Volunteering in a clean-up",
+      "group": 0
+     },
+     {
+      "t": "Respecting people of all cultures",
+      "group": 0
+     },
+     {
+      "t": "Following traffic rules",
+      "group": 0
+     },
+     {
+      "t": "Saving water and energy",
+      "group": 0
+     },
+     {
+      "t": "Damaging park benches",
+      "group": -1,
+      "why": "That harms everyone."
+     },
+     {
+      "t": "Ignoring a neighbour in need",
+      "group": -1,
+      "why": "Help when you can."
+     }
+    ],
+    "explain": "Respect, rules, helping, saving.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Volunteering means…",
+     "choices": [
+      {
+       "t": "helping without pay",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "getting a salary",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Children can help the community by…",
+     "choices": [
+      {
+       "t": "joining clean-ups and helping neighbours",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "nothing",
+       "why": "Lots of ways!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good citizen online…",
+     "choices": [
+      {
+       "t": "is kind and checks facts before sharing",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "shares rumours",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Citizen challenge",
+    "time": "1 week",
+    "materials": [
+     "A chart"
+    ],
+    "steps": [
+     "Choose 3 citizen actions for the week.",
+     "Tick them off each day.",
+     "Report back on Friday."
+    ]
+   },
+   "remember": "Good citizens follow laws, respect others and help their community."
+  },
+  {
+   "id": "world-3-10",
+   "unit": "u2",
+   "skill": "civic",
+   "title": "Women in leadership",
+   "goal": "I can describe the roles of women in UAE leadership and society.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – civic studies: federal system, Federal Supreme Council, Federal National Council, citizenship and law",
+    "uk": "KS2 Citizenship – how government works, democracy, rule of law",
+    "us": "C3 D2.Civ.1–8.3-5 – government, civic virtues",
+    "cbse": "Social Science – local and national government",
+    "ib": "PYP How we organise ourselves"
+   },
+   "story": [
+    [
+     "saqr",
+     "In the UAE, women serve as ministers, ambassadors, pilots, engineers, scientists and doctors."
+    ],
+    [
+     "saqr",
+     "Since 2019, women hold half the seats in the Federal National Council."
+    ],
+    [
+     "saqr",
+     "Sarah Al Amiri led the science team of the Hope Probe to Mars."
+    ],
+    [
+     "buddy",
+     "Anyone can lead!"
+    ]
+   ],
+   "scene": "🦅👩‍🔬👩‍✈️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 true facts.",
+    "groups": [
+     {
+      "name": "True",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Women hold half the FNC seats",
+      "group": 0
+     },
+     {
+      "t": "Women serve as government ministers",
+      "group": 0
+     },
+     {
+      "t": "Sarah Al Amiri led Hope Probe science",
+      "group": 0
+     },
+     {
+      "t": "Only men can be scientists",
+      "group": -1,
+      "why": "Not true!"
+     },
+     {
+      "t": "Girls can't study engineering",
+      "group": -1,
+      "why": "Many do!"
+     }
+    ],
+    "explain": "Women lead in every field.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What share of FNC seats do women hold?",
+     "choices": [
+      {
+       "t": "Half (50%)",
+       "ok": true,
+       "why": "Since 2019."
+      },
+      {
+       "t": "None",
+       "why": "Wrong."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Sarah Al Amiri is known for…",
+     "choices": [
+      {
+       "t": "leading Hope Probe science",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "designing the flag",
+       "why": "That was Abdullah Al Maainah."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Equal opportunity means…",
+     "choices": [
+      {
+       "t": "everyone can follow their dreams",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "some jobs are only for boys",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Inspiring person",
+    "time": "20 min",
+    "materials": [
+     "Books or a website, with a grown-up"
+    ],
+    "steps": [
+     "Research an inspiring woman from the UAE or your culture.",
+     "Write 5 facts.",
+     "Present them to your family."
+    ]
+   },
+   "remember": "Women in the UAE lead in government, science and every field."
+  },
+  {
+   "id": "world-3-11",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "The discovery of oil",
+   "goal": "I can explain how oil changed the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – economic development: oil, diversification, trade, tourism, innovation and space (UAE Vision)",
+    "uk": "KS2 Geography – economic activity, trade links, natural resources",
+    "us": "C3 D2.Eco.1–14.3-5 – resources, trade, choices",
+    "cbse": "Social Science – resources and economy",
+    "ib": "PYP How we organise ourselves – economic activity"
+   },
+   "story": [
+    [
+     "saqr",
+     "In 1958, oil was found under the sea off Abu Dhabi. The first exports were in 1962."
+    ],
+    [
+     "saqr",
+     "Oil money built roads, schools, hospitals, water and electricity."
+    ],
+    [
+     "buddy",
+     "Oil changed everything!"
+    ],
+    [
+     "saqr",
+     "But oil will not last forever. That's why the UAE is building other industries."
+    ]
+   ],
+   "scene": "🦅🛢️🏗️",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order.",
+    "items": [
+     "Pearling declines (1930s)",
+     "Oil discovered off Abu Dhabi (1958)",
+     "First oil exports (1962)",
+     "UAE formed (1971)",
+     "Big push to diversify (today)"
+    ],
+    "explain": "From pearls to oil to new industries."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "In which year was oil discovered off Abu Dhabi?",
+     "answer": 1958,
+     "explain": "1958, at the Umm Shaif field."
+    },
+    {
+     "type": "choice",
+     "q": "Oil money was used to build…",
+     "choices": [
+      {
+       "t": "schools, hospitals and roads",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "more pearling boats",
+       "why": "Pearling had already declined."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why does the UAE want other industries?",
+     "choices": [
+      {
+       "t": "Oil will not last forever",
+       "ok": true,
+       "why": "Yes, and the world needs cleaner energy."
+      },
+      {
+       "t": "Oil is too popular",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Oil in our lives",
+    "time": "15 min",
+    "materials": [
+     "Your home"
+    ],
+    "steps": [
+     "Find 5 things made from oil (plastic, fuel, some clothes…).",
+     "Which could be replaced by something else?",
+     "Talk about it at dinner."
+    ]
+   },
+   "remember": "Oil, found in 1958, paid for the UAE's development. Now it is diversifying."
+  },
+  {
+   "id": "world-3-12",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Diversifying the economy",
+   "goal": "I can explain economic diversification with UAE examples.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – economic development: oil, diversification, trade, tourism, innovation and space (UAE Vision)",
+    "uk": "KS2 Geography – economic activity, trade links, natural resources",
+    "us": "C3 D2.Eco.1–14.3-5 – resources, trade, choices",
+    "cbse": "Social Science – resources and economy",
+    "ib": "PYP How we organise ourselves – economic activity"
+   },
+   "story": [
+    [
+     "saqr",
+     "Diversify means \"don't put all your eggs in one basket\"."
+    ],
+    [
+     "saqr",
+     "The UAE now earns from trade (Jebel Ali port), tourism, aviation (Emirates, Etihad), finance, technology and renewable energy."
+    ],
+    [
+     "buddy",
+     "So if oil prices fall, other industries keep the country strong!"
+    ]
+   ],
+   "scene": "🦅🧺🥚",
+   "activity": {
+    "type": "match",
+    "say": "Match each industry to an example.",
+    "pairs": [
+     [
+      "Trade",
+      "Jebel Ali Port"
+     ],
+     [
+      "Aviation",
+      "Emirates and Etihad airlines"
+     ],
+     [
+      "Tourism",
+      "hotels, museums and beaches"
+     ],
+     [
+      "Renewable energy",
+      "Masdar and solar parks"
+     ],
+     [
+      "Space",
+      "Mohammed bin Rashid Space Centre"
+     ]
+    ],
+    "explain": "Many baskets, many eggs."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"Diversify\" means…",
+     "choices": [
+      {
+       "t": "spread out into many areas",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "do only one thing",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why is diversification smart?",
+     "choices": [
+      {
+       "t": "If one industry struggles, others help",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "It makes things boring",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Jebel Ali is a famous…",
+     "choices": [
+      {
+       "t": "port",
+       "ok": true,
+       "why": "One of the biggest in the world."
+      },
+      {
+       "t": "mountain",
+       "why": "Its name means mountain, but it's a port!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family business plan",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Invent a small family business.",
+     "Think of 3 different products or services so you are diversified.",
+     "Draw a logo!"
+    ]
+   },
+   "remember": "Diversifying means many industries: trade, tourism, aviation, energy, space."
+  },
+  {
+   "id": "world-3-13",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Trade and the world",
+   "goal": "I can explain imports, exports and why the UAE is a trade hub.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – economic development: oil, diversification, trade, tourism, innovation and space (UAE Vision)",
+    "uk": "KS2 Geography – economic activity, trade links, natural resources",
+    "us": "C3 D2.Eco.1–14.3-5 – resources, trade, choices",
+    "cbse": "Social Science – resources and economy",
+    "ib": "PYP How we organise ourselves – economic activity"
+   },
+   "story": [
+    [
+     "saqr",
+     "Imports are goods a country buys from abroad. Exports are goods it sells."
+    ],
+    [
+     "saqr",
+     "The UAE sits between Europe, Asia and Africa, so ships and planes stop here. That makes it a hub."
+    ],
+    [
+     "buddy",
+     "Dubai has been a trading town for hundreds of years!"
+    ]
+   ],
+   "scene": "🦅🚢✈️",
+   "activity": {
+    "type": "sort",
+    "say": "Import or export for the UAE?",
+    "bins": [
+     {
+      "name": "Import (bought in)",
+      "em": "⬇️"
+     },
+     {
+      "name": "Export (sold out)",
+      "em": "⬆️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Rice from India",
+      "bin": 0,
+      "why": "Imported."
+     },
+     {
+      "t": "Cars from Japan",
+      "bin": 0,
+      "why": "Imported."
+     },
+     {
+      "t": "Apples from other countries",
+      "bin": 0,
+      "why": "Imported."
+     },
+     {
+      "t": "Oil sold to Asia",
+      "bin": 1,
+      "why": "Exported."
+     },
+     {
+      "t": "Aluminium from UAE smelters",
+      "bin": 1,
+      "why": "Exported."
+     },
+     {
+      "t": "Dates grown in the UAE",
+      "bin": 1,
+      "why": "Some are exported."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A trade hub is…",
+     "choices": [
+      {
+       "t": "a place where lots of trade routes meet",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of boat",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The UAE is a hub because it is…",
+     "choices": [
+      {
+       "t": "between Europe, Asia and Africa",
+       "ok": true,
+       "why": "Great location."
+      },
+      {
+       "t": "near the North Pole",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Re-export means…",
+     "choices": [
+      {
+       "t": "buying goods and selling them on to other countries",
+       "ok": true,
+       "why": "Dubai does a lot of this."
+      },
+      {
+       "t": "throwing goods away",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Label detective",
+    "time": "15 min",
+    "materials": [
+     "Food and products at home"
+    ],
+    "steps": [
+     "Check labels: where was each thing made?",
+     "Mark the countries on a map.",
+     "How far did your breakfast travel?"
+    ]
+   },
+   "remember": "Imports come in, exports go out. The UAE is a hub between continents."
+  },
+  {
+   "id": "world-3-14",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Reaching for space",
+   "goal": "I can describe the UAE's achievements in space.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – economic development: oil, diversification, trade, tourism, innovation and space (UAE Vision)",
+    "uk": "KS2 Geography – economic activity, trade links, natural resources",
+    "us": "C3 D2.Eco.1–14.3-5 – resources, trade, choices",
+    "cbse": "Social Science – resources and economy",
+    "ib": "PYP How we organise ourselves – economic activity"
+   },
+   "story": [
+    [
+     "saqr",
+     "In 2019, Hazza Al Mansouri became the first Emirati in space, on the International Space Station."
+    ],
+    [
+     "saqr",
+     "In 2021, the Hope Probe reached Mars to study its weather."
+    ],
+    [
+     "saqr",
+     "In 2023, Sultan Al Neyadi spent six months on the ISS and did the first spacewalk by an Arab astronaut."
+    ],
+    [
+     "buddy",
+     "From falcons to rockets!"
+    ]
+   ],
+   "scene": "🦅🚀🪐",
+   "activity": {
+    "type": "order",
+    "say": "Put these space milestones in order.",
+    "items": [
+     "First UAE-built satellite KhalifaSat launched (2018)",
+     "Hazza Al Mansouri goes to space (2019)",
+     "Hope Probe reaches Mars (2021)",
+     "Sultan Al Neyadi's long mission and spacewalk (2023)"
+    ],
+    "explain": "The UAE's space story."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The Hope Probe studies…",
+     "choices": [
+      {
+       "t": "Mars's weather and atmosphere",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the Moon's cheese",
+       "why": "Ha!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The first Emirati in space was…",
+     "choices": [
+      {
+       "t": "Hazza Al Mansouri",
+       "ok": true,
+       "why": "In 2019."
+      },
+      {
+       "t": "Sultan Al Neyadi",
+       "why": "He went in 2023."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why explore space?",
+     "choices": [
+      {
+       "t": "To learn, inspire and build new technology",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Just for fun",
+       "why": "It's fun AND useful!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mission patch",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Design a patch for your own space mission.",
+     "Where would you go? What would you study?",
+     "Write your mission goal."
+    ]
+   },
+   "remember": "Hazza Al Mansouri (2019), Hope Probe at Mars (2021), Sultan Al Neyadi spacewalk (2023)."
+  },
+  {
+   "id": "world-3-15",
+   "unit": "u3",
+   "skill": "uae",
+   "title": "Jobs of the future",
+   "goal": "I can think about future jobs and the skills they need.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – economic development: oil, diversification, trade, tourism, innovation and space (UAE Vision)",
+    "uk": "KS2 Geography – economic activity, trade links, natural resources",
+    "us": "C3 D2.Eco.1–14.3-5 – resources, trade, choices",
+    "cbse": "Social Science – resources and economy",
+    "ib": "PYP How we organise ourselves – economic activity"
+   },
+   "story": [
+    [
+     "saqr",
+     "Many future jobs don't exist yet!"
+    ],
+    [
+     "saqr",
+     "Skills that will matter: creativity, problem-solving, teamwork, coding, kindness and lifelong learning."
+    ],
+    [
+     "saqr",
+     "The UAE has a Minister of State for Artificial Intelligence, the first in the world (2017)."
+    ],
+    [
+     "buddy",
+     "I want to be a robot vet!"
+    ]
+   ],
+   "scene": "🦅🤖🧑‍💻",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 skills that will matter in future jobs.",
+    "groups": [
+     {
+      "name": "Future skills",
+      "em": "⭐",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Creativity",
+      "group": 0
+     },
+     {
+      "t": "Problem-solving",
+      "group": 0
+     },
+     {
+      "t": "Teamwork",
+      "group": 0
+     },
+     {
+      "t": "Learning new things",
+      "group": 0
+     },
+     {
+      "t": "Never changing your mind",
+      "group": -1,
+      "why": "Flexibility matters!"
+     },
+     {
+      "t": "Avoiding all mistakes",
+      "group": -1,
+      "why": "Mistakes help you learn."
+     }
+    ],
+    "explain": "Creativity, problem-solving, teamwork, learning.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In 2017 the UAE appointed the world's first minister for…",
+     "choices": [
+      {
+       "t": "Artificial Intelligence",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Ice cream",
+       "why": "Ha!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Lifelong learning means…",
+     "choices": [
+      {
+       "t": "always keep learning",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "stop learning after school",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which job might be new in the future?",
+     "choices": [
+      {
+       "t": "Space tourism guide",
+       "ok": true,
+       "why": "Maybe!"
+      },
+      {
+       "t": "None",
+       "why": "Many new jobs will appear."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Future me",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Invent a job that doesn't exist yet.",
+     "What does the person do all day?",
+     "What skills do they need? Start practising one!"
+    ]
+   },
+   "remember": "Future jobs need creativity, problem-solving, teamwork and lifelong learning."
+  },
+  {
+   "id": "world-3-16",
+   "unit": "u4",
+   "skill": "geography",
+   "title": "Ecosystems of the UAE",
+   "goal": "I can describe UAE ecosystems and their wildlife.",
+   "tags": {
+    "uae": "MoE Social Studies / Science Grades 4–5 – UAE ecosystems, conservation, water and energy, UAE Net Zero 2050",
+    "uk": "KS2 Geography – physical geography, environmental change, sustainability",
+    "us": "C3 D2.Geo.4–10 – human-environment interaction",
+    "cbse": "EVS – environment and conservation",
+    "ib": "PYP Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE has many ecosystems: desert, mountains, mangroves, coral reefs and wadis."
+    ],
+    [
+     "saqr",
+     "Mangroves protect coasts and are nurseries for fish. Coral reefs shelter turtles and dugongs."
+    ],
+    [
+     "buddy",
+     "Abu Dhabi has one of the largest groups of dugongs in the world!"
+    ]
+   ],
+   "scene": "🦅🌿🐢",
+   "activity": {
+    "type": "match",
+    "say": "Match the animal to its ecosystem.",
+    "pairs": [
+     [
+      "Arabian oryx",
+      "desert"
+     ],
+     [
+      "Arabian tahr",
+      "Hajar mountains"
+     ],
+     [
+      "Dugong",
+      "seagrass and coast"
+     ],
+     [
+      "Hawksbill turtle",
+      "coral reefs"
+     ],
+     [
+      "Flamingo",
+      "wetlands like Ras Al Khor"
+     ]
+    ],
+    "explain": "Each ecosystem has its own wildlife."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Mangroves are important because…",
+     "choices": [
+      {
+       "t": "they protect coasts and shelter baby fish",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "they are good for building houses",
+       "why": "Cutting them harms nature."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A dugong eats…",
+     "choices": [
+      {
+       "t": "seagrass",
+       "ok": true,
+       "why": "They are \"sea cows\"."
+      },
+      {
+       "t": "camels",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Ras Al Khor in Dubai is famous for…",
+     "choices": [
+      {
+       "t": "flamingos",
+       "ok": true,
+       "why": "A wildlife sanctuary."
+      },
+      {
+       "t": "penguins",
+       "why": "No penguins here."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Ecosystem box",
+    "time": "30 min",
+    "materials": [
+     "A shoebox",
+     "Craft materials"
+    ],
+    "steps": [
+     "Build one UAE ecosystem in a box.",
+     "Add 3 animals and 2 plants.",
+     "Label how they depend on each other."
+    ]
+   },
+   "remember": "The UAE has deserts, mountains, mangroves and reefs, each with its own wildlife."
+  },
+  {
+   "id": "world-3-17",
+   "unit": "u4",
+   "skill": "geography",
+   "title": "Saving the Arabian oryx",
+   "goal": "I can explain how conservation saved the oryx.",
+   "tags": {
+    "uae": "MoE Social Studies / Science Grades 4–5 – UAE ecosystems, conservation, water and energy, UAE Net Zero 2050",
+    "uk": "KS2 Geography – physical geography, environmental change, sustainability",
+    "us": "C3 D2.Geo.4–10 – human-environment interaction",
+    "cbse": "EVS – environment and conservation",
+    "ib": "PYP Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "By 1972 the Arabian oryx was extinct in the wild because of hunting."
+    ],
+    [
+     "saqr",
+     "Sheikh Zayed and others started breeding programmes. Oryx were released back into protected areas."
+    ],
+    [
+     "buddy",
+     "Today there are thousands again!"
+    ],
+    [
+     "saqr",
+     "It was the first animal to go from \"extinct in the wild\" back to \"vulnerable\" on the IUCN Red List."
+    ]
+   ],
+   "scene": "🦅🦌💚",
+   "activity": {
+    "type": "order",
+    "say": "Put the oryx story in order.",
+    "items": [
+     "Oryx hunted heavily",
+     "Extinct in the wild (1972)",
+     "Breeding in protected centres",
+     "Released into reserves",
+     "Population recovers"
+    ],
+    "explain": "A conservation success."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why did the oryx disappear in the wild?",
+     "choices": [
+      {
+       "t": "Over-hunting",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Too much rain",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Conservation means…",
+     "choices": [
+      {
+       "t": "protecting nature and wildlife",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "using everything up",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The oryx is a success story because…",
+     "choices": [
+      {
+       "t": "it was brought back from extinction in the wild",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "it learned to fly",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Endangered poster",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Choose an endangered animal.",
+     "Explain why it is in danger and how to help.",
+     "Share your poster."
+    ]
+   },
+   "remember": "The Arabian oryx was saved from extinction by breeding and protection."
+  },
+  {
+   "id": "world-3-18",
+   "unit": "u4",
+   "skill": "geography",
+   "title": "Water: our most precious resource",
+   "goal": "I can explain where UAE water comes from and how to save it.",
+   "tags": {
+    "uae": "MoE Social Studies / Science Grades 4–5 – UAE ecosystems, conservation, water and energy, UAE Net Zero 2050",
+    "uk": "KS2 Geography – physical geography, environmental change, sustainability",
+    "us": "C3 D2.Geo.4–10 – human-environment interaction",
+    "cbse": "EVS – environment and conservation",
+    "ib": "PYP Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE gets very little rain. Most drinking water comes from desalination: removing salt from seawater."
+    ],
+    [
+     "saqr",
+     "Desalination uses a lot of energy. Groundwater is limited and slow to refill."
+    ],
+    [
+     "buddy",
+     "So every drop counts!"
+    ]
+   ],
+   "scene": "🦅💧🧂",
+   "activity": {
+    "type": "order",
+    "say": "Put desalination in order.",
+    "items": [
+     "Pump seawater in",
+     "Remove salt (by heating or by filtering)",
+     "Clean and add minerals",
+     "Pipe it to homes"
+    ],
+    "explain": "From sea to tap."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Most UAE drinking water comes from…",
+     "choices": [
+      {
+       "t": "desalinated seawater",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "rivers",
+       "why": "The UAE has no permanent rivers."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Desalination needs a lot of…",
+     "choices": [
+      {
+       "t": "energy",
+       "ok": true,
+       "why": "Yes, so saving water saves energy too."
+      },
+      {
+       "t": "sand",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "A shower uses about 10 litres a minute. A 5-minute shower uses how many litres?",
+     "answer": 50,
+     "explain": "10 × 5 = 50 litres."
+    }
+   ],
+   "home": {
+    "title": "Water audit",
+    "time": "1 day",
+    "materials": [
+     "A notebook"
+    ],
+    "steps": [
+     "Count how many times your family uses water today.",
+     "Find 3 ways to save water.",
+     "Try them for a week."
+    ]
+   },
+   "remember": "Most UAE water is desalinated seawater, which needs lots of energy. Every drop counts."
+  },
+  {
+   "id": "world-3-19",
+   "unit": "u4",
+   "skill": "geography",
+   "title": "Clean energy",
+   "goal": "I can compare fossil fuels with renewable energy.",
+   "tags": {
+    "uae": "MoE Social Studies / Science Grades 4–5 – UAE ecosystems, conservation, water and energy, UAE Net Zero 2050",
+    "uk": "KS2 Geography – physical geography, environmental change, sustainability",
+    "us": "C3 D2.Geo.4–10 – human-environment interaction",
+    "cbse": "EVS – environment and conservation",
+    "ib": "PYP Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "Fossil fuels (oil, gas, coal) release carbon dioxide, which warms the planet."
+    ],
+    [
+     "saqr",
+     "Renewable energy (sun, wind) doesn't run out and is cleaner."
+    ],
+    [
+     "saqr",
+     "The UAE has huge solar parks and Barakah, a nuclear power plant, and aims for Net Zero by 2050."
+    ],
+    [
+     "buddy",
+     "The UAE hosted the COP28 climate conference in 2023!"
+    ]
+   ],
+   "scene": "🦅☀️⚡",
+   "activity": {
+    "type": "sort",
+    "say": "Renewable or fossil fuel?",
+    "bins": [
+     {
+      "name": "Renewable ♻️",
+      "em": "♻️"
+     },
+     {
+      "name": "Fossil fuel 🛢️",
+      "em": "🛢️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Solar",
+      "bin": 0,
+      "why": "The sun won't run out."
+     },
+     {
+      "t": "Wind",
+      "bin": 0,
+      "why": "Renewable."
+     },
+     {
+      "t": "Hydro (water)",
+      "bin": 0,
+      "why": "Renewable."
+     },
+     {
+      "t": "Oil",
+      "bin": 1,
+      "why": "Fossil fuel."
+     },
+     {
+      "t": "Natural gas",
+      "bin": 1,
+      "why": "Fossil fuel."
+     },
+     {
+      "t": "Coal",
+      "bin": 1,
+      "why": "Fossil fuel."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why is solar energy great for the UAE?",
+     "choices": [
+      {
+       "t": "Lots of sunshine all year",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "It rains a lot",
+       "why": "It rarely rains."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "The UAE aims for Net Zero by which year?",
+     "answer": 2050,
+     "explain": "Net Zero 2050."
+    },
+    {
+     "type": "choice",
+     "q": "Net Zero means…",
+     "choices": [
+      {
+       "t": "not adding extra greenhouse gases overall",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "zero electricity",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Energy saver",
+    "time": "1 week",
+    "materials": [
+     "A chart"
+    ],
+    "steps": [
+     "Turn off lights and devices when not in use.",
+     "Set the AC a little warmer (24°C).",
+     "Track what you saved."
+    ]
+   },
+   "remember": "Renewables like solar are cleaner. The UAE aims for Net Zero by 2050."
+  },
+  {
+   "id": "world-3-20",
+   "unit": "u4",
+   "skill": "geography",
+   "title": "Waste and the 5 Rs",
+   "goal": "I can apply refuse, reduce, reuse, repurpose and recycle.",
+   "tags": {
+    "uae": "MoE Social Studies / Science Grades 4–5 – UAE ecosystems, conservation, water and energy, UAE Net Zero 2050",
+    "uk": "KS2 Geography – physical geography, environmental change, sustainability",
+    "us": "C3 D2.Geo.4–10 – human-environment interaction",
+    "cbse": "EVS – environment and conservation",
+    "ib": "PYP Sharing the planet"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UAE produces a lot of waste per person. We can change that!"
+    ],
+    [
+     "saqr",
+     "The 5 Rs: Refuse what you don't need, Reduce, Reuse, Repurpose, Recycle."
+    ],
+    [
+     "buddy",
+     "Refuse a plastic straw, reuse a bottle, recycle a can!"
+    ]
+   ],
+   "scene": "🦅♻️🗑️",
+   "activity": {
+    "type": "order",
+    "say": "Put the 5 Rs in order, best first.",
+    "items": [
+     "Refuse",
+     "Reduce",
+     "Reuse",
+     "Repurpose",
+     "Recycle"
+    ],
+    "explain": "Refusing is best; recycling is the last step."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which R is best?",
+     "choices": [
+      {
+       "t": "Refuse",
+       "ok": true,
+       "why": "If you don't take it, there is no waste."
+      },
+      {
+       "t": "Recycle",
+       "why": "Good, but it still uses energy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Using a jar as a pencil pot is…",
+     "choices": [
+      {
+       "t": "repurpose",
+       "ok": true,
+       "why": "A new use!"
+      },
+      {
+       "t": "refuse",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Single-use plastic bags…",
+     "choices": [
+      {
+       "t": "are now charged for or banned in the UAE",
+       "ok": true,
+       "why": "Yes, to cut waste."
+      },
+      {
+       "t": "are free forever",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Waste-free day",
+    "time": "1 day",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Try a waste-free day: reusable bottles, lunch boxes, no plastic bags.",
+     "Collect any waste you do make.",
+     "How small can you make the pile?"
+    ]
+   },
+   "remember": "Refuse, reduce, reuse, repurpose, recycle. Refusing is best."
+  },
+  {
+   "id": "world-3-21",
+   "unit": "u5",
+   "skill": "history",
+   "title": "How we know about the past",
+   "goal": "I can explain how archaeologists use evidence.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – archaeology of the UAE: Jebel Faya, Umm an-Nar, Hili, Mleiha, Sir Bani Yas, Julfar, arrival of Islam",
+    "uk": "KS2 History – Stone Age to Iron Age; early civilisations; how we know about the past",
+    "us": "C3 D2.His.9–14 – sources and evidence",
+    "cbse": "Social Science – early humans and civilisations",
+    "ib": "PYP Where we are in place and time – evidence"
+   },
+   "story": [
+    [
+     "saqr",
+     "Archaeologists dig carefully to find objects called artefacts: tools, pottery, jewellery, bones."
+    ],
+    [
+     "saqr",
+     "Each layer of soil is like a page in a history book: deeper usually means older."
+    ],
+    [
+     "buddy",
+     "Like detectives of the past!"
+    ]
+   ],
+   "scene": "🦅⛏️🏺",
+   "activity": {
+    "type": "sort",
+    "say": "Primary source (from the time) or secondary source (made later)?",
+    "bins": [
+     {
+      "name": "Primary",
+      "em": "🏺"
+     },
+     {
+      "name": "Secondary",
+      "em": "📘"
+     }
+    ],
+    "items": [
+     {
+      "t": "An ancient pot",
+      "bin": 0,
+      "why": "Made at the time."
+     },
+     {
+      "t": "An old letter",
+      "bin": 0,
+      "why": "Written at the time."
+     },
+     {
+      "t": "A photo from 1960",
+      "bin": 0,
+      "why": "Taken at the time."
+     },
+     {
+      "t": "A textbook about history",
+      "bin": 1,
+      "why": "Written later."
+     },
+     {
+      "t": "A documentary",
+      "bin": 1,
+      "why": "Made later."
+     },
+     {
+      "t": "A museum guide's talk",
+      "bin": 1,
+      "why": "Explained later."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Deeper layers of soil are usually…",
+     "choices": [
+      {
+       "t": "older",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "newer",
+       "why": "Usually it's the opposite."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An artefact is…",
+     "choices": [
+      {
+       "t": "an object made by people long ago",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of rock",
+       "why": "Not exactly."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Archaeologists dig…",
+     "choices": [
+      {
+       "t": "very carefully with small tools",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "with bulldozers",
+       "why": "That would break things!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Time capsule dig",
+    "time": "30 min",
+    "materials": [
+     "A tray of sand",
+     "Small objects"
+    ],
+    "steps": [
+     "A grown-up buries objects in layers.",
+     "Dig carefully with a spoon and brush.",
+     "Guess what each object tells about its \"owner\"."
+    ]
+   },
+   "remember": "Archaeologists study artefacts in layers. Primary sources come from the time."
+  },
+  {
+   "id": "world-3-22",
+   "unit": "u5",
+   "skill": "history",
+   "title": "Stone Age Arabia",
+   "goal": "I can describe the earliest evidence of people in the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – archaeology of the UAE: Jebel Faya, Umm an-Nar, Hili, Mleiha, Sir Bani Yas, Julfar, arrival of Islam",
+    "uk": "KS2 History – Stone Age to Iron Age; early civilisations; how we know about the past",
+    "us": "C3 D2.His.9–14 – sources and evidence",
+    "cbse": "Social Science – early humans and civilisations",
+    "ib": "PYP Where we are in place and time – evidence"
+   },
+   "story": [
+    [
+     "saqr",
+     "At Jebel Faya in Sharjah, archaeologists found stone tools around 125,000 years old!"
+    ],
+    [
+     "saqr",
+     "They show that early humans travelled through Arabia when the climate was wetter and greener."
+    ],
+    [
+     "buddy",
+     "The UAE was once green?!"
+    ],
+    [
+     "saqr",
+     "Yes, at times there were lakes and grasslands."
+    ]
+   ],
+   "scene": "🦅🪨🌿",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order, oldest first.",
+    "items": [
+     "Stone tools at Jebel Faya (~125,000 years ago)",
+     "Umm an-Nar culture (~4,500 years ago)",
+     "Mleiha trading town (~2,300 years ago)",
+     "Islam arrives (7th century CE)",
+     "Julfar trading port (medieval)"
+    ],
+    "explain": "Deep time in the UAE."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Jebel Faya is in…",
+     "choices": [
+      {
+       "t": "Sharjah",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Fujairah",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Long ago, Arabia was sometimes…",
+     "choices": [
+      {
+       "t": "greener and wetter",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "covered in snow",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Stone Age tools were made from…",
+     "choices": [
+      {
+       "t": "stone (flint)",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "plastic",
+       "why": "Ha!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Museum visit",
+    "time": "1 trip",
+    "materials": [
+     "A grown-up"
+    ],
+    "steps": [
+     "Visit a museum like Mleiha Archaeological Centre or Sharjah Archaeology Museum.",
+     "Find the oldest object.",
+     "Draw it and write what it was for."
+    ]
+   },
+   "remember": "Stone tools at Jebel Faya show people were here about 125,000 years ago."
+  },
+  {
+   "id": "world-3-23",
+   "unit": "u5",
+   "skill": "history",
+   "title": "Umm an-Nar and Hili",
+   "goal": "I can describe the Bronze Age culture of the UAE.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – archaeology of the UAE: Jebel Faya, Umm an-Nar, Hili, Mleiha, Sir Bani Yas, Julfar, arrival of Islam",
+    "uk": "KS2 History – Stone Age to Iron Age; early civilisations; how we know about the past",
+    "us": "C3 D2.His.9–14 – sources and evidence",
+    "cbse": "Social Science – early humans and civilisations",
+    "ib": "PYP Where we are in place and time – evidence"
+   },
+   "story": [
+    [
+     "saqr",
+     "About 4,500 years ago, people of the Umm an-Nar culture built round stone tombs."
+    ],
+    [
+     "saqr",
+     "They traded copper from the Hajar mountains with Mesopotamia and the Indus Valley."
+    ],
+    [
+     "saqr",
+     "You can see a tomb at Hili Archaeological Park in Al Ain."
+    ],
+    [
+     "buddy",
+     "Copper traders in the Bronze Age!"
+    ]
+   ],
+   "scene": "🦅🏺⚱️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 facts about Umm an-Nar.",
+    "groups": [
+     {
+      "name": "Facts",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Built round stone tombs",
+      "group": 0
+     },
+     {
+      "t": "Traded copper",
+      "group": 0
+     },
+     {
+      "t": "Lived about 4,500 years ago",
+      "group": 0
+     },
+     {
+      "t": "Built the Burj Khalifa",
+      "group": -1,
+      "why": "That was 2010!"
+     },
+     {
+      "t": "Used smartphones",
+      "group": -1,
+      "why": "No!"
+     }
+    ],
+    "explain": "Tombs, copper, trade.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Umm an-Nar is named after…",
+     "choices": [
+      {
+       "t": "an island near Abu Dhabi",
+       "ok": true,
+       "why": "Where it was first found."
+      },
+      {
+       "t": "a camel",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Copper came from…",
+     "choices": [
+      {
+       "t": "the Hajar mountains",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the sea",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "They traded with…",
+     "choices": [
+      {
+       "t": "Mesopotamia and the Indus Valley",
+       "ok": true,
+       "why": "Ancient civilisations."
+      },
+      {
+       "t": "America",
+       "why": "America was not reached from here."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Clay pot",
+    "time": "30 min",
+    "materials": [
+     "Clay or playdough"
+    ],
+    "steps": [
+     "Make a pot like ancient potters did.",
+     "Decorate it with patterns.",
+     "What would you store in it?"
+    ]
+   },
+   "remember": "Umm an-Nar people built round tombs and traded copper about 4,500 years ago."
+  },
+  {
+   "id": "world-3-24",
+   "unit": "u5",
+   "skill": "history",
+   "title": "Trade, faith and ports",
+   "goal": "I can describe how Islam and trade shaped the region.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – archaeology of the UAE: Jebel Faya, Umm an-Nar, Hili, Mleiha, Sir Bani Yas, Julfar, arrival of Islam",
+    "uk": "KS2 History – Stone Age to Iron Age; early civilisations; how we know about the past",
+    "us": "C3 D2.His.9–14 – sources and evidence",
+    "cbse": "Social Science – early humans and civilisations",
+    "ib": "PYP Where we are in place and time – evidence"
+   },
+   "story": [
+    [
+     "saqr",
+     "In the 7th century CE, Islam spread to the area. Mosques and Arabic learning grew."
+    ],
+    [
+     "saqr",
+     "On Sir Bani Yas Island, archaeologists found an early Christian monastery from about the same time, showing people of different faiths lived here."
+    ],
+    [
+     "saqr",
+     "Julfar (near Ras Al Khaimah) was a busy medieval port trading pearls, pottery and spices."
+    ],
+    [
+     "buddy",
+     "Trade connected the Gulf to China and Africa!"
+    ]
+   ],
+   "scene": "🦅🕌⛵",
+   "activity": {
+    "type": "order",
+    "say": "Put these in order.",
+    "items": [
+     "Umm an-Nar copper trade",
+     "Islam arrives (7th century)",
+     "Julfar becomes a busy port",
+     "Portuguese ships arrive (16th century)",
+     "Trucial States"
+    ],
+    "explain": "Centuries of trade and change."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Julfar was near today's…",
+     "choices": [
+      {
+       "t": "Ras Al Khaimah",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Abu Dhabi",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Sir Bani Yas monastery shows…",
+     "choices": [
+      {
+       "t": "people of different faiths lived in the region",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "nobody lived there",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Islam arrived in the…",
+     "choices": [
+      {
+       "t": "7th century CE",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "20th century",
+       "why": "Much earlier."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Trade route map",
+    "time": "20 min",
+    "materials": [
+     "A map",
+     "String"
+    ],
+    "steps": [
+     "Mark Julfar on a map.",
+     "Use string to show sea routes to India, China and East Africa.",
+     "What goods went each way?"
+    ]
+   },
+   "remember": "Islam arrived in the 7th century; ports like Julfar traded across the seas."
+  },
+  {
+   "id": "world-3-25",
+   "unit": "u5",
+   "skill": "history",
+   "title": "Being a history detective",
+   "goal": "I can compare sources and spot bias.",
+   "tags": {
+    "uae": "MoE Social Studies Grades 4–5 – archaeology of the UAE: Jebel Faya, Umm an-Nar, Hili, Mleiha, Sir Bani Yas, Julfar, arrival of Islam",
+    "uk": "KS2 History – Stone Age to Iron Age; early civilisations; how we know about the past",
+    "us": "C3 D2.His.9–14 – sources and evidence",
+    "cbse": "Social Science – early humans and civilisations",
+    "ib": "PYP Where we are in place and time – evidence"
+   },
+   "story": [
+    [
+     "saqr",
+     "Different sources can tell different stories."
+    ],
+    [
+     "saqr",
+     "Ask: Who made it? When? Why? What might they have left out?"
+    ],
+    [
+     "buddy",
+     "Like hearing two sides of an argument!"
+    ],
+    [
+     "saqr",
+     "Comparing sources helps us get closer to the truth."
+    ]
+   ],
+   "scene": "🦅🔎📜",
+   "activity": {
+    "type": "scenario",
+    "say": "Which source is more reliable for each question?",
+    "scenes": [
+     {
+      "em": "🏺",
+      "text": "What did people eat 2,000 years ago?",
+      "options": [
+       {
+        "t": "Food remains found by archaeologists",
+        "good": true,
+        "result": "Direct evidence."
+       },
+       {
+        "t": "A cartoon about the past",
+        "good": false,
+        "result": "Cartoons make things up."
+       }
+      ]
+     },
+     {
+      "em": "📰",
+      "text": "What happened on 2 December 1971?",
+      "options": [
+       {
+        "t": "Newspapers and photos from that day",
+        "good": true,
+        "result": "Primary sources."
+       },
+       {
+        "t": "A rumour online",
+        "good": false,
+        "result": "Check the source!"
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Bias means…",
+     "choices": [
+      {
+       "t": "showing one side more than another",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "being totally fair",
+       "why": "The opposite."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good question to ask about a source:",
+     "choices": [
+      {
+       "t": "Who made it and why?",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "What colour is it?",
+       "why": "Not very useful."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If two sources disagree, you…",
+     "choices": [
+      {
+       "t": "look for more evidence",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "pick the one you like",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Two stories",
+    "time": "15 min",
+    "materials": [
+     "Two family members"
+    ],
+    "steps": [
+     "Ask two people to tell the same family story separately.",
+     "Note what is the same and different.",
+     "Why might they remember it differently?"
+    ]
+   },
+   "remember": "Ask who, when, why. Compare sources and look for bias."
+  },
+  {
+   "id": "world-3-26",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "The Global Goals",
+   "goal": "I can explain the UN Sustainable Development Goals.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – cultural studies and global citizenship: UN SDGs, rights of the child, media literacy, tolerance",
+    "uk": "KS2 PSHE and Citizenship – global citizenship, media literacy, human rights",
+    "us": "C3 D4 – taking informed action",
+    "cbse": "Value education – global citizenship",
+    "ib": "PYP Sharing the planet; Who we are"
+   },
+   "story": [
+    [
+     "saqr",
+     "In 2015, world leaders agreed on 17 Sustainable Development Goals (SDGs) for 2030."
+    ],
+    [
+     "saqr",
+     "They include no poverty, zero hunger, quality education, clean water, climate action and life below water."
+    ],
+    [
+     "buddy",
+     "17 goals for a better world!"
+    ]
+   ],
+   "scene": "🦅🎯🌍",
+   "activity": {
+    "type": "match",
+    "say": "Match the goal to an action.",
+    "pairs": [
+     [
+      "Zero hunger",
+      "donate food"
+     ],
+     [
+      "Quality education",
+      "help a friend read"
+     ],
+     [
+      "Clean water",
+      "save water"
+     ],
+     [
+      "Climate action",
+      "walk instead of driving"
+     ],
+     [
+      "Life below water",
+      "beach clean-up"
+     ]
+    ],
+    "explain": "Everyone can act on the goals."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many SDGs are there?",
+     "answer": 17,
+     "explain": "17 goals."
+    },
+    {
+     "type": "choice",
+     "q": "The SDGs aim to be met by…",
+     "choices": [
+      {
+       "t": "2030",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "3000",
+       "why": "Much sooner!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who can help reach the goals?",
+     "choices": [
+      {
+       "t": "Everyone, including children",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Only presidents",
+       "why": "Everyone counts."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pick a goal",
+    "time": "1 week",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Choose one SDG as a family.",
+     "Do 3 actions for it this week.",
+     "Make a poster to share."
+    ]
+   },
+   "remember": "17 Global Goals for 2030. Everyone can help."
+  },
+  {
+   "id": "world-3-27",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Rights of the child",
+   "goal": "I can name rights from the UN Convention on the Rights of the Child.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – cultural studies and global citizenship: UN SDGs, rights of the child, media literacy, tolerance",
+    "uk": "KS2 PSHE and Citizenship – global citizenship, media literacy, human rights",
+    "us": "C3 D4 – taking informed action",
+    "cbse": "Value education – global citizenship",
+    "ib": "PYP Sharing the planet; Who we are"
+   },
+   "story": [
+    [
+     "saqr",
+     "The UN Convention on the Rights of the Child (1989) lists rights for every child."
+    ],
+    [
+     "saqr",
+     "Rights to be safe, to learn, to play, to health, to a name, to be heard."
+    ],
+    [
+     "saqr",
+     "The UAE has signed it, and its own laws protect children."
+    ],
+    [
+     "buddy",
+     "Every child, everywhere!"
+    ]
+   ],
+   "scene": "🦅🧒📜",
+   "activity": {
+    "type": "sort",
+    "say": "A right or a want?",
+    "bins": [
+     {
+      "name": "Right",
+      "em": "✅"
+     },
+     {
+      "name": "Want",
+      "em": "💭"
+     }
+    ],
+    "items": [
+     {
+      "t": "To be safe from harm",
+      "bin": 0,
+      "why": "A right."
+     },
+     {
+      "t": "To go to school",
+      "bin": 0,
+      "why": "A right."
+     },
+     {
+      "t": "To clean water",
+      "bin": 0,
+      "why": "A right."
+     },
+     {
+      "t": "To have a phone",
+      "bin": 1,
+      "why": "A want."
+     },
+     {
+      "t": "To eat sweets every day",
+      "bin": 1,
+      "why": "A want."
+     },
+     {
+      "t": "To have the latest trainers",
+      "bin": 1,
+      "why": "A want."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The UNCRC was agreed in…",
+     "choices": [
+      {
+       "t": "1989",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "1066",
+       "why": "Much later."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a right?",
+     "choices": [
+      {
+       "t": "To be heard on things that affect you",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To never do homework",
+       "why": "Nice try!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If a child's rights are not respected, they can…",
+     "choices": [
+      {
+       "t": "tell a trusted adult",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "keep quiet",
+       "why": "Speak up."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rights around the world",
+    "time": "20 min",
+    "materials": [
+     "Books or a website, with a grown-up"
+    ],
+    "steps": [
+     "Find a story of a child who stood up for rights (like Malala Yousafzai).",
+     "Write 3 facts.",
+     "What right did they fight for?"
+    ]
+   },
+   "remember": "Every child has rights: safety, learning, play, health, a name, a voice."
+  },
+  {
+   "id": "world-3-28",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Smart about media",
+   "goal": "I can check whether information online is true.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – cultural studies and global citizenship: UN SDGs, rights of the child, media literacy, tolerance",
+    "uk": "KS2 PSHE and Citizenship – global citizenship, media literacy, human rights",
+    "us": "C3 D4 – taking informed action",
+    "cbse": "Value education – global citizenship",
+    "ib": "PYP Sharing the planet; Who we are"
+   },
+   "story": [
+    [
+     "saqr",
+     "Not everything online is true! Some is mistakes, some is made up on purpose."
+    ],
+    [
+     "saqr",
+     "Be a fact-checker: Who wrote it? Is there evidence? Do other trusted sources agree? Does it make me feel very angry or scared? (That's a warning sign.)"
+    ],
+    [
+     "buddy",
+     "Stop, think, check before sharing!"
+    ]
+   ],
+   "scene": "🦅📱🔍",
+   "activity": {
+    "type": "sort",
+    "say": "Trustworthy sign or warning sign?",
+    "bins": [
+     {
+      "name": "Trustworthy",
+      "em": "✅"
+     },
+     {
+      "name": "Warning",
+      "em": "⚠️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Named author and date",
+      "bin": 0,
+      "why": "Good sign."
+     },
+     {
+      "t": "Other trusted sites agree",
+      "bin": 0,
+      "why": "Good sign."
+     },
+     {
+      "t": "Evidence and sources listed",
+      "bin": 0,
+      "why": "Good sign."
+     },
+     {
+      "t": "ALL CAPITALS and !!!",
+      "bin": 1,
+      "why": "Warning."
+     },
+     {
+      "t": "\"Share before it's deleted!\"",
+      "bin": 1,
+      "why": "Warning."
+     },
+     {
+      "t": "No author, no date",
+      "bin": 1,
+      "why": "Warning."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Before sharing a surprising story, you should…",
+     "choices": [
+      {
+       "t": "check it with trusted sources",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "share it fast",
+       "why": "Stop and check."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A photo online can be…",
+     "choices": [
+      {
+       "t": "edited or fake",
+       "ok": true,
+       "why": "Yes, be careful."
+      },
+      {
+       "t": "always real",
+       "why": "Not always."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If something online upsets you, you…",
+     "choices": [
+      {
+       "t": "tell a trusted adult",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "keep it secret",
+       "why": "Always tell."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fact-check challenge",
+    "time": "20 min",
+    "materials": [
+     "A device, with a grown-up"
+    ],
+    "steps": [
+     "Find a surprising \"fact\" online with a grown-up.",
+     "Check it with 2 trusted sources.",
+     "True, false or unsure?"
+    ]
+   },
+   "remember": "Stop, think, check before sharing. Look for author, evidence and agreement."
+  },
+  {
+   "id": "world-3-29",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Kindness online",
+   "goal": "I can be a respectful digital citizen.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – cultural studies and global citizenship: UN SDGs, rights of the child, media literacy, tolerance",
+    "uk": "KS2 PSHE and Citizenship – global citizenship, media literacy, human rights",
+    "us": "C3 D4 – taking informed action",
+    "cbse": "Value education – global citizenship",
+    "ib": "PYP Sharing the planet; Who we are"
+   },
+   "story": [
+    [
+     "saqr",
+     "Online, we follow the same rules as in real life: be kind, be safe, be respectful."
+    ],
+    [
+     "saqr",
+     "Keep passwords and personal details private. Think before you post: would I say it face to face?"
+    ],
+    [
+     "buddy",
+     "A post can last forever!"
+    ]
+   ],
+   "scene": "🦅💻💛",
+   "activity": {
+    "type": "scenario",
+    "say": "What would a good digital citizen do?",
+    "scenes": [
+     {
+      "em": "💬",
+      "text": "Someone posts a mean comment about a classmate.",
+      "options": [
+       {
+        "t": "Don't join in; report it and support the classmate",
+        "good": true,
+        "result": "Upstander online!"
+       },
+       {
+        "t": "Like the comment",
+        "good": false,
+        "result": "That spreads unkindness."
+       }
+      ]
+     },
+     {
+      "em": "🔑",
+      "text": "A website asks for your home address.",
+      "options": [
+       {
+        "t": "Ask a trusted adult first",
+        "good": true,
+        "result": "Safe choice."
+       },
+       {
+        "t": "Type it in",
+        "good": false,
+        "result": "Keep personal details private."
+       }
+      ]
+     },
+     {
+      "em": "📸",
+      "text": "You want to post a photo of your friend.",
+      "options": [
+       {
+        "t": "Ask your friend first",
+        "good": true,
+        "result": "Consent matters."
+       },
+       {
+        "t": "Post it without asking",
+        "good": false,
+        "result": "Always ask."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A strong password is…",
+     "choices": [
+      {
+       "t": "long and secret",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "your name",
+       "why": "Too easy to guess."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Your \"digital footprint\" is…",
+     "choices": [
+      {
+       "t": "everything you leave online",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a shoe size",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Before posting, ask…",
+     "choices": [
+      {
+       "t": "\"Would I say this face to face?\"",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "\"Will it get lots of likes?\"",
+       "why": "Kindness matters more."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family tech agreement",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Family"
+    ],
+    "steps": [
+     "Write 5 family rules for screens and being online.",
+     "Include kindness and privacy.",
+     "Everyone signs."
+    ]
+   },
+   "remember": "Be kind, safe and respectful online. Protect your privacy."
+  },
+  {
+   "id": "world-3-30",
+   "unit": "u6",
+   "skill": "cultures",
+   "title": "Changemakers",
+   "goal": "I can plan a small project to make a difference.",
+   "tags": {
+    "uae": "UAE Moral Education Grades 4–5 – cultural studies and global citizenship: UN SDGs, rights of the child, media literacy, tolerance",
+    "uk": "KS2 PSHE and Citizenship – global citizenship, media literacy, human rights",
+    "us": "C3 D4 – taking informed action",
+    "cbse": "Value education – global citizenship",
+    "ib": "PYP Sharing the planet; Who we are"
+   },
+   "story": [
+    [
+     "saqr",
+     "Changemakers see a problem and do something about it."
+    ],
+    [
+     "saqr",
+     "Plan: 1. Choose a problem. 2. Research it. 3. Make a plan. 4. Act. 5. Reflect."
+    ],
+    [
+     "buddy",
+     "Even kids can change the world!"
+    ],
+    [
+     "saqr",
+     "Like young people in the UAE who run beach clean-ups and book drives."
+    ]
+   ],
+   "scene": "🦅🌱💡",
+   "activity": {
+    "type": "order",
+    "say": "Put the changemaker steps in order.",
+    "items": [
+     "Choose a problem you care about",
+     "Research it",
+     "Make a plan with others",
+     "Take action",
+     "Reflect: what worked?"
+    ],
+    "explain": "Choose, research, plan, act, reflect."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A good changemaker project is…",
+     "choices": [
+      {
+       "t": "small, clear and doable",
+       "ok": true,
+       "why": "Yes, start small."
+      },
+      {
+       "t": "impossible",
+       "why": "Start small!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Reflecting means…",
+     "choices": [
+      {
+       "t": "thinking about what worked and what to improve",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "giving up",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Working in a team helps because…",
+     "choices": [
+      {
+       "t": "everyone brings different skills",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "you can do less",
+       "why": "Teams do more together."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mini changemaker",
+    "time": "2 weeks",
+    "materials": [
+     "Family or friends"
+    ],
+    "steps": [
+     "Pick a small problem (litter in your street, lonely neighbour, books for a charity).",
+     "Plan and act with your family.",
+     "Take a photo and write what changed."
+    ]
+   },
+   "remember": "Changemakers choose, research, plan, act and reflect."
+  }
+ ]
+}

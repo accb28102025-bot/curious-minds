@@ -1,0 +1,3831 @@
+{
+ "module": "arabic",
+ "band": 3,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Nouns: one, two and many",
+   "skill": "vocab"
+  },
+  {
+   "id": "u2",
+   "title": "Verbs and who is doing them",
+   "skill": "writing"
+  },
+  {
+   "id": "u3",
+   "title": "Building sentences",
+   "skill": "writing"
+  },
+  {
+   "id": "u4",
+   "title": "Reading about the UAE",
+   "skill": "reading"
+  },
+  {
+   "id": "u5",
+   "title": "Writing for real",
+   "skill": "writing"
+  },
+  {
+   "id": "u6",
+   "title": "The beauty of Arabic",
+   "skill": "vocab"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "arabic-3-01",
+   "unit": "u1",
+   "skill": "vocab",
+   "title": "Boy words and girl words",
+   "goal": "I can tell if a noun is masculine or feminine.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – gender, singular, dual and plural (sound and broken plurals)",
+    "uk": "KS2 Languages – grammar: gender and plurals",
+    "us": "ACTFL Novice High – accurate forms of familiar words",
+    "cbse": "Arabic (optional) – Class 4–5 grammar",
+    "ib": "PYP language acquisition, Phase 3 – language structures"
+   },
+   "story": [
+    [
+     "jamal",
+     "Every Arabic noun is a boy word (mudhakkar) or a girl word (mu'annath)."
+    ],
+    [
+     "jamal",
+     "The big clue is ة at the end: مُعَلِّم (teacher, man) → مُعَلِّمَة (teacher, woman)."
+    ],
+    [
+     "buddy",
+     "But شمس (sun) has no ة and it is a girl word!"
+    ],
+    [
+     "jamal",
+     "Good spot! Some words just are. We learn them by heart: شمس, أرض (earth), and most country names."
+    ]
+   ],
+   "scene": "🐪👦👧",
+   "activity": {
+    "type": "sort",
+    "say": "Masculine (مذكر) or feminine (مؤنث)?",
+    "bins": [
+     {
+      "name": "مذكر masculine",
+      "em": "👦"
+     },
+     {
+      "name": "مؤنث feminine",
+      "em": "👧"
+     }
+    ],
+    "items": [
+     {
+      "t": "كتاب book",
+      "bin": 0,
+      "why": "No ة: masculine."
+     },
+     {
+      "t": "باب door",
+      "bin": 0,
+      "why": "Masculine."
+     },
+     {
+      "t": "قمر moon",
+      "bin": 0,
+      "why": "Masculine."
+     },
+     {
+      "t": "طالب student (boy)",
+      "bin": 0,
+      "why": "Masculine."
+     },
+     {
+      "t": "مدرسة school",
+      "bin": 1,
+      "why": "Ends with ة."
+     },
+     {
+      "t": "طالبة student (girl)",
+      "bin": 1,
+      "why": "Ends with ة."
+     },
+     {
+      "t": "شمس sun",
+      "bin": 1,
+      "why": "Feminine without ة!"
+     },
+     {
+      "t": "حديقة garden",
+      "bin": 1,
+      "why": "Ends with ة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Make مُهَنْدِس (engineer, man) feminine.",
+     "choices": [
+      {
+       "t": "مُهَنْدِسَة",
+       "ok": true,
+       "why": "Add ة."
+      },
+      {
+       "t": "مُهَنْدِسون",
+       "why": "That is plural."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is feminine even without ة?",
+     "choices": [
+      {
+       "t": "أرض (earth)",
+       "ok": true,
+       "why": "أرض is a girl word."
+      },
+      {
+       "t": "قلم (pencil)",
+       "why": "قلم is masculine."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"mu'annath\" means…",
+     "choices": [
+      {
+       "t": "feminine",
+       "ok": true,
+       "why": "مؤنث = feminine."
+      },
+      {
+       "t": "plural",
+       "why": "Plural is jam'."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Gender sort",
+    "time": "15 min",
+    "materials": [
+     "Sticky notes"
+    ],
+    "steps": [
+     "Label 10 things at home in Arabic.",
+     "Put a blue dot on masculine words and a pink dot on feminine.",
+     "Find one feminine word with no ة."
+    ]
+   },
+   "remember": "Most feminine nouns end with ة, but some (شمس، أرض) are feminine without it."
+  },
+  {
+   "id": "arabic-3-02",
+   "unit": "u1",
+   "skill": "vocab",
+   "title": "Two of everything: the dual",
+   "goal": "I can make the dual by adding ـانِ (-aan).",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – gender, singular, dual and plural (sound and broken plurals)",
+    "uk": "KS2 Languages – grammar: gender and plurals",
+    "us": "ACTFL Novice High – accurate forms of familiar words",
+    "cbse": "Arabic (optional) – Class 4–5 grammar",
+    "ib": "PYP language acquisition, Phase 3 – language structures"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic has a special form for exactly two things: the dual (al-muthannaa)."
+    ],
+    [
+     "jamal",
+     "كِتَاب → كِتَابَانِ (two books). بِنْت → بِنْتَانِ (two girls)."
+    ],
+    [
+     "jamal",
+     "With ة, it opens to ت: شَجَرَة → شَجَرَتَانِ (two trees)."
+    ],
+    [
+     "buddy",
+     "English just says \"two books\", but Arabic changes the word!"
+    ]
+   ],
+   "scene": "🐪✌️📚",
+   "activity": {
+    "type": "match",
+    "say": "Match the single word to its dual.",
+    "pairs": [
+     [
+      "قلم",
+      "قلمان"
+     ],
+     [
+      "ولد",
+      "ولدان"
+     ],
+     [
+      "شجرة",
+      "شجرتان"
+     ],
+     [
+      "سيارة",
+      "سيارتان"
+     ],
+     [
+      "جمل",
+      "جملان"
+     ]
+    ],
+    "explain": "Add ـان. ة becomes ت first."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Two doors (باب):",
+     "choices": [
+      {
+       "t": "بابان",
+       "ok": true,
+       "why": "baab + aan."
+      },
+      {
+       "t": "أبواب",
+       "why": "That is \"doors\" (many)."
+      },
+      {
+       "t": "بابة",
+       "why": "Not a word!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Two cars (سيارة):",
+     "choices": [
+      {
+       "t": "سيارتان",
+       "ok": true,
+       "why": "ة opens to ت, then add ان."
+      },
+      {
+       "t": "سيارةان",
+       "why": "ة must change to ت."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"al-muthannaa\" is for…",
+     "choices": [
+      {
+       "t": "exactly two",
+       "ok": true,
+       "why": "Yes, the dual."
+      },
+      {
+       "t": "three or more",
+       "why": "That is the plural."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pairs at home",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Find things that come in twos: eyes, shoes, hands.",
+     "Say them in the dual: عينان، يدان.",
+     "Make a list of 5."
+    ]
+   },
+   "remember": "For exactly two, add ـان: كتابان، شجرتان."
+  },
+  {
+   "id": "arabic-3-03",
+   "unit": "u1",
+   "skill": "vocab",
+   "title": "Sound plurals",
+   "goal": "I can make regular plurals with ـون/ـين and ـات.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – gender, singular, dual and plural (sound and broken plurals)",
+    "uk": "KS2 Languages – grammar: gender and plurals",
+    "us": "ACTFL Novice High – accurate forms of familiar words",
+    "cbse": "Arabic (optional) – Class 4–5 grammar",
+    "ib": "PYP language acquisition, Phase 3 – language structures"
+   },
+   "story": [
+    [
+     "jamal",
+     "Some plurals follow a rule, like adding -s in English. These are sound plurals."
+    ],
+    [
+     "jamal",
+     "Men/boys: مُعَلِّم → مُعَلِّمُونَ (mu'allimoon). Women/girls and many things: مُعَلِّمَة → مُعَلِّمَات."
+    ],
+    [
+     "jamal",
+     "سَيَّارَة → سَيَّارَات (cars)."
+    ],
+    [
+     "buddy",
+     "So ـون for groups of men and ـات for girls and lots of things!"
+    ]
+   ],
+   "scene": "🐪👥➕",
+   "activity": {
+    "type": "sort",
+    "say": "Which plural ending?",
+    "bins": [
+     {
+      "name": "ـون (men)",
+      "em": "👨‍👨‍👦"
+     },
+     {
+      "name": "ـات (women / things)",
+      "em": "👩‍👩‍👧"
+     }
+    ],
+    "items": [
+     {
+      "t": "مهندس → مهندسون",
+      "bin": 0,
+      "why": "Engineers (men)."
+     },
+     {
+      "t": "لاعب → لاعبون",
+      "bin": 0,
+      "why": "Players (men)."
+     },
+     {
+      "t": "مسلم → مسلمون",
+      "bin": 0,
+      "why": "Muslims (men)."
+     },
+     {
+      "t": "معلمة → معلمات",
+      "bin": 1,
+      "why": "Teachers (women)."
+     },
+     {
+      "t": "سيارة → سيارات",
+      "bin": 1,
+      "why": "Cars."
+     },
+     {
+      "t": "طاولة → طاولات",
+      "bin": 1,
+      "why": "Tables."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Many girl students (طالبة):",
+     "choices": [
+      {
+       "t": "طالبات",
+       "ok": true,
+       "why": "ة → ات."
+      },
+      {
+       "t": "طالبون",
+       "why": "ـون is for men."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Many players (لاعب, men):",
+     "choices": [
+      {
+       "t": "لاعبون",
+       "ok": true,
+       "why": "Add ـون."
+      },
+      {
+       "t": "لاعبات",
+       "why": "That is for women players."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Plural of سيارة:",
+     "choices": [
+      {
+       "t": "سيارات",
+       "ok": true,
+       "why": "Cars."
+      },
+      {
+       "t": "سيارون",
+       "why": "Things use ـات."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Plural chain",
+    "time": "10 min",
+    "materials": [
+     "A partner"
+    ],
+    "steps": [
+     "Say a word: معلمة.",
+     "Partner says the plural: معلمات.",
+     "Swap and keep going. Who gets 10 right?"
+    ]
+   },
+   "remember": "Sound plurals: ـون for groups of men, ـات for women and many things."
+  },
+  {
+   "id": "arabic-3-04",
+   "unit": "u1",
+   "skill": "vocab",
+   "title": "Broken plurals",
+   "goal": "I know some common broken plurals, where the inside of the word changes.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – gender, singular, dual and plural (sound and broken plurals)",
+    "uk": "KS2 Languages – grammar: gender and plurals",
+    "us": "ACTFL Novice High – accurate forms of familiar words",
+    "cbse": "Arabic (optional) – Class 4–5 grammar",
+    "ib": "PYP language acquisition, Phase 3 – language structures"
+   },
+   "story": [
+    [
+     "jamal",
+     "Many Arabic plurals change shape inside, like \"mouse → mice\". These are broken plurals."
+    ],
+    [
+     "jamal",
+     "كِتَاب → كُتُب, وَلَد → أَوْلَاد, بَيْت → بُيُوت, قَلَم → أَقْلَام, جَمَل → جِمَال."
+    ],
+    [
+     "buddy",
+     "The root letters stay. Only the vowels and extras move!"
+    ]
+   ],
+   "scene": "🐪🔨📚",
+   "activity": {
+    "type": "match",
+    "say": "Match the single word to its broken plural.",
+    "pairs": [
+     [
+      "كتاب",
+      "كتب"
+     ],
+     [
+      "ولد",
+      "أولاد"
+     ],
+     [
+      "بيت",
+      "بيوت"
+     ],
+     [
+      "قلم",
+      "أقلام"
+     ],
+     [
+      "جمل",
+      "جمال"
+     ],
+     [
+      "صديق",
+      "أصدقاء"
+     ]
+    ],
+    "explain": "The root letters stay: ك ت ب → كُتُب."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Plural of ولد:",
+     "choices": [
+      {
+       "t": "أولاد",
+       "ok": true,
+       "why": "awlaad."
+      },
+      {
+       "t": "ولدون",
+       "why": "ولد has a broken plural."
+      },
+      {
+       "t": "ولدات",
+       "why": "Not a word."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a broken plural?",
+     "choices": [
+      {
+       "t": "بيوت",
+       "ok": true,
+       "why": "بيت → بيوت."
+      },
+      {
+       "t": "معلمات",
+       "why": "That is a sound plural."
+      },
+      {
+       "t": "لاعبون",
+       "why": "That is a sound plural."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In كُتُب, which letters stay from كتاب?",
+     "choices": [
+      {
+       "t": "ك ت ب",
+       "ok": true,
+       "why": "The root stays."
+      },
+      {
+       "t": "ا ب",
+       "why": "The root is k-t-b."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Plural memory game",
+    "time": "15 min",
+    "materials": [
+     "Cards"
+    ],
+    "steps": [
+     "Write singular words on 6 cards and their plurals on 6 more.",
+     "Turn them face down.",
+     "Find matching pairs!"
+    ]
+   },
+   "remember": "Broken plurals change inside: كتاب → كتب، ولد → أولاد."
+  },
+  {
+   "id": "arabic-3-05",
+   "unit": "u1",
+   "skill": "vocab",
+   "title": "Al- and possession",
+   "goal": "I can say \"my\", \"your\" and \"of\" with nouns.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – gender, singular, dual and plural (sound and broken plurals)",
+    "uk": "KS2 Languages – grammar: gender and plurals",
+    "us": "ACTFL Novice High – accurate forms of familiar words",
+    "cbse": "Arabic (optional) – Class 4–5 grammar",
+    "ib": "PYP language acquisition, Phase 3 – language structures"
+   },
+   "story": [
+    [
+     "jamal",
+     "Add endings to say whose: كِتَابِي (my book), كِتَابُكَ (your book, boy), كِتَابُكِ (your book, girl)."
+    ],
+    [
+     "jamal",
+     "كِتَابُهُ (his book), كِتَابُهَا (her book)."
+    ],
+    [
+     "jamal",
+     "To say \"of\", put two nouns together: بَابُ البَيْتِ = the door of the house."
+    ],
+    [
+     "buddy",
+     "So \"Jamal's hump\" is سَنَامُ جَمَال!"
+    ]
+   ],
+   "scene": "🐪🎒🔑",
+   "activity": {
+    "type": "match",
+    "say": "Match each word to its meaning.",
+    "pairs": [
+     [
+      "قلمي",
+      "my pencil"
+     ],
+     [
+      "قلمك",
+      "your pencil"
+     ],
+     [
+      "قلمه",
+      "his pencil"
+     ],
+     [
+      "قلمها",
+      "her pencil"
+     ],
+     [
+      "قلمنا",
+      "our pencil"
+     ]
+    ],
+    "explain": "ـي my, ـك your, ـه his, ـها her, ـنا our."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"Her bag\" (حقيبة):",
+     "choices": [
+      {
+       "t": "حقيبتها",
+       "ok": true,
+       "why": "ة becomes ت, then add ـها."
+      },
+      {
+       "t": "حقيبته",
+       "why": "ـه is his."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The door of the school\":",
+     "choices": [
+      {
+       "t": "باب المدرسة",
+       "ok": true,
+       "why": "Two nouns together."
+      },
+      {
+       "t": "المدرسة باب",
+       "why": "The owned thing comes first."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"بيتنا\" means…",
+     "choices": [
+      {
+       "t": "our house",
+       "ok": true,
+       "why": "ـنا = our."
+      },
+      {
+       "t": "my house",
+       "why": "My house is بيتي."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Whose is it?",
+    "time": "10 min",
+    "materials": [
+     "Family belongings"
+    ],
+    "steps": [
+     "Pick up something and ask: كتاب من هذا؟ (Whose book is this?)",
+     "Answer: هذا كتابي / كتابه / كتابها.",
+     "Do 8 things."
+    ]
+   },
+   "remember": "ـي my, ـك your, ـه his, ـها her, ـنا our."
+  },
+  {
+   "id": "arabic-3-06",
+   "unit": "u2",
+   "skill": "writing",
+   "title": "Pronouns",
+   "goal": "I can use Arabic pronouns: I, you, he, she, we, they.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – pronouns; past and present verbs; the three-letter root",
+    "uk": "KS2 Languages – conjugate high-frequency verbs",
+    "us": "ACTFL Novice High – create with language",
+    "cbse": "Arabic (optional) – Class 4–5 verbs",
+    "ib": "PYP language acquisition, Phase 3 – verbs"
+   },
+   "story": [
+    [
+     "jamal",
+     "أَنَا (anaa) I. أَنْتَ (anta) you (boy). أَنْتِ (anti) you (girl)."
+    ],
+    [
+     "jamal",
+     "هُوَ (huwa) he. هِيَ (hiya) she. نَحْنُ (naHnu) we. هُمْ (hum) they."
+    ],
+    [
+     "buddy",
+     "Arabic has two words for \"you\"!"
+    ]
+   ],
+   "scene": "🐪🙋👥",
+   "activity": {
+    "type": "match",
+    "say": "Match each pronoun.",
+    "pairs": [
+     [
+      "أنا",
+      "I"
+     ],
+     [
+      "أنتَ",
+      "you (boy)"
+     ],
+     [
+      "أنتِ",
+      "you (girl)"
+     ],
+     [
+      "هو",
+      "he"
+     ],
+     [
+      "هي",
+      "she"
+     ],
+     [
+      "نحن",
+      "we"
+     ]
+    ],
+    "explain": "anaa, anta, anti, huwa, hiya, naHnu."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Talking to your sister, \"you\" is…",
+     "choices": [
+      {
+       "t": "أنتِ (anti)",
+       "ok": true,
+       "why": "For a girl."
+      },
+      {
+       "t": "أنتَ (anta)",
+       "why": "anta is for a boy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"naHnu\" means…",
+     "choices": [
+      {
+       "t": "we",
+       "ok": true,
+       "why": "نحن = we."
+      },
+      {
+       "t": "they",
+       "why": "They is hum."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which means \"she\"?",
+     "choices": [
+      {
+       "t": "هي",
+       "ok": true,
+       "why": "hiya = she."
+      },
+      {
+       "t": "هو",
+       "why": "huwa = he."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pronoun point",
+    "time": "5 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Point at people and say the pronoun: هو، هي، أنتَ، أنتِ.",
+     "Point at yourself: أنا. Point at everyone: نحن!",
+     "Make a sentence with each: هو طويل، هي ذكية."
+    ]
+   },
+   "remember": "anaa I, anta/anti you, huwa he, hiya she, naHnu we, hum they."
+  },
+  {
+   "id": "arabic-3-07",
+   "unit": "u2",
+   "skill": "writing",
+   "title": "The root: three-letter families",
+   "goal": "I can find the three root letters in a word family.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – pronouns; past and present verbs; the three-letter root",
+    "uk": "KS2 Languages – conjugate high-frequency verbs",
+    "us": "ACTFL Novice High – create with language",
+    "cbse": "Arabic (optional) – Class 4–5 verbs",
+    "ib": "PYP language acquisition, Phase 3 – verbs"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic words grow from roots, usually three letters. The root ك ت ب is about writing."
+    ],
+    [
+     "jamal",
+     "كَتَبَ he wrote, كِتَاب book, كَاتِب writer, مَكْتَبَة library, مَكْتَب desk."
+    ],
+    [
+     "buddy",
+     "So د ر س is about studying: دَرْس lesson, مَدْرَسَة school!"
+    ]
+   ],
+   "scene": "🐪🌳🔤",
+   "activity": {
+    "type": "sort",
+    "say": "Which root family does each word belong to?",
+    "bins": [
+     {
+      "name": "ك ت ب writing",
+      "em": "✍️"
+     },
+     {
+      "name": "د ر س studying",
+      "em": "📚"
+     },
+     {
+      "name": "ل ع ب playing",
+      "em": "⚽"
+     }
+    ],
+    "items": [
+     {
+      "t": "كاتب writer",
+      "bin": 0,
+      "why": "k-t-b."
+     },
+     {
+      "t": "مكتبة library",
+      "bin": 0,
+      "why": "k-t-b."
+     },
+     {
+      "t": "كتاب book",
+      "bin": 0,
+      "why": "k-t-b."
+     },
+     {
+      "t": "درس lesson",
+      "bin": 1,
+      "why": "d-r-s."
+     },
+     {
+      "t": "مدرسة school",
+      "bin": 1,
+      "why": "d-r-s."
+     },
+     {
+      "t": "مدرّس teacher",
+      "bin": 1,
+      "why": "d-r-s."
+     },
+     {
+      "t": "لاعب player",
+      "bin": 2,
+      "why": "l-a-b."
+     },
+     {
+      "t": "ملعب playground",
+      "bin": 2,
+      "why": "l-a-b."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is the root of مكتب?",
+     "choices": [
+      {
+       "t": "ك ت ب",
+       "ok": true,
+       "why": "maktab: the place of writing, a desk/office."
+      },
+      {
+       "t": "م ك ت",
+       "why": "م is an extra letter here."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "ملعب (mal'ab) is probably…",
+     "choices": [
+      {
+       "t": "a place to play",
+       "ok": true,
+       "why": "م + root ل ع ب: a playground or stadium."
+      },
+      {
+       "t": "a book",
+       "why": "Book is from k-t-b."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word is from the root ع ل م (knowing)?",
+     "choices": [
+      {
+       "t": "معلم (teacher)",
+       "ok": true,
+       "why": "mu'allim: one who makes others know."
+      },
+      {
+       "t": "ملعب",
+       "why": "That is l-'-b."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Root tree",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens",
+     "An Arabic dictionary (optional)"
+    ],
+    "steps": [
+     "Draw a tree. Write ع ل م on the trunk.",
+     "Add branch words: علم, معلم, عالم, تعليم.",
+     "Find what each one means."
+    ]
+   },
+   "remember": "Most Arabic words grow from a three-letter root: ك ت ب → كتاب، كاتب، مكتبة."
+  },
+  {
+   "id": "arabic-3-08",
+   "unit": "u2",
+   "skill": "writing",
+   "title": "Past tense verbs",
+   "goal": "I can say what I, you, he, she and we did.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – pronouns; past and present verbs; the three-letter root",
+    "uk": "KS2 Languages – conjugate high-frequency verbs",
+    "us": "ACTFL Novice High – create with language",
+    "cbse": "Arabic (optional) – Class 4–5 verbs",
+    "ib": "PYP language acquisition, Phase 3 – verbs"
+   },
+   "story": [
+    [
+     "jamal",
+     "Past verbs change their ending to show who did it. Root كتب:"
+    ],
+    [
+     "jamal",
+     "كَتَبَ he wrote. كَتَبَتْ she wrote. كَتَبْتُ I wrote. كَتَبْنَا we wrote."
+    ],
+    [
+     "buddy",
+     "So ذَهَبْتُ إلى المدرسة = I went to school!"
+    ]
+   ],
+   "scene": "🐪⏪✍️",
+   "activity": {
+    "type": "match",
+    "say": "Match each verb to who did it.",
+    "pairs": [
+     [
+      "كَتَبْتُ",
+      "I wrote"
+     ],
+     [
+      "كَتَبَ",
+      "he wrote"
+     ],
+     [
+      "كَتَبَتْ",
+      "she wrote"
+     ],
+     [
+      "كَتَبْنَا",
+      "we wrote"
+     ],
+     [
+      "كَتَبُوا",
+      "they wrote"
+     ]
+    ],
+    "explain": "ـتُ I, ـَ he, ـتْ she, ـنا we, ـوا they."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"She played\" (لعب):",
+     "choices": [
+      {
+       "t": "لَعِبَتْ",
+       "ok": true,
+       "why": "Add ـتْ for she."
+      },
+      {
+       "t": "لَعِبْتُ",
+       "why": "That is I played."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"We read\" (قرأ, past):",
+     "choices": [
+      {
+       "t": "قَرَأْنَا",
+       "ok": true,
+       "why": "Add ـنا."
+      },
+      {
+       "t": "قَرَأَ",
+       "why": "That is he read."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "ذَهَبْتُ means…",
+     "choices": [
+      {
+       "t": "I went",
+       "ok": true,
+       "why": "ـتُ = I."
+      },
+      {
+       "t": "she went",
+       "why": "She went is ذَهَبَتْ."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Yesterday diary",
+    "time": "10 min",
+    "materials": [
+     "A notebook"
+    ],
+    "steps": [
+     "Write 3 things you did yesterday using past verbs.",
+     "أكلتُ… لعبتُ… قرأتُ…",
+     "Read them to a grown-up."
+    ]
+   },
+   "remember": "Past: كتبتُ I wrote, كتبَ he wrote, كتبتْ she wrote, كتبنا we wrote."
+  },
+  {
+   "id": "arabic-3-09",
+   "unit": "u2",
+   "skill": "writing",
+   "title": "Present tense verbs",
+   "goal": "I can say what people do now, using a start letter: أ ي ت ن.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – pronouns; past and present verbs; the three-letter root",
+    "uk": "KS2 Languages – conjugate high-frequency verbs",
+    "us": "ACTFL Novice High – create with language",
+    "cbse": "Arabic (optional) – Class 4–5 verbs",
+    "ib": "PYP language acquisition, Phase 3 – verbs"
+   },
+   "story": [
+    [
+     "jamal",
+     "Present verbs change their FIRST letter: أَكْتُبُ I write, يَكْتُبُ he writes."
+    ],
+    [
+     "jamal",
+     "تَكْتُبُ she writes (or you write), نَكْتُبُ we write."
+    ],
+    [
+     "buddy",
+     "Remember \"أنيت\": أ for I, ن for we, ي for he, ت for she/you!"
+    ]
+   ],
+   "scene": "🐪▶️✍️",
+   "activity": {
+    "type": "match",
+    "say": "Match each present verb.",
+    "pairs": [
+     [
+      "أَلْعَبُ",
+      "I play"
+     ],
+     [
+      "يَلْعَبُ",
+      "he plays"
+     ],
+     [
+      "تَلْعَبُ",
+      "she plays"
+     ],
+     [
+      "نَلْعَبُ",
+      "we play"
+     ]
+    ],
+    "explain": "أ I, ي he, ت she/you, ن we."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"We read\" (now):",
+     "choices": [
+      {
+       "t": "نَقْرَأُ",
+       "ok": true,
+       "why": "ن = we."
+      },
+      {
+       "t": "يَقْرَأُ",
+       "why": "ي = he."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"He drinks\" (شرب):",
+     "choices": [
+      {
+       "t": "يَشْرَبُ",
+       "ok": true,
+       "why": "ي for he."
+      },
+      {
+       "t": "أَشْرَبُ",
+       "why": "أ for I."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter starts a present verb for \"I\"?",
+     "choices": [
+      {
+       "t": "أ",
+       "ok": true,
+       "why": "أكتب."
+      },
+      {
+       "t": "ن",
+       "why": "ن is for we."
+      },
+      {
+       "t": "ي",
+       "why": "ي is for he."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Action narrator",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Watch your family for 5 minutes.",
+     "Narrate in Arabic: أمي تطبخ، أبي يقرأ، أخي يلعب.",
+     "Say what YOU are doing: أنا أتكلم!"
+    ]
+   },
+   "remember": "Present verbs start with أ (I), ي (he), ت (she/you), ن (we)."
+  },
+  {
+   "id": "arabic-3-10",
+   "unit": "u2",
+   "skill": "writing",
+   "title": "Command words",
+   "goal": "I can give and follow simple instructions in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – pronouns; past and present verbs; the three-letter root",
+    "uk": "KS2 Languages – conjugate high-frequency verbs",
+    "us": "ACTFL Novice High – create with language",
+    "cbse": "Arabic (optional) – Class 4–5 verbs",
+    "ib": "PYP language acquisition, Phase 3 – verbs"
+   },
+   "story": [
+    [
+     "jamal",
+     "Commands tell someone what to do: اُكْتُبْ (uktub) write! اِقْرَأْ (iqra') read!"
+    ],
+    [
+     "jamal",
+     "اِجْلِسْ (ijlis) sit! قِفْ (qif) stand! اِسْمَعْ (isma') listen!"
+    ],
+    [
+     "jamal",
+     "For a girl, add ي: اُكْتُبِي, اِجْلِسِي."
+    ],
+    [
+     "buddy",
+     "The first word revealed in the Quran was اقرأ: read!"
+    ]
+   ],
+   "scene": "🐪📢✋",
+   "activity": {
+    "type": "scenario",
+    "say": "Follow the teacher's instruction.",
+    "scenes": [
+     {
+      "em": "🪑",
+      "text": "The teacher says: اِجْلِسْ!",
+      "options": [
+       {
+        "t": "Sit down",
+        "good": true,
+        "result": "ijlis = sit."
+       },
+       {
+        "t": "Stand up",
+        "good": false,
+        "result": "Stand is qif."
+       }
+      ]
+     },
+     {
+      "em": "👂",
+      "text": "The teacher says: اِسْمَعْ!",
+      "options": [
+       {
+        "t": "Listen",
+        "good": true,
+        "result": "isma' = listen."
+       },
+       {
+        "t": "Write",
+        "good": false,
+        "result": "Write is uktub."
+       }
+      ]
+     },
+     {
+      "em": "📖",
+      "text": "The teacher says: اِقْرَأْ!",
+      "options": [
+       {
+        "t": "Read",
+        "good": true,
+        "result": "iqra' = read."
+       },
+       {
+        "t": "Draw",
+        "good": false,
+        "result": "Draw is irsum."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Tell a girl to write:",
+     "choices": [
+      {
+       "t": "اكتبي (uktubee)",
+       "ok": true,
+       "why": "Add ي for a girl."
+      },
+      {
+       "t": "اكتب (uktub)",
+       "why": "That is for a boy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"qif\" means…",
+     "choices": [
+      {
+       "t": "stand",
+       "ok": true,
+       "why": "قف = stand."
+      },
+      {
+       "t": "sit",
+       "why": "Sit is ijlis."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"iqra'\" means…",
+     "choices": [
+      {
+       "t": "read",
+       "ok": true,
+       "why": "اقرأ = read."
+      },
+      {
+       "t": "listen",
+       "why": "Listen is isma'."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Arabic Simon says",
+    "time": "10 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Give commands in Arabic: قف، اجلس، اقفز (jump)!",
+     "Only follow if you hear \"Simon says\" (قال سيمون).",
+     "Take turns being the leader."
+    ]
+   },
+   "remember": "Commands: uktub write, iqra' read, ijlis sit, qif stand. Add ي for a girl."
+  },
+  {
+   "id": "arabic-3-11",
+   "unit": "u3",
+   "skill": "writing",
+   "title": "Two kinds of sentence",
+   "goal": "I can tell a nominal sentence (starts with a noun) from a verbal sentence (starts with a verb).",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – nominal and verbal sentences, adjective agreement, prepositions, connectives",
+    "uk": "KS2 Languages – write sentences from memory using familiar structures",
+    "us": "ACTFL Novice High – sentence-level writing",
+    "cbse": "Arabic (optional) – Class 4–5 sentence building",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic has two sentence types."
+    ],
+    [
+     "jamal",
+     "Nominal (jumla ismiyya): starts with a noun. الشَّمْسُ مُشْرِقَةٌ: The sun is shining."
+    ],
+    [
+     "jamal",
+     "Verbal (jumla fi'liyya): starts with a verb. ذَهَبَ الوَلَدُ: The boy went."
+    ],
+    [
+     "buddy",
+     "And Arabic often has no word for \"is\"!"
+    ]
+   ],
+   "scene": "🐪🧩📝",
+   "activity": {
+    "type": "sort",
+    "say": "Nominal (noun first) or verbal (verb first)?",
+    "bins": [
+     {
+      "name": "اسمية nominal",
+      "em": "🏷️"
+     },
+     {
+      "name": "فعلية verbal",
+      "em": "🏃"
+     }
+    ],
+    "items": [
+     {
+      "t": "الجو جميل",
+      "bin": 0,
+      "why": "Starts with الجو (noun)."
+     },
+     {
+      "t": "البيت كبير",
+      "bin": 0,
+      "why": "Starts with البيت."
+     },
+     {
+      "t": "أبي طبيب",
+      "bin": 0,
+      "why": "Starts with أبي."
+     },
+     {
+      "t": "كتب الطالب الدرس",
+      "bin": 1,
+      "why": "Starts with كتب (verb)."
+     },
+     {
+      "t": "يلعب الأطفال",
+      "bin": 1,
+      "why": "Starts with يلعب."
+     },
+     {
+      "t": "طار الصقر",
+      "bin": 1,
+      "why": "Starts with طار."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "الكتابُ مفيدٌ is…",
+     "choices": [
+      {
+       "t": "nominal",
+       "ok": true,
+       "why": "It starts with a noun."
+      },
+      {
+       "t": "verbal",
+       "why": "No verb at the start."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where is the word \"is\" in البيتُ كبيرٌ?",
+     "choices": [
+      {
+       "t": "There isn't one!",
+       "ok": true,
+       "why": "Arabic doesn't need \"is\" here."
+      },
+      {
+       "t": "كبير",
+       "why": "كبير means big."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Turn الولد ذهب into a verbal sentence:",
+     "choices": [
+      {
+       "t": "ذهب الولد",
+       "ok": true,
+       "why": "Verb first."
+      },
+      {
+       "t": "الولد ذاهب",
+       "why": "That is still nominal."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sentence flip",
+    "time": "10 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write 3 nominal sentences about your home.",
+     "Write 3 verbal sentences about your day.",
+     "Underline the first word of each."
+    ]
+   },
+   "remember": "Nominal sentences start with a noun; verbal sentences start with a verb."
+  },
+  {
+   "id": "arabic-3-12",
+   "unit": "u3",
+   "skill": "writing",
+   "title": "Adjectives that match",
+   "goal": "I can make adjectives match in gender, number and \"al-\".",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – nominal and verbal sentences, adjective agreement, prepositions, connectives",
+    "uk": "KS2 Languages – write sentences from memory using familiar structures",
+    "us": "ACTFL Novice High – sentence-level writing",
+    "cbse": "Arabic (optional) – Class 4–5 sentence building",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Adjectives copy their noun: boy or girl, one or many, with or without ال."
+    ],
+    [
+     "jamal",
+     "وَلَدٌ طَوِيلٌ (a tall boy). البِنْتُ الطَّوِيلَةُ (the tall girl)."
+    ],
+    [
+     "buddy",
+     "Copy cat adjectives!"
+    ]
+   ],
+   "scene": "🐪🪞📏",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 3 phrases where the adjective matches correctly.",
+    "groups": [
+     {
+      "name": "Correct",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "البيت الكبير",
+      "group": 0
+     },
+     {
+      "t": "سيارة جديدة",
+      "group": 0
+     },
+     {
+      "t": "المدينة الجميلة",
+      "group": 0
+     },
+     {
+      "t": "البنت طويل",
+      "group": -1,
+      "why": "Girl word needs طويلة."
+     },
+     {
+      "t": "الكتاب جديدة",
+      "group": -1,
+      "why": "كتاب is masculine: جديد."
+     },
+     {
+      "t": "شجرة الكبيرة",
+      "group": -1,
+      "why": "If the noun has no ال, the adjective has none."
+     }
+    ],
+    "explain": "Adjectives match in gender and in ال.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"The new school\":",
+     "choices": [
+      {
+       "t": "المدرسة الجديدة",
+       "ok": true,
+       "why": "Both feminine, both with ال."
+      },
+      {
+       "t": "المدرسة جديد",
+       "why": "Must match: الجديدة."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"A big camel\":",
+     "choices": [
+      {
+       "t": "جمل كبير",
+       "ok": true,
+       "why": "Both masculine, no ال."
+      },
+      {
+       "t": "جمل الكبير",
+       "why": "No ال on جمل, so none on كبير."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Adjectives in Arabic go…",
+     "choices": [
+      {
+       "t": "after the noun",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "before the noun",
+       "why": "That is English."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Describe the room",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Describe 5 things in your room with matching adjectives.",
+     "Check: boy/girl? ال or not?",
+     "Ask a grown-up to check."
+    ]
+   },
+   "remember": "Adjectives come after the noun and match it in gender, number and ال."
+  },
+  {
+   "id": "arabic-3-13",
+   "unit": "u3",
+   "skill": "writing",
+   "title": "Where is it? Prepositions",
+   "goal": "I can use في، على، تحت، فوق، بجانب، أمام، خلف.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – nominal and verbal sentences, adjective agreement, prepositions, connectives",
+    "uk": "KS2 Languages – write sentences from memory using familiar structures",
+    "us": "ACTFL Novice High – sentence-level writing",
+    "cbse": "Arabic (optional) – Class 4–5 sentence building",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Where is the cat? القِطَّةُ عَلَى الكُرْسِيِّ: on the chair."
+    ],
+    [
+     "jamal",
+     "في in, على on, تحت under, فوق above, بجانب next to, أمام in front of, خلف behind."
+    ],
+    [
+     "buddy",
+     "I am behind the dune: أنا خلف الكثيب!"
+    ]
+   ],
+   "scene": "🐪📍🐱",
+   "activity": {
+    "type": "match",
+    "say": "Match each preposition.",
+    "pairs": [
+     [
+      "في",
+      "in"
+     ],
+     [
+      "على",
+      "on"
+     ],
+     [
+      "تحت",
+      "under"
+     ],
+     [
+      "فوق",
+      "above"
+     ],
+     [
+      "بجانب",
+      "next to"
+     ],
+     [
+      "خلف",
+      "behind"
+     ]
+    ],
+    "explain": "fee, alaa, taHt, fawq, bijaanib, khalf."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The ball is under the table:",
+     "choices": [
+      {
+       "t": "الكرة تحت الطاولة",
+       "ok": true,
+       "why": "taHt = under."
+      },
+      {
+       "t": "الكرة على الطاولة",
+       "why": "alaa = on."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"أمام\" means…",
+     "choices": [
+      {
+       "t": "in front of",
+       "ok": true,
+       "why": "amaam."
+      },
+      {
+       "t": "behind",
+       "why": "Behind is khalf."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The bird is above the tree:",
+     "choices": [
+      {
+       "t": "الطائر فوق الشجرة",
+       "ok": true,
+       "why": "fawq = above."
+      },
+      {
+       "t": "الطائر في الشجرة",
+       "why": "fee = in."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Hide and say",
+    "time": "10 min",
+    "materials": [
+     "A small toy"
+    ],
+    "steps": [
+     "A grown-up hides a toy.",
+     "When you find it, say where in Arabic: تحت الوسادة!",
+     "Swap and hide it for them."
+    ]
+   },
+   "remember": "fee in, alaa on, taHt under, fawq above, bijaanib next to, khalf behind."
+  },
+  {
+   "id": "arabic-3-14",
+   "unit": "u3",
+   "skill": "writing",
+   "title": "Joining words",
+   "goal": "I can join ideas with و، ثم، لكن، لأن، أو.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – nominal and verbal sentences, adjective agreement, prepositions, connectives",
+    "uk": "KS2 Languages – write sentences from memory using familiar structures",
+    "us": "ACTFL Novice High – sentence-level writing",
+    "cbse": "Arabic (optional) – Class 4–5 sentence building",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Joining words make longer, smarter sentences."
+    ],
+    [
+     "jamal",
+     "و and, ثُمَّ then, لَكِنَّ but, لِأَنَّ because, أَوْ or."
+    ],
+    [
+     "jamal",
+     "أُحِبُّ الصَّيْفَ لِأَنَّنِي أَسْبَحُ فِي البَحْرِ: I love summer because I swim in the sea."
+    ],
+    [
+     "buddy",
+     "و joins straight onto the next word: وَالقمر!"
+    ]
+   ],
+   "scene": "🐪🔗💬",
+   "activity": {
+    "type": "match",
+    "say": "Match each joining word.",
+    "pairs": [
+     [
+      "و",
+      "and"
+     ],
+     [
+      "ثم",
+      "then"
+     ],
+     [
+      "لكن",
+      "but"
+     ],
+     [
+      "لأن",
+      "because"
+     ],
+     [
+      "أو",
+      "or"
+     ]
+    ],
+    "explain": "wa, thumma, laakin, li'anna, aw."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "أنا جائع ___ أريد أن آكل.",
+     "choices": [
+      {
+       "t": "لذلك (so)",
+       "ok": true,
+       "why": "I am hungry, so I want to eat."
+      },
+      {
+       "t": "لكن (but)",
+       "why": "\"but\" does not fit."
+      },
+      {
+       "t": "أو (or)",
+       "why": "\"or\" does not fit."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "الجو حار ___ الماء بارد.",
+     "choices": [
+      {
+       "t": "لكن",
+       "ok": true,
+       "why": "The weather is hot but the water is cold."
+      },
+      {
+       "t": "لأن",
+       "why": "That does not make sense."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"li'anna\" means…",
+     "choices": [
+      {
+       "t": "because",
+       "ok": true,
+       "why": "لأن = because."
+      },
+      {
+       "t": "then",
+       "why": "then is thumma."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Because game",
+    "time": "10 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Someone says a sentence: أحب القطط.",
+     "Next person adds لأن…",
+     "Then someone adds لكن…! Build the longest sentence."
+    ]
+   },
+   "remember": "wa and, thumma then, laakin but, li'anna because, aw or."
+  },
+  {
+   "id": "arabic-3-15",
+   "unit": "u3",
+   "skill": "writing",
+   "title": "Questions and negatives",
+   "goal": "I can ask yes/no questions and say \"not\".",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – nominal and verbal sentences, adjective agreement, prepositions, connectives",
+    "uk": "KS2 Languages – write sentences from memory using familiar structures",
+    "us": "ACTFL Novice High – sentence-level writing",
+    "cbse": "Arabic (optional) – Class 4–5 sentence building",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Make a yes/no question with هَلْ: هَلْ تُحِبُّ التَّمْرَ؟ Do you like dates?"
+    ],
+    [
+     "jamal",
+     "Say \"not\" with لا for present verbs: لا أُحِبُّ. And لَيْسَ for \"is not\": الجو لَيْسَ حارًا."
+    ],
+    [
+     "buddy",
+     "نعم، أحب التمر!"
+    ]
+   ],
+   "scene": "🐪❓🚫",
+   "activity": {
+    "type": "sort",
+    "say": "Question or negative?",
+    "bins": [
+     {
+      "name": "Question هل",
+      "em": "❓"
+     },
+     {
+      "name": "Negative لا / ليس",
+      "em": "🚫"
+     }
+    ],
+    "items": [
+     {
+      "t": "هل أنت جاهز؟",
+      "bin": 0,
+      "why": "Are you ready?"
+     },
+     {
+      "t": "هل تسكن في دبي؟",
+      "bin": 0,
+      "why": "Do you live in Dubai?"
+     },
+     {
+      "t": "هل هذا قلمك؟",
+      "bin": 0,
+      "why": "Is this your pencil?"
+     },
+     {
+      "t": "لا أشرب القهوة",
+      "bin": 1,
+      "why": "I don't drink coffee."
+     },
+     {
+      "t": "ليس الجو باردا",
+      "bin": 1,
+      "why": "The weather is not cold."
+     },
+     {
+      "t": "لا يلعب أخي",
+      "bin": 1,
+      "why": "My brother doesn't play."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Turn أنت تعبان into a question:",
+     "choices": [
+      {
+       "t": "هل أنت تعبان؟",
+       "ok": true,
+       "why": "Add هل."
+      },
+      {
+       "t": "لا أنت تعبان",
+       "why": "لا makes a negative."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"I don't know\":",
+     "choices": [
+      {
+       "t": "لا أعرف",
+       "ok": true,
+       "why": "laa a'rif."
+      },
+      {
+       "t": "هل أعرف",
+       "why": "That is a question."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The test is not hard\":",
+     "choices": [
+      {
+       "t": "الامتحان ليس صعبا",
+       "ok": true,
+       "why": "laysa = is not."
+      },
+      {
+       "t": "الامتحان لا صعب",
+       "why": "Use ليس with \"is not\"."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "20 questions",
+    "time": "15 min",
+    "materials": [
+     "Family"
+    ],
+    "steps": [
+     "Think of an animal.",
+     "Others ask هل questions: هل هو كبير؟",
+     "Answer نعم or لا."
+    ]
+   },
+   "remember": "هل makes a yes/no question. لا and ليس make negatives."
+  },
+  {
+   "id": "arabic-3-16",
+   "unit": "u4",
+   "skill": "reading",
+   "title": "Sheikh Zayed, father of the nation",
+   "goal": "I can read a text about Sheikh Zayed and answer questions.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 and Social Studies – read informational texts on UAE heritage and leaders; Arab Reading Challenge",
+    "uk": "KS2 Languages – read short texts and understand key points",
+    "us": "ACTFL Intermediate Low – interpretive reading",
+    "cbse": "Arabic (optional) – Class 4–5 reading",
+    "ib": "PYP language acquisition, Phase 3 – reading for meaning"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read: الشَّيْخُ زَايِدُ بْنُ سُلْطَانَ آلِ نَهْيَانَ هُوَ مُؤَسِّسُ دَوْلَةِ الإِمَارَاتِ العَرَبِيَّةِ المُتَّحِدَةِ."
+    ],
+    [
+     "jamal",
+     "تَأَسَّسَتِ الدَّوْلَةُ فِي الثَّانِي مِنْ دِيسَمْبَرَ سَنَةَ أَلْفٍ وَتِسْعِمِئَةٍ وَوَاحِدٍ وَسَبْعِينَ. أَحَبَّ الشَّيْخُ زَايِدُ الطَّبِيعَةَ، وَزَرَعَ أَشْجَارًا كَثِيرَةً فِي الصَّحْرَاءِ."
+    ],
+    [
+     "jamal",
+     "Sheikh Zayed founded the UAE on 2 December 1971. He loved nature and planted many trees in the desert."
+    ]
+   ],
+   "scene": "🐪🇦🇪🌳",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 3 facts from the text.",
+    "groups": [
+     {
+      "name": "Facts",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "مؤسس دولة الإمارات (founder of the UAE)",
+      "group": 0
+     },
+     {
+      "t": "أحب الطبيعة (loved nature)",
+      "group": 0
+     },
+     {
+      "t": "زرع أشجارا (planted trees)",
+      "group": 0
+     },
+     {
+      "t": "تأسست الدولة سنة ٢٠٠٠ (founded in 2000)",
+      "group": -1,
+      "why": "The text says 1971."
+     },
+     {
+      "t": "عاش في البحر (lived in the sea)",
+      "group": -1,
+      "why": "Not in the text."
+     }
+    ],
+    "explain": "Sheikh Zayed founded the UAE and loved nature.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "مَنْ مُؤَسِّسُ دَوْلَةِ الإمارات؟",
+     "choices": [
+      {
+       "t": "الشيخ زايد",
+       "ok": true,
+       "why": "Sheikh Zayed bin Sultan Al Nahyan."
+      },
+      {
+       "t": "الصقر",
+       "why": "That is the national bird."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "In which year was the UAE founded?",
+     "answer": 1971,
+     "explain": "2 December 1971."
+    },
+    {
+     "type": "choice",
+     "q": "What does \"زرع\" mean?",
+     "choices": [
+      {
+       "t": "planted",
+       "ok": true,
+       "why": "zara'a = planted."
+      },
+      {
+       "t": "drew",
+       "why": "Drew is rasama."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "National Day research",
+    "time": "20 min",
+    "materials": [
+     "Books or a website, with a grown-up"
+    ],
+    "steps": [
+     "Find 3 more facts about Sheikh Zayed.",
+     "Write one in Arabic.",
+     "Share it at dinner."
+    ]
+   },
+   "remember": "Sheikh Zayed founded the UAE on 2 December 1971 and loved nature."
+  },
+  {
+   "id": "arabic-3-17",
+   "unit": "u4",
+   "skill": "reading",
+   "title": "The pearl divers",
+   "goal": "I can read about pearl diving and explain new words from the text.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 and Social Studies – read informational texts on UAE heritage and leaders; Arab Reading Challenge",
+    "uk": "KS2 Languages – read short texts and understand key points",
+    "us": "ACTFL Intermediate Low – interpretive reading",
+    "cbse": "Arabic (optional) – Class 4–5 reading",
+    "ib": "PYP language acquisition, Phase 3 – reading for meaning"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read: قَبْلَ اكْتِشَافِ النِّفْطِ، عَمِلَ كَثِيرٌ مِنَ النَّاسِ فِي الغَوْصِ عَلَى اللُّؤْلُؤِ."
+    ],
+    [
+     "jamal",
+     "كَانَ الغَوَّاصُ يَنْزِلُ إِلَى قَاعِ البَحْرِ وَيَجْمَعُ المَحَارَ. كَانَتِ الرِّحْلَةُ طَوِيلَةً وَصَعْبَةً."
+    ],
+    [
+     "jamal",
+     "Before oil, many people worked as pearl divers. The diver went down to the sea bed and gathered oysters. The trip was long and hard."
+    ]
+   ],
+   "scene": "🐪🦪🌊",
+   "activity": {
+    "type": "match",
+    "say": "Match words from the text to their meanings.",
+    "pairs": [
+     [
+      "النفط",
+      "oil"
+     ],
+     [
+      "الغوص",
+      "diving"
+     ],
+     [
+      "اللؤلؤ",
+      "pearls"
+     ],
+     [
+      "الغواص",
+      "the diver"
+     ],
+     [
+      "المحار",
+      "oysters"
+     ],
+     [
+      "قاع البحر",
+      "the sea bed"
+     ]
+    ],
+    "explain": "Use the text to work out each word."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "ماذا كان يجمع الغواص؟",
+     "choices": [
+      {
+       "t": "المحار (oysters)",
+       "ok": true,
+       "why": "He gathered oysters."
+      },
+      {
+       "t": "السمك (fish)",
+       "why": "Not in the text."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "كيف كانت الرحلة؟",
+     "choices": [
+      {
+       "t": "طويلة وصعبة (long and hard)",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "قصيرة وسهلة (short and easy)",
+       "why": "Read again."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "This happened…",
+     "choices": [
+      {
+       "t": "before oil was found",
+       "ok": true,
+       "why": "قبل اكتشاف النفط."
+      },
+      {
+       "t": "after oil was found",
+       "why": "قبل means before."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Heritage visit",
+    "time": "1 trip",
+    "materials": [
+     "A museum or heritage village, with a grown-up"
+    ],
+    "steps": [
+     "Visit a heritage site (for example a pearling museum or heritage village).",
+     "Find the Arabic names of 3 objects.",
+     "Draw a pearl diver's tools."
+    ]
+   },
+   "remember": "Before oil, pearl divers (الغواصون) gathered oysters from the sea bed."
+  },
+  {
+   "id": "arabic-3-18",
+   "unit": "u4",
+   "skill": "reading",
+   "title": "Life in the desert",
+   "goal": "I can find the main idea and details in a text.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 and Social Studies – read informational texts on UAE heritage and leaders; Arab Reading Challenge",
+    "uk": "KS2 Languages – read short texts and understand key points",
+    "us": "ACTFL Intermediate Low – interpretive reading",
+    "cbse": "Arabic (optional) – Class 4–5 reading",
+    "ib": "PYP language acquisition, Phase 3 – reading for meaning"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read: الصَّحْرَاءُ مَكَانٌ حَارٌّ وَجَافٌّ. يَعِيشُ فِيهَا الجَمَلُ وَالمَهَا وَالضَّبُّ."
+    ],
+    [
+     "jamal",
+     "يَحْفَظُ الجَمَلُ الدُّهْنَ فِي سَنَامِهِ، وَيَسْتَطِيعُ أَنْ يَعِيشَ أَيَّامًا بِلَا مَاءٍ."
+    ],
+    [
+     "jamal",
+     "The desert is hot and dry. Camels, oryx and dhub lizards live there. The camel stores fat in its hump and can live days without water."
+    ],
+    [
+     "buddy",
+     "That's me! 🐪"
+    ]
+   ],
+   "scene": "🐪🏜️🦎",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the main idea (1) and 2 details.",
+    "groups": [
+     {
+      "name": "Main idea",
+      "em": "💡",
+      "need": 1
+     },
+     {
+      "name": "Details",
+      "em": "🔎",
+      "need": 2
+     }
+    ],
+    "items": [
+     {
+      "t": "الصحراء مكان حار وجاف وفيه حيوانات (the desert is hot, dry, with animals)",
+      "group": 0
+     },
+     {
+      "t": "الجمل يحفظ الدهن في سنامه (camel stores fat)",
+      "group": 1
+     },
+     {
+      "t": "يعيش المها في الصحراء (oryx live there)",
+      "group": 1
+     },
+     {
+      "t": "الصحراء باردة جدا (the desert is very cold)",
+      "group": -1,
+      "why": "The text says hot."
+     }
+    ],
+    "explain": "Main idea: the desert and its animals. Details: camel hump, oryx.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "أين يحفظ الجمل الدهن؟",
+     "choices": [
+      {
+       "t": "في سنامه (in its hump)",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "في رجله (in its leg)",
+       "why": "Read again."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"جاف\" means…",
+     "choices": [
+      {
+       "t": "dry",
+       "ok": true,
+       "why": "jaaf = dry."
+      },
+      {
+       "t": "wet",
+       "why": "Wet is mubtall."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is a ضب (Dabb)?",
+     "choices": [
+      {
+       "t": "a desert lizard",
+       "ok": true,
+       "why": "The spiny-tailed lizard."
+      },
+      {
+       "t": "a bird",
+       "why": "Not a bird."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Desert fact file",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Make a fact file about one desert animal.",
+     "Write its Arabic name and 3 facts.",
+     "Add a drawing."
+    ]
+   },
+   "remember": "The main idea is what the whole text is about. Details support it."
+  },
+  {
+   "id": "arabic-3-19",
+   "unit": "u4",
+   "skill": "reading",
+   "title": "The UAE today",
+   "goal": "I can read about the seven emirates and modern UAE.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 and Social Studies – read informational texts on UAE heritage and leaders; Arab Reading Challenge",
+    "uk": "KS2 Languages – read short texts and understand key points",
+    "us": "ACTFL Intermediate Low – interpretive reading",
+    "cbse": "Arabic (optional) – Class 4–5 reading",
+    "ib": "PYP language acquisition, Phase 3 – reading for meaning"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read: تَتَكَوَّنُ دَوْلَةُ الإِمَارَاتِ مِنْ سَبْعِ إِمَارَاتٍ: أَبُوظَبِي، دُبَيّ، الشَّارِقَةُ، عَجْمَانُ، أُمُّ القَيْوَيْنِ، رَأْسُ الخَيْمَةِ، الفُجَيْرَةُ."
+    ],
+    [
+     "jamal",
+     "العَاصِمَةُ هِيَ أَبُوظَبِي. وَفِي سَنَةِ ٢٠٢١ وَصَلَ «مِسْبَارُ الأَمَلِ» إِلَى كَوْكَبِ المِرِّيخِ."
+    ],
+    [
+     "jamal",
+     "The UAE has seven emirates. The capital is Abu Dhabi. In 2021 the Hope Probe reached Mars."
+    ]
+   ],
+   "scene": "🐪🏙️🚀",
+   "activity": {
+    "type": "match",
+    "say": "Match each emirate in Arabic to English.",
+    "pairs": [
+     [
+      "أبوظبي",
+      "Abu Dhabi"
+     ],
+     [
+      "دبي",
+      "Dubai"
+     ],
+     [
+      "الشارقة",
+      "Sharjah"
+     ],
+     [
+      "عجمان",
+      "Ajman"
+     ],
+     [
+      "أم القيوين",
+      "Umm Al Quwain"
+     ],
+     [
+      "رأس الخيمة",
+      "Ras Al Khaimah"
+     ],
+     [
+      "الفجيرة",
+      "Fujairah"
+     ]
+    ],
+    "explain": "Seven emirates, one nation."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "كم إمارة في الدولة؟ (How many emirates?)",
+     "answer": 7,
+     "explain": "سبع إمارات."
+    },
+    {
+     "type": "choice",
+     "q": "ما عاصمة الإمارات؟",
+     "choices": [
+      {
+       "t": "أبوظبي",
+       "ok": true,
+       "why": "Abu Dhabi is the capital."
+      },
+      {
+       "t": "دبي",
+       "why": "Dubai is the biggest city, but not the capital."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"مسبار الأمل\" reached…",
+     "choices": [
+      {
+       "t": "المريخ (Mars)",
+       "ok": true,
+       "why": "The Hope Probe reached Mars in 2021."
+      },
+      {
+       "t": "القمر (the Moon)",
+       "why": "Read again."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Map labels",
+    "time": "15 min",
+    "materials": [
+     "A UAE map printout"
+    ],
+    "steps": [
+     "Label the seven emirates in Arabic.",
+     "Mark where you live.",
+     "Which emirate is on the east coast? (Fujairah!)"
+    ]
+   },
+   "remember": "Seven emirates; capital أبوظبي; the Hope Probe reached Mars in 2021."
+  },
+  {
+   "id": "arabic-3-20",
+   "unit": "u4",
+   "skill": "reading",
+   "title": "Reading between the lines",
+   "goal": "I can infer feelings and reasons from a story.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 and Social Studies – read informational texts on UAE heritage and leaders; Arab Reading Challenge",
+    "uk": "KS2 Languages – read short texts and understand key points",
+    "us": "ACTFL Intermediate Low – interpretive reading",
+    "cbse": "Arabic (optional) – Class 4–5 reading",
+    "ib": "PYP language acquisition, Phase 3 – reading for meaning"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read: وَقَفَتْ مَرْيَمُ أَمَامَ الفَصْلِ. كَانَتْ يَدَاهَا تَرْتَجِفَانِ. نَظَرَتْ إِلَى صَدِيقَتِهَا، فَابْتَسَمَتْ صَدِيقَتُهَا. أَخَذَتْ مَرْيَمُ نَفَسًا عَمِيقًا وَبَدَأَتِ الكَلَامَ."
+    ],
+    [
+     "jamal",
+     "Maryam stood in front of the class. Her hands were shaking. She looked at her friend, who smiled. Maryam took a deep breath and began to speak."
+    ],
+    [
+     "buddy",
+     "The text never says \"nervous\", but I can tell!"
+    ]
+   ],
+   "scene": "🐪🎤👧",
+   "activity": {
+    "type": "scenario",
+    "say": "What can we infer?",
+    "scenes": [
+     {
+      "em": "🤲",
+      "text": "يداها ترتجفان (her hands shook). How did Maryam feel?",
+      "options": [
+       {
+        "t": "Nervous",
+        "good": true,
+        "result": "Shaking hands show nerves."
+       },
+       {
+        "t": "Bored",
+        "good": false,
+        "result": "Bored people don't shake."
+       }
+      ]
+     },
+     {
+      "em": "😊",
+      "text": "Her friend smiled. Why?",
+      "options": [
+       {
+        "t": "To encourage her",
+        "good": true,
+        "result": "A kind smile gives courage."
+       },
+       {
+        "t": "To laugh at her",
+        "good": false,
+        "result": "Nothing suggests that."
+       }
+      ]
+     },
+     {
+      "em": "😮‍💨",
+      "text": "She took a deep breath. Why?",
+      "options": [
+       {
+        "t": "To calm down",
+        "good": true,
+        "result": "Deep breaths help us feel calm."
+       },
+       {
+        "t": "Because she was tired",
+        "good": false,
+        "result": "The clues point to nerves."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"ترتجف\" means…",
+     "choices": [
+      {
+       "t": "shakes/trembles",
+       "ok": true,
+       "why": "tartajif."
+      },
+      {
+       "t": "claps",
+       "why": "Claps is tusaffiq."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What will probably happen next?",
+     "choices": [
+      {
+       "t": "Maryam gives her talk",
+       "ok": true,
+       "why": "She began to speak."
+      },
+      {
+       "t": "Maryam runs away",
+       "why": "She already began."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An inference is…",
+     "choices": [
+      {
+       "t": "working out what the text does not say directly",
+       "ok": true,
+       "why": "Yes, using clues."
+      },
+      {
+       "t": "copying a sentence",
+       "why": "That is finding, not inferring."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Feelings detective",
+    "time": "15 min",
+    "materials": [
+     "A storybook (any language)"
+    ],
+    "steps": [
+     "Find a moment where a character's feeling is not said.",
+     "What clues show it?",
+     "Say the feeling in Arabic: خائف، سعيد، متوتر."
+    ]
+   },
+   "remember": "Clues in the text help me infer what is not said."
+  },
+  {
+   "id": "arabic-3-21",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Dictation: imlaa'",
+   "goal": "I can write words I hear, including hamza on alif and taa marbuta.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – dictation (imlaa'), paragraphs, friendly letters, describing a picture",
+    "uk": "KS2 Languages – write phrases and short texts",
+    "us": "ACTFL Novice High – presentational writing",
+    "cbse": "Arabic (optional) – Class 4–5 writing",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Imlaa' is dictation: listen, then write."
+    ],
+    [
+     "jamal",
+     "Tricky bits: ة vs ت at the end, and the hamza: أ (a/u sound) above, إ (i sound) below."
+    ],
+    [
+     "jamal",
+     "أَسَد (asad) has hamza above. إِبْرِيق (ibreeq, jug) has hamza below."
+    ],
+    [
+     "buddy",
+     "Hamza is a little \"catch\" in the voice!"
+    ]
+   ],
+   "scene": "🐪👂✍️",
+   "activity": {
+    "type": "sort",
+    "say": "Hamza above (أ) or below (إ)?",
+    "bins": [
+     {
+      "name": "أ above",
+      "em": "⬆️"
+     },
+     {
+      "name": "إ below",
+      "em": "⬇️"
+     }
+    ],
+    "items": [
+     {
+      "t": "أسد asad",
+      "bin": 0,
+      "why": "a sound: above."
+     },
+     {
+      "t": "أمي ummi",
+      "bin": 0,
+      "why": "u sound: above."
+     },
+     {
+      "t": "أرنب arnab",
+      "bin": 0,
+      "why": "a sound: above."
+     },
+     {
+      "t": "إبريق ibreeq",
+      "bin": 1,
+      "why": "i sound: below."
+     },
+     {
+      "t": "إصبع iSba'",
+      "bin": 1,
+      "why": "i sound: below."
+     },
+     {
+      "t": "إمارات imaaraat",
+      "bin": 1,
+      "why": "i sound: below."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is spelled correctly (school)?",
+     "choices": [
+      {
+       "t": "مدرسة",
+       "ok": true,
+       "why": "Ends with ة."
+      },
+      {
+       "t": "مدرست",
+       "why": "Use ة at the end of this word."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct (Emirates)?",
+     "choices": [
+      {
+       "t": "إمارات",
+       "ok": true,
+       "why": "i sound: hamza below."
+      },
+      {
+       "t": "أمارات",
+       "why": "imaaraat starts with \"i\"."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct (she wrote)?",
+     "choices": [
+      {
+       "t": "كتبت",
+       "ok": true,
+       "why": "Verbs end with open ت."
+      },
+      {
+       "t": "كتبة",
+       "why": "Verbs never end with ة."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family dictation",
+    "time": "10 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "A grown-up reads 8 words slowly.",
+     "Write them. Check together.",
+     "Practise the ones you missed 3 times."
+    ]
+   },
+   "remember": "أ for a/u sounds, إ for i sounds; ة ends nouns, ت ends verbs."
+  },
+  {
+   "id": "arabic-3-22",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "A great paragraph",
+   "goal": "I can write a paragraph with a topic sentence, details and an ending.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – dictation (imlaa'), paragraphs, friendly letters, describing a picture",
+    "uk": "KS2 Languages – write phrases and short texts",
+    "us": "ACTFL Novice High – presentational writing",
+    "cbse": "Arabic (optional) – Class 4–5 writing",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "A paragraph is like a sandwich: a topic sentence, 2–3 details, and a closing sentence."
+    ],
+    [
+     "jamal",
+     "Topic: أُحِبُّ فَصْلَ الشِّتَاءِ فِي الإِمَارَاتِ. Details: الجَوُّ جَمِيلٌ. نَذْهَبُ إِلَى البَرِّ… Closing: لِذَلِكَ هُوَ فَصْلِي المُفَضَّلُ."
+    ],
+    [
+     "buddy",
+     "Bread, filling, bread!"
+    ]
+   ],
+   "scene": "🐪🥪📝",
+   "activity": {
+    "type": "order",
+    "say": "Put the paragraph in order.",
+    "items": [
+     "أحب فصل الشتاء في الإمارات.",
+     "الجو جميل وبارد قليلا.",
+     "نذهب مع العائلة إلى البر ونخيّم.",
+     "لذلك هو فصلي المفضل."
+    ],
+    "explain": "Topic, details, closing."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is the topic sentence?",
+     "choices": [
+      {
+       "t": "أحب فصل الشتاء في الإمارات.",
+       "ok": true,
+       "why": "It says what the paragraph is about."
+      },
+      {
+       "t": "نذهب إلى البر.",
+       "why": "That is a detail."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"لذلك\" means…",
+     "choices": [
+      {
+       "t": "so / that's why",
+       "ok": true,
+       "why": "It starts a conclusion."
+      },
+      {
+       "t": "but",
+       "why": "But is لكن."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A good paragraph has…",
+     "choices": [
+      {
+       "t": "one main idea",
+       "ok": true,
+       "why": "Every sentence supports it."
+      },
+      {
+       "t": "many different topics",
+       "why": "That is confusing."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "My favourite season",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a 4-sentence paragraph about your favourite season in Arabic.",
+     "Use و and لأن.",
+     "Read it to someone and ask for one tip."
+    ]
+   },
+   "remember": "A paragraph: topic sentence, details, closing sentence."
+  },
+  {
+   "id": "arabic-3-23",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Writing a friendly letter",
+   "goal": "I can write a short letter with greeting, body and closing.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – dictation (imlaa'), paragraphs, friendly letters, describing a picture",
+    "uk": "KS2 Languages – write phrases and short texts",
+    "us": "ACTFL Novice High – presentational writing",
+    "cbse": "Arabic (optional) – Class 4–5 writing",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "A letter in Arabic starts with a greeting: عَزِيزِي أَحْمَد (Dear Ahmed) or عَزِيزَتِي سَارَة (Dear Sara)."
+    ],
+    [
+     "jamal",
+     "Then السَّلَامُ عَلَيْكُمْ، كَيْفَ حَالُكَ؟ Then your news."
+    ],
+    [
+     "jamal",
+     "End with مَعَ تَحِيَّاتِي (with my greetings) and your name."
+    ]
+   ],
+   "scene": "🐪✉️💌",
+   "activity": {
+    "type": "order",
+    "say": "Put the letter in order.",
+    "items": [
+     "عزيزتي جدتي،",
+     "السلام عليكم، كيف حالك؟",
+     "أنا بخير. ذهبت أمس إلى الحديقة ولعبت مع أخي.",
+     "أشتاق إليك كثيرا.",
+     "مع تحياتي، سلمى"
+    ],
+    "explain": "Greeting, salaam, news, feelings, closing."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Writing to a girl, \"Dear\" is…",
+     "choices": [
+      {
+       "t": "عزيزتي",
+       "ok": true,
+       "why": "Feminine: azeezatee."
+      },
+      {
+       "t": "عزيزي",
+       "why": "That is for a boy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"أشتاق إليك\" means…",
+     "choices": [
+      {
+       "t": "I miss you",
+       "ok": true,
+       "why": "ashtaaqu ilayk."
+      },
+      {
+       "t": "I see you",
+       "why": "Not quite."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where do you write your name?",
+     "choices": [
+      {
+       "t": "At the end, after مع تحياتي",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "At the very start",
+       "why": "The greeting goes first."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Real letter",
+    "time": "20 min",
+    "materials": [
+     "Card or paper",
+     "An envelope"
+    ],
+    "steps": [
+     "Write a short Arabic letter to a grandparent or friend.",
+     "Use all 5 parts.",
+     "Post it or hand it over!"
+    ]
+   },
+   "remember": "Letter: عزيزي/عزيزتي, salaam, news, feelings, مع تحياتي + name."
+  },
+  {
+   "id": "arabic-3-24",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Describe a picture",
+   "goal": "I can describe a picture using where, who and what is happening.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – dictation (imlaa'), paragraphs, friendly letters, describing a picture",
+    "uk": "KS2 Languages – write phrases and short texts",
+    "us": "ACTFL Novice High – presentational writing",
+    "cbse": "Arabic (optional) – Class 4–5 writing",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Look at a beach picture: فِي الصُّورَةِ شَاطِئٌ جَمِيلٌ."
+    ],
+    [
+     "jamal",
+     "Say who: أَطْفَالٌ يَلْعَبُونَ. Say where: بِجَانِبِ البَحْرِ. Add colours and feelings."
+    ],
+    [
+     "buddy",
+     "Start with فِي الصُّورَةِ: In the picture…"
+    ]
+   ],
+   "scene": "🐪🖼️🏖️",
+   "activity": {
+    "type": "picker",
+    "say": "A beach picture shows: children building sandcastles, a blue sea, a dhow boat. Pick 3 good describing sentences.",
+    "groups": [
+     {
+      "name": "Good",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "في الصورة شاطئ جميل.",
+      "group": 0
+     },
+     {
+      "t": "يبني الأطفال قلاعا من الرمل.",
+      "group": 0
+     },
+     {
+      "t": "البحر أزرق وفيه سفينة شراعية.",
+      "group": 0
+     },
+     {
+      "t": "الأطفال في المدرسة.",
+      "group": -1,
+      "why": "They are at the beach."
+     },
+     {
+      "t": "الثلج أبيض.",
+      "group": -1,
+      "why": "There is no snow at the beach!"
+     }
+    ],
+    "explain": "Say where, who, what is happening and colours.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"In the picture\" is…",
+     "choices": [
+      {
+       "t": "في الصورة",
+       "ok": true,
+       "why": "fee aS-Soora."
+      },
+      {
+       "t": "هذا الصورة",
+       "why": "Use هذه for feminine صورة."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"يبنون\" means…",
+     "choices": [
+      {
+       "t": "they are building",
+       "ok": true,
+       "why": "yabnoon."
+      },
+      {
+       "t": "they are eating",
+       "why": "Eating is ya'kuloon."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which adds a feeling?",
+     "choices": [
+      {
+       "t": "الأطفال سعداء.",
+       "ok": true,
+       "why": "The children are happy."
+      },
+      {
+       "t": "البحر أزرق.",
+       "why": "That is a colour."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Photo talk",
+    "time": "15 min",
+    "materials": [
+     "A family photo"
+    ],
+    "steps": [
+     "Describe a family photo in 5 Arabic sentences.",
+     "Who, where, what, colours, feelings.",
+     "Write the best 3."
+    ]
+   },
+   "remember": "Describe: في الصورة… who, where, what is happening, colours, feelings."
+  },
+  {
+   "id": "arabic-3-25",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Edit like an author",
+   "goal": "I can check my Arabic writing for common mistakes.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – dictation (imlaa'), paragraphs, friendly letters, describing a picture",
+    "uk": "KS2 Languages – write phrases and short texts",
+    "us": "ACTFL Novice High – presentational writing",
+    "cbse": "Arabic (optional) – Class 4–5 writing",
+    "ib": "PYP language acquisition, Phase 3 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Great writers check their work! Use this list:"
+    ],
+    [
+     "jamal",
+     "1. Does each sentence make sense? 2. Do adjectives match? 3. ة or ت? 4. Hamza? 5. Full stops and commas (،)."
+    ],
+    [
+     "buddy",
+     "Arabic comma is upside down: ، and the question mark is backwards: ؟"
+    ]
+   ],
+   "scene": "🐪🔍✏️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the 3 sentences with NO mistakes.",
+    "groups": [
+     {
+      "name": "Correct",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "ذهبت إلى المدرسة.",
+      "group": 0
+     },
+     {
+      "t": "البنت الطويلة تقرأ.",
+      "group": 0
+     },
+     {
+      "t": "هل تحب السباحة؟",
+      "group": 0
+     },
+     {
+      "t": "البنت الطويل تقرأ.",
+      "group": -1,
+      "why": "Adjective must be feminine: الطويلة."
+     },
+     {
+      "t": "هي كتبة الدرس.",
+      "group": -1,
+      "why": "Verb ends with ت: كتبت."
+     },
+     {
+      "t": "أنا أحب الإمارات?",
+      "group": -1,
+      "why": "Arabic uses ؟ and this is not a question anyway."
+     }
+    ],
+    "explain": "Check meaning, agreement, ة/ت, hamza and punctuation.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Arabic question mark:",
+     "choices": [
+      {
+       "t": "؟",
+       "ok": true,
+       "why": "It faces the other way."
+      },
+      {
+       "t": "?",
+       "why": "That is the English one."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Fix: المدرسة كبير",
+     "choices": [
+      {
+       "t": "المدرسة كبيرة",
+       "ok": true,
+       "why": "Feminine noun, feminine adjective."
+      },
+      {
+       "t": "المدرسة كبيرو",
+       "why": "Not a word."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Arabic comma:",
+     "choices": [
+      {
+       "t": "،",
+       "ok": true,
+       "why": "Upside-down comma."
+      },
+      {
+       "t": ",",
+       "why": "That is the English comma."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Edit pass",
+    "time": "10 min",
+    "materials": [
+     "Your paragraph from this unit"
+    ],
+    "steps": [
+     "Read your paragraph again.",
+     "Use the 5-point checklist.",
+     "Fix 2 things and rewrite it neatly."
+    ]
+   },
+   "remember": "Check: meaning, agreement, ة/ت, hamza, punctuation (، ؟)."
+  },
+  {
+   "id": "arabic-3-26",
+   "unit": "u6",
+   "skill": "vocab",
+   "title": "Wise proverbs",
+   "goal": "I can explain the meaning of Arabic proverbs.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – proverbs, Nabati poetry, calligraphy scripts, Arabic Language Day (18 December)",
+    "uk": "KS2 Languages – songs, poems and culture",
+    "us": "ACTFL Cultures standard – practices and products",
+    "cbse": "Arabic (optional) – culture",
+    "ib": "PYP language acquisition, Phase 3 – language and culture"
+   },
+   "story": [
+    [
+     "jamal",
+     "Proverbs (amthaal) are short, wise sayings."
+    ],
+    [
+     "jamal",
+     "مَنْ جَدَّ وَجَدَ: Whoever works hard, finds (success)."
+    ],
+    [
+     "jamal",
+     "الصَّدِيقُ وَقْتَ الضِّيقِ: A friend in hard times."
+    ],
+    [
+     "jamal",
+     "الوَقْتُ كَالسَّيْفِ، إِنْ لَمْ تَقْطَعْهُ قَطَعَكَ: Time is like a sword: if you don't cut it, it cuts you."
+    ]
+   ],
+   "scene": "🐪📜💡",
+   "activity": {
+    "type": "match",
+    "say": "Match each proverb to its meaning.",
+    "pairs": [
+     [
+      "من جد وجد",
+      "Hard work brings success"
+     ],
+     [
+      "الصديق وقت الضيق",
+      "A true friend helps when things are hard"
+     ],
+     [
+      "الوقت كالسيف",
+      "Use your time well"
+     ],
+     [
+      "العلم نور",
+      "Knowledge is light"
+     ]
+    ],
+    "explain": "Proverbs pack big ideas into few words."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Your friend helps you when you are sick. Which proverb fits?",
+     "choices": [
+      {
+       "t": "الصديق وقت الضيق",
+       "ok": true,
+       "why": "A friend in need."
+      },
+      {
+       "t": "العلم نور",
+       "why": "That is about knowledge."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "You practised a lot and won. Which fits?",
+     "choices": [
+      {
+       "t": "من جد وجد",
+       "ok": true,
+       "why": "Effort brings results."
+      },
+      {
+       "t": "الوقت كالسيف",
+       "why": "That is about time."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"amthaal\" means…",
+     "choices": [
+      {
+       "t": "proverbs",
+       "ok": true,
+       "why": "أمثال."
+      },
+      {
+       "t": "poems",
+       "why": "Poems are qaSaa'id."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Proverb of the week",
+    "time": "1 week",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Pick one proverb and stick it on the fridge.",
+     "Ask grandparents for a proverb they know.",
+     "Find a moment this week when it came true."
+    ]
+   },
+   "remember": "Proverbs are wise sayings: من جد وجد = hard work brings success."
+  },
+  {
+   "id": "arabic-3-27",
+   "unit": "u6",
+   "skill": "vocab",
+   "title": "Calligraphy scripts",
+   "goal": "I can recognise famous Arabic calligraphy styles.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – proverbs, Nabati poetry, calligraphy scripts, Arabic Language Day (18 December)",
+    "uk": "KS2 Languages – songs, poems and culture",
+    "us": "ACTFL Cultures standard – practices and products",
+    "cbse": "Arabic (optional) – culture",
+    "ib": "PYP language acquisition, Phase 3 – language and culture"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic calligraphy has many scripts. Naskh (النسخ) is clear, used in books."
+    ],
+    [
+     "jamal",
+     "Ruq'a (الرقعة) is quick everyday handwriting. Thuluth (الثلث) is tall and curvy, on mosques."
+    ],
+    [
+     "jamal",
+     "Kufic (الكوفي) is the oldest, square and angular. Diwani (الديواني) is swirly, used for royal letters."
+    ]
+   ],
+   "scene": "🐪🖋️🕌",
+   "activity": {
+    "type": "match",
+    "say": "Match each script to its description.",
+    "pairs": [
+     [
+      "Naskh النسخ",
+      "clear, used in books"
+     ],
+     [
+      "Ruq'a الرقعة",
+      "quick everyday handwriting"
+     ],
+     [
+      "Thuluth الثلث",
+      "tall and curvy, on mosques"
+     ],
+     [
+      "Kufic الكوفي",
+      "oldest, square and angular"
+     ],
+     [
+      "Diwani الديواني",
+      "swirly, for royal letters"
+     ]
+    ],
+    "explain": "Five famous scripts."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which script is printed in most schoolbooks?",
+     "choices": [
+      {
+       "t": "Naskh",
+       "ok": true,
+       "why": "Clear and easy to read."
+      },
+      {
+       "t": "Diwani",
+       "why": "Diwani is too swirly for books."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Square, blocky letters are…",
+     "choices": [
+      {
+       "t": "Kufic",
+       "ok": true,
+       "why": "The oldest style."
+      },
+      {
+       "t": "Ruq'a",
+       "why": "Ruq'a is handwriting."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A calligrapher is called…",
+     "choices": [
+      {
+       "t": "خطاط (khaTTaaT)",
+       "ok": true,
+       "why": "From khaTT, writing."
+      },
+      {
+       "t": "رسام (rassaam)",
+       "why": "That is a painter."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Script spotting",
+    "time": "1 week",
+    "materials": [
+     "Eyes!"
+    ],
+    "steps": [
+     "Look for calligraphy on buildings, coins, logos and books.",
+     "Guess the script.",
+     "Try copying one word in Kufic using squared paper."
+    ]
+   },
+   "remember": "Naskh (books), Ruq'a (handwriting), Thuluth (mosques), Kufic (square), Diwani (swirly)."
+  },
+  {
+   "id": "arabic-3-28",
+   "unit": "u6",
+   "skill": "vocab",
+   "title": "Poetry and Nabati",
+   "goal": "I can enjoy rhythm and rhyme in Arabic poetry.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – proverbs, Nabati poetry, calligraphy scripts, Arabic Language Day (18 December)",
+    "uk": "KS2 Languages – songs, poems and culture",
+    "us": "ACTFL Cultures standard – practices and products",
+    "cbse": "Arabic (optional) – culture",
+    "ib": "PYP language acquisition, Phase 3 – language and culture"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic poetry is famous for rhythm and the same rhyme at the end of every line (qaafiya)."
+    ],
+    [
+     "jamal",
+     "In the Gulf, Nabati poetry is in local Arabic. Sheikh Zayed wrote Nabati poems!"
+    ],
+    [
+     "jamal",
+     "Poets compete on TV shows like \"Million's Poet\" in Abu Dhabi."
+    ],
+    [
+     "buddy",
+     "Rhyme at the end of every line? I can do that!"
+    ]
+   ],
+   "scene": "🐪🎙️📜",
+   "activity": {
+    "type": "sort",
+    "say": "Do these line endings rhyme (same qaafiya)?",
+    "bins": [
+     {
+      "name": "Rhymes with -aar",
+      "em": "🎵"
+     },
+     {
+      "name": "Does not",
+      "em": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "نهار (nahaar, day)",
+      "bin": 0,
+      "why": "-aar."
+     },
+     {
+      "t": "بحار (biHaar, seas)",
+      "bin": 0,
+      "why": "-aar."
+     },
+     {
+      "t": "أشجار (ashjaar, trees)",
+      "bin": 0,
+      "why": "-aar."
+     },
+     {
+      "t": "دار (daar, home)",
+      "bin": 0,
+      "why": "-aar."
+     },
+     {
+      "t": "قمر (qamar, moon)",
+      "bin": 1,
+      "why": "-ar, not -aar."
+     },
+     {
+      "t": "كتاب (kitaab)",
+      "bin": 1,
+      "why": "-aab."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"qaafiya\" is…",
+     "choices": [
+      {
+       "t": "the rhyme at the end of each line",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the title of the poem",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Nabati poetry is written in…",
+     "choices": [
+      {
+       "t": "local Gulf Arabic",
+       "ok": true,
+       "why": "The everyday language of the region."
+      },
+      {
+       "t": "English",
+       "why": "No!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which leader of the UAE wrote Nabati poems?",
+     "choices": [
+      {
+       "t": "Sheikh Zayed",
+       "ok": true,
+       "why": "He loved poetry."
+      },
+      {
+       "t": "Nobody",
+       "why": "Many UAE leaders wrote poems."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family poem",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write 4 short Arabic lines that all end in -aar (دار، نهار، أشجار، بحار).",
+     "Clap the rhythm.",
+     "Perform it for your family!"
+    ]
+   },
+   "remember": "Arabic poems keep one rhyme (qaafiya). Nabati poetry is the poetry of the Gulf."
+  },
+  {
+   "id": "arabic-3-29",
+   "unit": "u6",
+   "skill": "vocab",
+   "title": "One word, many meanings",
+   "goal": "I can use context to work out which meaning a word has.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – proverbs, Nabati poetry, calligraphy scripts, Arabic Language Day (18 December)",
+    "uk": "KS2 Languages – songs, poems and culture",
+    "us": "ACTFL Cultures standard – practices and products",
+    "cbse": "Arabic (optional) – culture",
+    "ib": "PYP language acquisition, Phase 3 – language and culture"
+   },
+   "story": [
+    [
+     "jamal",
+     "Some Arabic words have more than one meaning. عَيْن means eye, but also a water spring!"
+    ],
+    [
+     "jamal",
+     "Al Ain (العين) city is named after its springs."
+    ],
+    [
+     "buddy",
+     "So context tells me which one!"
+    ]
+   ],
+   "scene": "🐪👁️💧",
+   "activity": {
+    "type": "scenario",
+    "say": "Which meaning of عين?",
+    "scenes": [
+     {
+      "em": "👁️",
+      "text": "أَغْلَقَ الطِّفْلُ عَيْنَهُ وَنَامَ. (The child closed his ___ and slept.)",
+      "options": [
+       {
+        "t": "eye",
+        "good": true,
+        "result": "You close your eye to sleep."
+       },
+       {
+        "t": "spring of water",
+        "good": false,
+        "result": "You can't close a spring!"
+       }
+      ]
+     },
+     {
+      "em": "💧",
+      "text": "شَرِبَ المُسَافِرُ مِنَ العَيْنِ. (The traveller drank from the ___.)",
+      "options": [
+       {
+        "t": "spring of water",
+        "good": true,
+        "result": "He drank from the spring."
+       },
+       {
+        "t": "eye",
+        "good": false,
+        "result": "You don't drink from an eye!"
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Al Ain city is named after…",
+     "choices": [
+      {
+       "t": "its water springs",
+       "ok": true,
+       "why": "العين = the spring."
+      },
+      {
+       "t": "a big eye",
+       "why": "Fun idea, but no!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"كتب\" can be read as كَتَبَ or كُتُب. In \"قرأت ثلاثة ___\", which?",
+     "choices": [
+      {
+       "t": "كُتُب (books)",
+       "ok": true,
+       "why": "Three books."
+      },
+      {
+       "t": "كَتَبَ (he wrote)",
+       "why": "\"I read three he-wrote\" makes no sense."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Harakat help us…",
+     "choices": [
+      {
+       "t": "know which word is meant",
+       "ok": true,
+       "why": "كَتَبَ vs كُتُب."
+      },
+      {
+       "t": "make words longer",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Double meaning hunt",
+    "time": "15 min",
+    "materials": [
+     "An Arabic dictionary or a grown-up"
+    ],
+    "steps": [
+     "Find 2 more Arabic words with two meanings.",
+     "Make a sentence for each meaning.",
+     "Draw them!"
+    ]
+   },
+   "remember": "Context and harakat show which meaning a word has: عين eye or spring."
+  },
+  {
+   "id": "arabic-3-30",
+   "unit": "u6",
+   "skill": "vocab",
+   "title": "Arabic Language Day",
+   "goal": "I can explain why Arabic matters and plan a celebration for 18 December.",
+   "tags": {
+    "uae": "MoE Arabic Grades 4–5 – proverbs, Nabati poetry, calligraphy scripts, Arabic Language Day (18 December)",
+    "uk": "KS2 Languages – songs, poems and culture",
+    "us": "ACTFL Cultures standard – practices and products",
+    "cbse": "Arabic (optional) – culture",
+    "ib": "PYP language acquisition, Phase 3 – language and culture"
+   },
+   "story": [
+    [
+     "jamal",
+     "Every year on 18 December the world celebrates Arabic Language Day."
+    ],
+    [
+     "jamal",
+     "Arabic is spoken by over 400 million people and is one of the six official UN languages."
+    ],
+    [
+     "jamal",
+     "Many English words come from Arabic: sugar (sukkar), coffee (qahwa), algebra (al-jabr), giraffe (zaraafa)!"
+    ],
+    [
+     "buddy",
+     "Let's plan a party for my favourite language!"
+    ]
+   ],
+   "scene": "🐪🌍🎉",
+   "activity": {
+    "type": "match",
+    "say": "Match each English word to its Arabic origin.",
+    "pairs": [
+     [
+      "sugar",
+      "سكر sukkar"
+     ],
+     [
+      "coffee",
+      "قهوة qahwa"
+     ],
+     [
+      "algebra",
+      "الجبر al-jabr"
+     ],
+     [
+      "giraffe",
+      "زرافة zaraafa"
+     ],
+     [
+      "lemon",
+      "ليمون laymoon"
+     ]
+    ],
+    "explain": "English borrowed many words from Arabic."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "When is Arabic Language Day?",
+     "choices": [
+      {
+       "t": "18 December",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "2 December",
+       "why": "That is UAE National Day."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many official UN languages are there?",
+     "answer": 6,
+     "explain": "Arabic, Chinese, English, French, Russian and Spanish."
+    },
+    {
+     "type": "choice",
+     "q": "\"Algebra\" comes from…",
+     "choices": [
+      {
+       "t": "al-jabr, from a book by al-Khwarizmi",
+       "ok": true,
+       "why": "A famous mathematician."
+      },
+      {
+       "t": "a Greek word",
+       "why": "It is from Arabic."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "18 December party",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Pens",
+     "Family"
+    ],
+    "steps": [
+     "Make a poster with your best Arabic calligraphy.",
+     "Teach your family 3 Arabic-origin English words.",
+     "Read your favourite Arabic poem or proverb aloud."
+    ]
+   },
+   "remember": "Arabic Language Day is 18 December. Words like sugar, coffee and algebra come from Arabic."
+  }
+ ]
+}

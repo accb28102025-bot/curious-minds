@@ -1,0 +1,3544 @@
+{
+ "module": "art",
+ "band": 3,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Colour theory in depth",
+   "skill": "colour"
+  },
+  {
+   "id": "u2",
+   "title": "Perspective and composition",
+   "skill": "drawing"
+  },
+  {
+   "id": "u3",
+   "title": "Calligraphy and pattern design",
+   "skill": "pattern"
+  },
+  {
+   "id": "u4",
+   "title": "Art movements",
+   "skill": "artists"
+  },
+  {
+   "id": "u5",
+   "title": "Sculpture and architecture",
+   "skill": "making"
+  },
+  {
+   "id": "u6",
+   "title": "Digital art and design",
+   "skill": "making"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "art-3-01",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Hue, value and saturation",
+   "goal": "I can describe colour using hue, value and saturation.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – colour theory, value, colour in culture",
+    "uk": "KS2 Art – improve mastery of colour; sketchbooks",
+    "us": "NCAS VA:Cr2.1.4–5 – colour and value",
+    "cbse": "Art education Class 4–5 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Hue is the colour name: red, blue. Value is how light or dark. Saturation is how bright or dull."
+    ],
+    [
+     "coco",
+     "A bright red is highly saturated. A greyish red is low saturation."
+    ],
+    [
+     "buddy",
+     "Desert dust makes colours less saturated!"
+    ]
+   ],
+   "scene": "🦜🎨🎚️",
+   "activity": {
+    "type": "match",
+    "say": "Match each word to its meaning.",
+    "pairs": [
+     [
+      "Hue",
+      "the colour family"
+     ],
+     [
+      "Value",
+      "light or dark"
+     ],
+     [
+      "Saturation",
+      "bright or dull"
+     ],
+     [
+      "Tint",
+      "colour + white"
+     ],
+     [
+      "Shade",
+      "colour + black"
+     ]
+    ],
+    "explain": "The language of colour."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A dull, greyish green has…",
+     "choices": [
+      {
+       "t": "low saturation",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "high saturation",
+       "why": "That would be bright."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Value means…",
+     "choices": [
+      {
+       "t": "lightness or darkness",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "price",
+       "why": "In art, it means lightness."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "To lower saturation, mix in…",
+     "choices": [
+      {
+       "t": "grey or the complementary colour",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "more of the same colour",
+       "why": "That keeps it bright."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Value scale",
+    "time": "20 min",
+    "materials": [
+     "Pencil",
+     "Paper"
+    ],
+    "steps": [
+     "Draw 9 boxes in a row.",
+     "Shade from white to the darkest you can.",
+     "Use it to check values in your drawings."
+    ]
+   },
+   "remember": "Hue = colour family, value = light/dark, saturation = bright/dull."
+  },
+  {
+   "id": "art-3-02",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Colour in culture",
+   "goal": "I can explain how colours have different meanings in different cultures.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – colour theory, value, colour in culture",
+    "uk": "KS2 Art – improve mastery of colour; sketchbooks",
+    "us": "NCAS VA:Cr2.1.4–5 – colour and value",
+    "cbse": "Art education Class 4–5 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Colours carry meaning! In the UAE flag, green can stand for growth and hope, white for peace, black for strength, red for courage and unity."
+    ],
+    [
+     "coco",
+     "White is for weddings in some cultures, for mourning in others. Red means luck in China."
+    ],
+    [
+     "buddy",
+     "Colour meanings are not the same everywhere!"
+    ]
+   ],
+   "scene": "🦜🌍🎨",
+   "activity": {
+    "type": "match",
+    "say": "Match the colour to a meaning in one culture.",
+    "pairs": [
+     [
+      "red (China)",
+      "good luck"
+     ],
+     [
+      "green (UAE flag)",
+      "growth and hope"
+     ],
+     [
+      "white (UAE flag)",
+      "peace"
+     ],
+     [
+      "saffron (India)",
+      "courage and sacrifice"
+     ],
+     [
+      "purple (ancient Rome)",
+      "royalty"
+     ]
+    ],
+    "explain": "Colours carry cultural meanings."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Purple was royal in ancient times because…",
+     "choices": [
+      {
+       "t": "purple dye was very rare and expensive",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "it was free",
+       "why": "The opposite!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Do colours mean the same everywhere?",
+     "choices": [
+      {
+       "t": "No, it depends on culture",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Yes, always",
+       "why": "Meanings vary."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "When designing for many cultures, a designer should…",
+     "choices": [
+      {
+       "t": "research colour meanings",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "guess",
+       "why": "Research first."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Colour meaning survey",
+    "time": "20 min",
+    "materials": [
+     "Family and friends"
+    ],
+    "steps": [
+     "Ask 3 people what a colour means in their culture.",
+     "Record the answers.",
+     "Make a chart."
+    ]
+   },
+   "remember": "Colours have different meanings in different cultures."
+  },
+  {
+   "id": "art-3-03",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Colour harmony",
+   "goal": "I can plan triadic and split-complementary colour schemes.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – colour theory, value, colour in culture",
+    "uk": "KS2 Art – improve mastery of colour; sketchbooks",
+    "us": "NCAS VA:Cr2.1.4–5 – colour and value",
+    "cbse": "Art education Class 4–5 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Triadic: three colours evenly spaced on the wheel, like red, yellow, blue."
+    ],
+    [
+     "coco",
+     "Split-complementary: one colour plus the two neighbours of its complement, like blue with yellow-orange and red-orange."
+    ],
+    [
+     "buddy",
+     "They look balanced and lively!"
+    ]
+   ],
+   "scene": "🦜🔺🎡",
+   "activity": {
+    "type": "sort",
+    "say": "Triadic or analogous?",
+    "bins": [
+     {
+      "name": "Triadic (evenly spaced)",
+      "em": "🔺"
+     },
+     {
+      "name": "Analogous (neighbours)",
+      "em": "↔️"
+     }
+    ],
+    "items": [
+     {
+      "t": "red, yellow, blue",
+      "bin": 0,
+      "why": "Primaries: evenly spaced."
+     },
+     {
+      "t": "orange, green, purple",
+      "bin": 0,
+      "why": "Secondaries: evenly spaced."
+     },
+     {
+      "t": "blue, blue-green, green",
+      "bin": 1,
+      "why": "Neighbours."
+     },
+     {
+      "t": "red, red-orange, orange",
+      "bin": 1,
+      "why": "Neighbours."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A triadic scheme uses colours…",
+     "choices": [
+      {
+       "t": "evenly spaced around the wheel",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "next to each other",
+       "why": "That is analogous."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is triadic?",
+     "choices": [
+      {
+       "t": "orange, green, purple",
+       "ok": true,
+       "why": "Evenly spaced."
+      },
+      {
+       "t": "yellow, yellow-green, green",
+       "why": "Analogous."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why plan a colour scheme?",
+     "choices": [
+      {
+       "t": "For harmony and mood",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "It doesn't matter",
+       "why": "It really does!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Scheme cards",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Paint the same small design 3 times.",
+     "Use a triadic, analogous and complementary scheme.",
+     "Which mood does each create?"
+    ]
+   },
+   "remember": "Triadic = evenly spaced; analogous = neighbours; complementary = opposites."
+  },
+  {
+   "id": "art-3-04",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Natural pigments",
+   "goal": "I can explain where paint colours came from long ago.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – colour theory, value, colour in culture",
+    "uk": "KS2 Art – improve mastery of colour; sketchbooks",
+    "us": "NCAS VA:Cr2.1.4–5 – colour and value",
+    "cbse": "Art education Class 4–5 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Before factories, colours came from nature: earth (ochre), plants (indigo, henna, saffron), minerals (lapis lazuli) and even insects (cochineal)."
+    ],
+    [
+     "coco",
+     "Ultramarine blue from lapis lazuli was more expensive than gold!"
+    ],
+    [
+     "buddy",
+     "Henna gives orange; indigo gives blue!"
+    ]
+   ],
+   "scene": "🦜🌿🪨",
+   "activity": {
+    "type": "match",
+    "say": "Match the pigment to its source.",
+    "pairs": [
+     [
+      "ochre (yellow-brown)",
+      "earth/clay"
+     ],
+     [
+      "indigo (blue)",
+      "a plant"
+     ],
+     [
+      "ultramarine (blue)",
+      "lapis lazuli stone"
+     ],
+     [
+      "cochineal (red)",
+      "tiny insects"
+     ],
+     [
+      "henna (orange)",
+      "henna leaves"
+     ]
+    ],
+    "explain": "Nature made the first paints."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Ultramarine was expensive because…",
+     "choices": [
+      {
+       "t": "lapis lazuli was rare and far away",
+       "ok": true,
+       "why": "Mined in Afghanistan."
+      },
+      {
+       "t": "it was made of gold",
+       "why": "No, but it cost more!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A pigment is…",
+     "choices": [
+      {
+       "t": "the colour part of paint",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the brush",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The oldest paintings used…",
+     "choices": [
+      {
+       "t": "earth colours like ochre and charcoal",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "neon paint",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Kitchen colours",
+    "time": "30 min",
+    "materials": [
+     "Turmeric, beetroot, tea, coffee",
+     "Water",
+     "Paper"
+    ],
+    "steps": [
+     "Mix each with a little water.",
+     "Paint swatches and label them.",
+     "Which is brightest? Which fades in sunlight over a week?"
+    ],
+    "safety": "Some stain! Wear old clothes."
+   },
+   "remember": "Early pigments came from earth, plants, minerals and insects."
+  },
+  {
+   "id": "art-3-05",
+   "unit": "u1",
+   "skill": "colour",
+   "title": "Colour and light",
+   "goal": "I can explain the difference between mixing paint and mixing light.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – colour theory, value, colour in culture",
+    "uk": "KS2 Art – improve mastery of colour; sketchbooks",
+    "us": "NCAS VA:Cr2.1.4–5 – colour and value",
+    "cbse": "Art education Class 4–5 – colour",
+    "ib": "PYP Arts – colour"
+   },
+   "story": [
+    [
+     "coco",
+     "Paint mixing is subtractive: mix more colours and it gets darker."
+    ],
+    [
+     "coco",
+     "Light mixing is additive: red, green and blue light together make white!"
+    ],
+    [
+     "buddy",
+     "Screens use red, green and blue (RGB) pixels!"
+    ]
+   ],
+   "scene": "🦜💡🖥️",
+   "activity": {
+    "type": "sort",
+    "say": "Paint (subtractive) or light (additive)?",
+    "bins": [
+     {
+      "name": "Paint",
+      "em": "🎨"
+     },
+     {
+      "name": "Light",
+      "em": "💡"
+     }
+    ],
+    "items": [
+     {
+      "t": "Mixing all colours makes muddy brown/black",
+      "bin": 0,
+      "why": "Paint."
+     },
+     {
+      "t": "Primaries red, yellow, blue",
+      "bin": 0,
+      "why": "Traditional paint primaries."
+     },
+     {
+      "t": "Printers use cyan, magenta, yellow",
+      "bin": 0,
+      "why": "Ink works like paint."
+     },
+     {
+      "t": "Mixing all colours makes white",
+      "bin": 1,
+      "why": "Light."
+     },
+     {
+      "t": "Primaries red, green, blue",
+      "bin": 1,
+      "why": "RGB light."
+     },
+     {
+      "t": "Phone and TV screens",
+      "bin": 1,
+      "why": "Light pixels."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Red + green light makes…",
+     "choices": [
+      {
+       "t": "yellow",
+       "ok": true,
+       "why": "Surprising but true!"
+      },
+      {
+       "t": "brown",
+       "why": "That is paint."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Screens make colours with…",
+     "choices": [
+      {
+       "t": "red, green and blue pixels",
+       "ok": true,
+       "why": "RGB."
+      },
+      {
+       "t": "tiny paint drops",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A rainbow is made when…",
+     "choices": [
+      {
+       "t": "white light splits into colours",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "paint is spilled",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Rainbow maker",
+    "time": "15 min",
+    "materials": [
+     "A glass of water",
+     "Sunlight",
+     "White paper"
+    ],
+    "steps": [
+     "Put a glass of water in sunlight.",
+     "Find the rainbow on the paper.",
+     "Name the colours you see."
+    ]
+   },
+   "remember": "Paint mixes subtractively (darker); light mixes additively (RGB makes white)."
+  },
+  {
+   "id": "art-3-06",
+   "unit": "u2",
+   "skill": "drawing",
+   "title": "One-point perspective",
+   "goal": "I can draw a road or room in one-point perspective.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – one-point perspective, composition, rule of thirds",
+    "uk": "KS2 Art – drawing with perspective and composition",
+    "us": "NCAS VA:Cr2.1.5 – perspective",
+    "cbse": "Art education – perspective",
+    "ib": "PYP Arts – composition"
+   },
+   "story": [
+    [
+     "coco",
+     "Perspective makes flat drawings look deep."
+    ],
+    [
+     "coco",
+     "Draw a horizon line and one vanishing point. All lines going away from you meet there."
+    ],
+    [
+     "buddy",
+     "Like a long road that gets narrower into the desert!"
+    ]
+   ],
+   "scene": "🦜🛣️📐",
+   "activity": {
+    "type": "order",
+    "say": "Put the perspective steps in order.",
+    "items": [
+     "Draw a horizon line",
+     "Mark a vanishing point",
+     "Draw lines from the front shapes to the point",
+     "Add buildings or trees getting smaller",
+     "Erase guidelines"
+    ],
+    "explain": "Horizon, point, lines, objects, erase."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "The vanishing point sits on…",
+     "choices": [
+      {
+       "t": "the horizon line",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the bottom of the page",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Objects further away look…",
+     "choices": [
+      {
+       "t": "smaller",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "bigger",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who developed linear perspective in the Renaissance?",
+     "choices": [
+      {
+       "t": "Filippo Brunelleschi",
+       "ok": true,
+       "why": "An Italian architect."
+      },
+      {
+       "t": "Van Gogh",
+       "why": "He came much later."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Road drawing",
+    "time": "20 min",
+    "materials": [
+     "Ruler",
+     "Pencil",
+     "Paper"
+    ],
+    "steps": [
+     "Draw a horizon and a vanishing point.",
+     "Draw a road and palm trees getting smaller.",
+     "Add a car in front, big!"
+    ]
+   },
+   "remember": "One-point perspective: all receding lines meet at one vanishing point."
+  },
+  {
+   "id": "art-3-07",
+   "unit": "u2",
+   "skill": "drawing",
+   "title": "Composition and the rule of thirds",
+   "goal": "I can place a subject using the rule of thirds.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – one-point perspective, composition, rule of thirds",
+    "uk": "KS2 Art – drawing with perspective and composition",
+    "us": "NCAS VA:Cr2.1.5 – perspective",
+    "cbse": "Art education – perspective",
+    "ib": "PYP Arts – composition"
+   },
+   "story": [
+    [
+     "coco",
+     "Composition is how things are arranged in a picture."
+    ],
+    [
+     "coco",
+     "Rule of thirds: imagine a 3×3 grid. Put important things on the lines or where they cross."
+    ],
+    [
+     "buddy",
+     "A falcon on the left third looks more interesting than dead centre!"
+    ]
+   ],
+   "scene": "🦜📷#️⃣",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 tips for strong composition.",
+    "groups": [
+     {
+      "name": "Tips",
+      "em": "📷",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Use the rule of thirds",
+      "group": 0
+     },
+     {
+      "t": "Lead the eye with lines",
+      "group": 0
+     },
+     {
+      "t": "Leave some empty space",
+      "group": 0
+     },
+     {
+      "t": "Cram everything in the middle",
+      "group": -1,
+      "why": "That can feel crowded."
+     },
+     {
+      "t": "Cut off heads at the edge",
+      "group": -1,
+      "why": "Usually avoid that!"
+     }
+    ],
+    "explain": "Thirds, leading lines, space.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many boxes in a rule-of-thirds grid?",
+     "answer": 9,
+     "explain": "3 × 3 = 9."
+    },
+    {
+     "type": "choice",
+     "q": "Leading lines…",
+     "choices": [
+      {
+       "t": "guide your eye to the subject",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "confuse the viewer",
+       "why": "Good ones guide."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Negative space is…",
+     "choices": [
+      {
+       "t": "the empty space around the subject",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a mistake",
+       "why": "It's a tool!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Photo walk",
+    "time": "20 min",
+    "materials": [
+     "A camera or phone, with a grown-up"
+    ],
+    "steps": [
+     "Turn on the grid on the camera.",
+     "Take 5 photos using the rule of thirds.",
+     "Pick your best and explain why."
+    ]
+   },
+   "remember": "Composition arranges a picture. The rule of thirds makes it interesting."
+  },
+  {
+   "id": "art-3-08",
+   "unit": "u2",
+   "skill": "drawing",
+   "title": "Foreground, middle ground, background",
+   "goal": "I can create depth with three layers.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – one-point perspective, composition, rule of thirds",
+    "uk": "KS2 Art – drawing with perspective and composition",
+    "us": "NCAS VA:Cr2.1.5 – perspective",
+    "cbse": "Art education – perspective",
+    "ib": "PYP Arts – composition"
+   },
+   "story": [
+    [
+     "coco",
+     "Pictures can have three layers: foreground (front), middle ground, background (back)."
+    ],
+    [
+     "coco",
+     "Foreground: big and detailed. Background: small, pale and less detailed."
+    ],
+    [
+     "buddy",
+     "Camels in front, dunes in the middle, mountains far behind!"
+    ]
+   ],
+   "scene": "🦜🏜️⛰️",
+   "activity": {
+    "type": "match",
+    "say": "Match the desert scene part to its layer.",
+    "pairs": [
+     [
+      "camel close-up",
+      "foreground"
+     ],
+     [
+      "tents and palm trees",
+      "middle ground"
+     ],
+     [
+      "far-off mountains",
+      "background"
+     ],
+     [
+      "sky",
+      "behind everything"
+     ]
+    ],
+    "explain": "Layers create depth."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Background objects are usually…",
+     "choices": [
+      {
+       "t": "paler and less detailed",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "brighter and bigger",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Overlapping shows…",
+     "choices": [
+      {
+       "t": "which is in front",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "nothing",
+       "why": "It shows depth."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Atmospheric perspective makes far things…",
+     "choices": [
+      {
+       "t": "bluer and paler",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "redder",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Layer landscape",
+    "time": "30 min",
+    "materials": [
+     "Coloured paper",
+     "Scissors",
+     "Glue"
+    ],
+    "steps": [
+     "Cut out 3 layers: far mountains (pale), middle dunes, near camels (dark).",
+     "Glue back to front.",
+     "See the depth!"
+    ]
+   },
+   "remember": "Foreground, middle ground and background create depth."
+  },
+  {
+   "id": "art-3-09",
+   "unit": "u2",
+   "skill": "drawing",
+   "title": "Drawing from different viewpoints",
+   "goal": "I can draw an object from above, below and the side.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – one-point perspective, composition, rule of thirds",
+    "uk": "KS2 Art – drawing with perspective and composition",
+    "us": "NCAS VA:Cr2.1.5 – perspective",
+    "cbse": "Art education – perspective",
+    "ib": "PYP Arts – composition"
+   },
+   "story": [
+    [
+     "coco",
+     "A bird's-eye view looks down from above. A worm's-eye view looks up from below."
+    ],
+    [
+     "coco",
+     "Changing viewpoint makes a drawing dramatic."
+    ],
+    [
+     "buddy",
+     "From up here, I see roofs and car tops!"
+    ]
+   ],
+   "scene": "🦜🦅🐛",
+   "activity": {
+    "type": "match",
+    "say": "Match the viewpoint to what you see.",
+    "pairs": [
+     [
+      "bird's-eye view",
+      "tops of roofs and heads"
+     ],
+     [
+      "worm's-eye view",
+      "tall towers stretching up"
+     ],
+     [
+      "eye level",
+      "a normal side view"
+     ],
+     [
+      "close-up",
+      "tiny details big"
+     ]
+    ],
+    "explain": "Viewpoints change everything."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A worm's-eye view makes buildings look…",
+     "choices": [
+      {
+       "t": "enormous",
+       "ok": true,
+       "why": "Towering!"
+      },
+      {
+       "t": "tiny",
+       "why": "That is bird's-eye."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Maps use…",
+     "choices": [
+      {
+       "t": "bird's-eye view",
+       "ok": true,
+       "why": "From above."
+      },
+      {
+       "t": "worm's-eye view",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why change viewpoint?",
+     "choices": [
+      {
+       "t": "To make art more interesting or dramatic",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "No reason",
+       "why": "It adds drama."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Three views",
+    "time": "20 min",
+    "materials": [
+     "A mug or toy",
+     "Pencil"
+    ],
+    "steps": [
+     "Draw it from above, from the side, and from below.",
+     "Which view is most interesting?",
+     "Label each one."
+    ]
+   },
+   "remember": "Bird's-eye, worm's-eye and eye-level views change how art feels."
+  },
+  {
+   "id": "art-3-10",
+   "unit": "u2",
+   "skill": "drawing",
+   "title": "Telling a story in a picture",
+   "goal": "I can plan a picture that tells a story.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – one-point perspective, composition, rule of thirds",
+    "uk": "KS2 Art – drawing with perspective and composition",
+    "us": "NCAS VA:Cr2.1.5 – perspective",
+    "cbse": "Art education – perspective",
+    "ib": "PYP Arts – composition"
+   },
+   "story": [
+    [
+     "coco",
+     "A narrative picture tells a story in one image."
+    ],
+    [
+     "coco",
+     "Show a moment of action: what happened just before? What happens next?"
+    ],
+    [
+     "buddy",
+     "Like a comic panel!"
+    ]
+   ],
+   "scene": "🦜📖🖼️",
+   "activity": {
+    "type": "order",
+    "say": "Put the planning steps in order.",
+    "items": [
+     "Choose a story moment",
+     "Sketch thumbnails (tiny drafts)",
+     "Choose the best composition",
+     "Draw it full size",
+     "Add colour to set the mood"
+    ],
+    "explain": "Moment, thumbnails, choose, draw, colour."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Thumbnails are…",
+     "choices": [
+      {
+       "t": "tiny quick sketches to test ideas",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "fingernails",
+       "why": "Ha!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The best moment to show is often…",
+     "choices": [
+      {
+       "t": "the most exciting action",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "when nothing happens",
+       "why": "Less interesting."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Comics tell stories with…",
+     "choices": [
+      {
+       "t": "panels in order",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "one word",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Comic strip",
+    "time": "45 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Make a 4-panel comic about a pearl diver or a falcon.",
+     "Use different viewpoints.",
+     "Add speech bubbles."
+    ]
+   },
+   "remember": "A narrative picture shows a key moment of a story."
+  },
+  {
+   "id": "art-3-11",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Calligraphy scripts in art",
+   "goal": "I can compare calligraphy scripts and their uses.",
+   "tags": {
+    "uae": "MoE Visual Arts and Arabic Grades 4–5 – Arabic calligraphy scripts, arabesque, geometric design",
+    "uk": "KS2 Art – pattern and design from other cultures",
+    "us": "NCAS VA:Cn11.1.4 – art in cultural contexts",
+    "cbse": "Art education – design",
+    "ib": "PYP Arts / Languages – calligraphy"
+   },
+   "story": [
+    [
+     "coco",
+     "Naskh is clear, for books. Thuluth is grand, for mosques. Kufic is angular, the oldest. Diwani is flowing, for royal documents. Ruq'a is quick handwriting."
+    ],
+    [
+     "coco",
+     "Calligraphers use a reed pen (qalam) cut at an angle."
+    ],
+    [
+     "buddy",
+     "The angle makes thick and thin lines!"
+    ]
+   ],
+   "scene": "🦜🖋️📜",
+   "activity": {
+    "type": "match",
+    "say": "Match the script to its use.",
+    "pairs": [
+     [
+      "Naskh",
+      "books and print"
+     ],
+     [
+      "Thuluth",
+      "grand mosque inscriptions"
+     ],
+     [
+      "Kufic",
+      "early Qurans and square designs"
+     ],
+     [
+      "Diwani",
+      "royal documents"
+     ],
+     [
+      "Ruq'a",
+      "everyday handwriting"
+     ]
+    ],
+    "explain": "Each script has its purpose."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A calligrapher's pen is made from…",
+     "choices": [
+      {
+       "t": "a reed",
+       "ok": true,
+       "why": "Called a qalam."
+      },
+      {
+       "t": "a feather only",
+       "why": "Reeds are traditional for Arabic."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Letter sizes in classic calligraphy are measured in…",
+     "choices": [
+      {
+       "t": "rhombic dots made by the pen",
+       "ok": true,
+       "why": "A system by Ibn Muqla."
+      },
+      {
+       "t": "centimetres",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which script is most angular?",
+     "choices": [
+      {
+       "t": "Kufic",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Diwani",
+       "why": "Diwani is very curvy."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Reed pen",
+    "time": "30 min",
+    "materials": [
+     "A bamboo skewer or lolly stick",
+     "Ink or paint",
+     "Paper"
+    ],
+    "steps": [
+     "With a grown-up, cut the end of a stick at an angle.",
+     "Dip it and make thick and thin strokes.",
+     "Write a word in Arabic or your name."
+    ],
+    "safety": "A grown-up should do the cutting."
+   },
+   "remember": "Naskh, Thuluth, Kufic, Diwani and Ruq'a each have a purpose."
+  },
+  {
+   "id": "art-3-12",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Arabesque",
+   "goal": "I can design an arabesque of flowing vines and leaves.",
+   "tags": {
+    "uae": "MoE Visual Arts and Arabic Grades 4–5 – Arabic calligraphy scripts, arabesque, geometric design",
+    "uk": "KS2 Art – pattern and design from other cultures",
+    "us": "NCAS VA:Cn11.1.4 – art in cultural contexts",
+    "cbse": "Art education – design",
+    "ib": "PYP Arts / Languages – calligraphy"
+   },
+   "story": [
+    [
+     "coco",
+     "Arabesque is a flowing pattern of curling stems, leaves and flowers that seems to grow forever."
+    ],
+    [
+     "coco",
+     "It is often combined with geometry and calligraphy in Islamic art."
+    ],
+    [
+     "buddy",
+     "Like henna, but even more endless!"
+    ]
+   ],
+   "scene": "🦜🌿🌀",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of arabesque.",
+    "groups": [
+     {
+      "name": "Arabesque",
+      "em": "🌿",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Curling stems",
+      "group": 0
+     },
+     {
+      "t": "Repeating leaves and flowers",
+      "group": 0
+     },
+     {
+      "t": "Endless growth",
+      "group": 0
+     },
+     {
+      "t": "Straight grid lines only",
+      "group": -1,
+      "why": "That is more geometric."
+     },
+     {
+      "t": "Portraits of people",
+      "group": -1,
+      "why": "Arabesque uses plant forms."
+     }
+    ],
+    "explain": "Stems, leaves, endless.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Arabesque is based on…",
+     "choices": [
+      {
+       "t": "plants",
+       "ok": true,
+       "why": "Stems, leaves, flowers."
+      },
+      {
+       "t": "animals",
+       "why": "Mainly plants."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Islamic art often combines arabesque with…",
+     "choices": [
+      {
+       "t": "geometry and calligraphy",
+       "ok": true,
+       "why": "The three big elements."
+      },
+      {
+       "t": "cartoons",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Arabesque patterns feel…",
+     "choices": [
+      {
+       "t": "endless and flowing",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "stiff and short",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Vine border",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Draw a spiral stem along a border.",
+     "Add leaves and small flowers at each curl.",
+     "Repeat around the page."
+    ]
+   },
+   "remember": "Arabesque is an endless pattern of flowing stems and leaves."
+  },
+  {
+   "id": "art-3-13",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Hexagon and star patterns",
+   "goal": "I can build a 6-fold pattern using a compass.",
+   "tags": {
+    "uae": "MoE Visual Arts and Arabic Grades 4–5 – Arabic calligraphy scripts, arabesque, geometric design",
+    "uk": "KS2 Art – pattern and design from other cultures",
+    "us": "NCAS VA:Cn11.1.4 – art in cultural contexts",
+    "cbse": "Art education – design",
+    "ib": "PYP Arts / Languages – calligraphy"
+   },
+   "story": [
+    [
+     "coco",
+     "Draw a circle. Keep the compass the same size and step around the edge: you get 6 points!"
+    ],
+    [
+     "coco",
+     "Join them for a hexagon, or link alternate points for a 6-pointed star."
+    ],
+    [
+     "buddy",
+     "Six circles around one make a flower of life!"
+    ]
+   ],
+   "scene": "🦜✡️📐",
+   "activity": {
+    "type": "order",
+    "say": "Put the construction steps in order.",
+    "items": [
+     "Draw a circle",
+     "Keep the compass width; mark around the edge",
+     "Mark 6 points",
+     "Join points to make a hexagon",
+     "Join every second point for a star"
+    ],
+    "explain": "Circle, step, 6 points, hexagon, star."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many points come from stepping the radius around a circle?",
+     "answer": 6,
+     "explain": "The radius fits 6 times around."
+    },
+    {
+     "type": "number",
+     "q": "How many sides does a hexagon have?",
+     "answer": 6,
+     "explain": "Hex = six."
+    },
+    {
+     "type": "choice",
+     "q": "Joining every second point of 6 makes…",
+     "choices": [
+      {
+       "t": "a 6-pointed star",
+       "ok": true,
+       "why": "Two overlapping triangles."
+      },
+      {
+       "t": "a square",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Six-fold tile",
+    "time": "30 min",
+    "materials": [
+     "Compass",
+     "Ruler",
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Construct the 6 points.",
+     "Make a hexagon and a star inside.",
+     "Colour it with a 3-colour scheme."
+    ],
+    "safety": "Compass points are sharp."
+   },
+   "remember": "Stepping a circle's radius around it gives 6 points: hexagon and star."
+  },
+  {
+   "id": "art-3-14",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Logo and lettering design",
+   "goal": "I can design a logo using letters and shapes.",
+   "tags": {
+    "uae": "MoE Visual Arts and Arabic Grades 4–5 – Arabic calligraphy scripts, arabesque, geometric design",
+    "uk": "KS2 Art – pattern and design from other cultures",
+    "us": "NCAS VA:Cn11.1.4 – art in cultural contexts",
+    "cbse": "Art education – design",
+    "ib": "PYP Arts / Languages – calligraphy"
+   },
+   "story": [
+    [
+     "coco",
+     "A logo is a symbol that represents a group or business. It must be simple and memorable."
+    ],
+    [
+     "coco",
+     "Many UAE logos use Arabic and English letters, falcons, palms or the flag colours."
+    ],
+    [
+     "buddy",
+     "Let's design a logo for a school club!"
+    ]
+   ],
+   "scene": "🦜🔤🏷️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of a good logo.",
+    "groups": [
+     {
+      "name": "Good logo",
+      "em": "🏷️",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Simple",
+      "group": 0
+     },
+     {
+      "t": "Memorable",
+      "group": 0
+     },
+     {
+      "t": "Works in black and white",
+      "group": 0
+     },
+     {
+      "t": "Has 20 colours and tiny details",
+      "group": -1,
+      "why": "Too complex."
+     },
+     {
+      "t": "Copied from another brand",
+      "group": -1,
+      "why": "Must be original."
+     }
+    ],
+    "explain": "Simple, memorable, versatile.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A logo should be…",
+     "choices": [
+      {
+       "t": "simple and memorable",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "complicated",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why test a logo in black and white?",
+     "choices": [
+      {
+       "t": "It must work everywhere, even without colour",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "For fun",
+       "why": "It's a real test!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Copying another logo is…",
+     "choices": [
+      {
+       "t": "not allowed; design must be original",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "fine",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Club logo",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Invent a club (coding, reading, football).",
+     "Sketch 5 tiny logo ideas.",
+     "Pick one and draw it neatly in black and white, then colour."
+    ]
+   },
+   "remember": "A good logo is simple, memorable and original."
+  },
+  {
+   "id": "art-3-15",
+   "unit": "u3",
+   "skill": "pattern",
+   "title": "Pattern and maths",
+   "goal": "I can use rotation, reflection and translation to make patterns.",
+   "tags": {
+    "uae": "MoE Visual Arts and Arabic Grades 4–5 – Arabic calligraphy scripts, arabesque, geometric design",
+    "uk": "KS2 Art – pattern and design from other cultures",
+    "us": "NCAS VA:Cn11.1.4 – art in cultural contexts",
+    "cbse": "Art education – design",
+    "ib": "PYP Arts / Languages – calligraphy"
+   },
+   "story": [
+    [
+     "coco",
+     "Patterns move shapes in three ways: translate (slide), reflect (flip), rotate (turn)."
+    ],
+    [
+     "coco",
+     "Islamic artists and mathematicians used these to make amazing designs."
+    ],
+    [
+     "buddy",
+     "Slide, flip, turn!"
+    ]
+   ],
+   "scene": "🦜🔄↔️",
+   "activity": {
+    "type": "match",
+    "say": "Match the move to its meaning.",
+    "pairs": [
+     [
+      "translation",
+      "slide"
+     ],
+     [
+      "reflection",
+      "flip"
+     ],
+     [
+      "rotation",
+      "turn"
+     ],
+     [
+      "tessellation",
+      "cover with no gaps"
+     ]
+    ],
+    "explain": "Pattern moves."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A mirror image is a…",
+     "choices": [
+      {
+       "t": "reflection",
+       "ok": true,
+       "why": "Flip."
+      },
+      {
+       "t": "rotation",
+       "why": "Turn."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "A quarter turn is how many degrees?",
+     "answer": 90,
+     "explain": "90°."
+    },
+    {
+     "type": "choice",
+     "q": "Sliding a shape without turning it is…",
+     "choices": [
+      {
+       "t": "translation",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "reflection",
+       "why": "That flips it."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Stamp patterns",
+    "time": "30 min",
+    "materials": [
+     "A potato or sponge shape",
+     "Paint"
+    ],
+    "steps": [
+     "Make one stamp.",
+     "Print rows that slide, flip (stamp a mirror-cut shape) and turn.",
+     "Label each move."
+    ],
+    "safety": "A grown-up should cut the potato."
+   },
+   "remember": "Patterns use translation (slide), reflection (flip) and rotation (turn)."
+  },
+  {
+   "id": "art-3-16",
+   "unit": "u4",
+   "skill": "artists",
+   "title": "Cubism",
+   "goal": "I can explain how Cubists showed many views at once.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – art history: movements and their ideas",
+    "uk": "KS2 Art – great artists, architects and designers in history",
+    "us": "NCAS VA:Re7.2.5 – analyse art in context",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding in context"
+   },
+   "story": [
+    [
+     "coco",
+     "Pablo Picasso and Georges Braque started Cubism around 1907."
+    ],
+    [
+     "coco",
+     "They broke objects into shapes and showed several viewpoints at once, like a face from the front and side together."
+    ],
+    [
+     "buddy",
+     "A puzzle of shapes!"
+    ]
+   ],
+   "scene": "🦜🧊🎭",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of Cubism.",
+    "groups": [
+     {
+      "name": "Cubism",
+      "em": "🧊",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Geometric shapes",
+      "group": 0
+     },
+     {
+      "t": "Several viewpoints at once",
+      "group": 0
+     },
+     {
+      "t": "Broken-up objects",
+      "group": 0
+     },
+     {
+      "t": "Perfectly realistic photos",
+      "group": -1,
+      "why": "The opposite!"
+     },
+     {
+      "t": "Only soft round blobs",
+      "group": -1,
+      "why": "Cubism is angular."
+     }
+    ],
+    "explain": "Shapes, viewpoints, fragments.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Cubism was started by…",
+     "choices": [
+      {
+       "t": "Picasso and Braque",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Monet",
+       "why": "He was an Impressionist."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A Cubist face might show…",
+     "choices": [
+      {
+       "t": "front and side at once",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only the back",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cubism began around…",
+     "choices": [
+      {
+       "t": "1907",
+       "ok": true,
+       "why": "Early 20th century."
+      },
+      {
+       "t": "1500",
+       "why": "That is the Renaissance."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Cubist portrait",
+    "time": "30 min",
+    "materials": [
+     "Photos of a face (front and side)",
+     "Scissors",
+     "Glue"
+    ],
+    "steps": [
+     "Cut photos or drawings into shapes.",
+     "Rearrange front and side views together.",
+     "Outline shapes in black."
+    ]
+   },
+   "remember": "Cubism shows objects as shapes from many viewpoints at once."
+  },
+  {
+   "id": "art-3-17",
+   "unit": "u4",
+   "skill": "artists",
+   "title": "Surrealism",
+   "goal": "I can describe Surrealist art that looks like dreams.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – art history: movements and their ideas",
+    "uk": "KS2 Art – great artists, architects and designers in history",
+    "us": "NCAS VA:Re7.2.5 – analyse art in context",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding in context"
+   },
+   "story": [
+    [
+     "coco",
+     "Surrealists painted dreams and the impossible."
+    ],
+    [
+     "coco",
+     "Salvador Dalí painted melting clocks in \"The Persistence of Memory\" (1931). René Magritte painted an apple in front of a man's face."
+    ],
+    [
+     "buddy",
+     "A camel with balloon legs floating over the sea!"
+    ]
+   ],
+   "scene": "🦜🕰️🎈",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 Surrealist ideas.",
+    "groups": [
+     {
+      "name": "Surreal",
+      "em": "🎈",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "A melting clock",
+      "group": 0
+     },
+     {
+      "t": "A fish flying through clouds",
+      "group": 0
+     },
+     {
+      "t": "A door in the middle of the desert",
+      "group": 0
+     },
+     {
+      "t": "A normal bowl of fruit",
+      "group": -1,
+      "why": "Too ordinary!"
+     },
+     {
+      "t": "A plain blue square",
+      "group": -1,
+      "why": "That is more abstract."
+     }
+    ],
+    "explain": "Dreamlike surprises.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Surrealism is inspired by…",
+     "choices": [
+      {
+       "t": "dreams and imagination",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "maths only",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Who painted melting clocks?",
+     "choices": [
+      {
+       "t": "Salvador Dalí",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Frida Kahlo",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A Surrealist technique: put normal objects…",
+     "choices": [
+      {
+       "t": "in impossible places",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "in a neat row",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Dream picture",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Combine 3 ordinary things in an impossible way.",
+     "Draw it realistically to make it more surprising.",
+     "Give it a strange title."
+    ]
+   },
+   "remember": "Surrealism paints dreams and impossible combinations."
+  },
+  {
+   "id": "art-3-18",
+   "unit": "u4",
+   "skill": "artists",
+   "title": "Pop art",
+   "goal": "I can create a pop art image inspired by everyday things.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – art history: movements and their ideas",
+    "uk": "KS2 Art – great artists, architects and designers in history",
+    "us": "NCAS VA:Re7.2.5 – analyse art in context",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding in context"
+   },
+   "story": [
+    [
+     "coco",
+     "In the 1950s and 60s, Pop artists like Andy Warhol and Roy Lichtenstein used everyday things: soup cans, comics, celebrities."
+    ],
+    [
+     "coco",
+     "Bright flat colours, repetition and comic dots."
+    ],
+    [
+     "buddy",
+     "A repeated karak tea cup in four bright colours!"
+    ]
+   ],
+   "scene": "🦜🥫💥",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of Pop art.",
+    "groups": [
+     {
+      "name": "Pop art",
+      "em": "💥",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Bright flat colours",
+      "group": 0
+     },
+     {
+      "t": "Everyday objects",
+      "group": 0
+     },
+     {
+      "t": "Repetition",
+      "group": 0
+     },
+     {
+      "t": "Dark, gloomy colours",
+      "group": -1,
+      "why": "Pop is bright."
+     },
+     {
+      "t": "Only ancient myths",
+      "group": -1,
+      "why": "Pop uses modern life."
+     }
+    ],
+    "explain": "Bright, everyday, repeated.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Andy Warhol painted…",
+     "choices": [
+      {
+       "t": "soup cans",
+       "ok": true,
+       "why": "Campbell's soup!"
+      },
+      {
+       "t": "water lilies",
+       "why": "That was Monet."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Roy Lichtenstein used…",
+     "choices": [
+      {
+       "t": "comic-style dots",
+       "ok": true,
+       "why": "Ben-Day dots."
+      },
+      {
+       "t": "swirls",
+       "why": "That was Van Gogh."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Pop art is about…",
+     "choices": [
+      {
+       "t": "popular, everyday culture",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only royalty",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pop grid",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Markers"
+    ],
+    "steps": [
+     "Draw an everyday object 4 times in a grid.",
+     "Colour each with a different bright scheme.",
+     "Add comic dots!"
+    ]
+   },
+   "remember": "Pop art uses bright colours, repetition and everyday objects."
+  },
+  {
+   "id": "art-3-19",
+   "unit": "u4",
+   "skill": "artists",
+   "title": "Hurufiyya: letters as art",
+   "goal": "I can explain the Hurufiyya movement in Arab modern art.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – art history: movements and their ideas",
+    "uk": "KS2 Art – great artists, architects and designers in history",
+    "us": "NCAS VA:Re7.2.5 – analyse art in context",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding in context"
+   },
+   "story": [
+    [
+     "coco",
+     "In the 20th century, Arab artists started using letters as shapes in modern paintings. This is called Hurufiyya (from huruf, letters)."
+    ],
+    [
+     "coco",
+     "Artists like Abdul Qader Al Rais in the UAE combine letters with colour and abstraction."
+    ],
+    [
+     "buddy",
+     "The letters don't always spell words: they become shapes and rhythms!"
+    ]
+   ],
+   "scene": "🦜🔤🎨",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 3 features of Hurufiyya.",
+    "groups": [
+     {
+      "name": "Hurufiyya",
+      "em": "🔤",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Arabic letters as shapes",
+      "group": 0
+     },
+     {
+      "t": "Modern, abstract style",
+      "group": 0
+     },
+     {
+      "t": "Bold colour",
+      "group": 0
+     },
+     {
+      "t": "Only photos of people",
+      "group": -1,
+      "why": "It's about letters."
+     },
+     {
+      "t": "Never uses letters",
+      "group": -1,
+      "why": "Letters are the point!"
+     }
+    ],
+    "explain": "Letters, abstraction, colour.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Huruf means…",
+     "choices": [
+      {
+       "t": "letters",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "colours",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In Hurufiyya, letters…",
+     "choices": [
+      {
+       "t": "can be shapes, not just words",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "must always spell a sentence",
+       "why": "Not always."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which Emirati artist uses letters in abstract paintings?",
+     "choices": [
+      {
+       "t": "Abdul Qader Al Rais",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Andy Warhol",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Letter abstract",
+    "time": "30 min",
+    "materials": [
+     "Paper",
+     "Paint or markers"
+    ],
+    "steps": [
+     "Choose 3 Arabic letters you love.",
+     "Draw them big, overlapping, in bold colours.",
+     "Make it a pattern, not a word."
+    ]
+   },
+   "remember": "Hurufiyya turns Arabic letters into modern abstract art."
+  },
+  {
+   "id": "art-3-20",
+   "unit": "u4",
+   "skill": "artists",
+   "title": "Art movements timeline",
+   "goal": "I can put art movements in time order.",
+   "tags": {
+    "uae": "MoE Visual Arts Grades 4–5 – art history: movements and their ideas",
+    "uk": "KS2 Art – great artists, architects and designers in history",
+    "us": "NCAS VA:Re7.2.5 – analyse art in context",
+    "cbse": "Art appreciation",
+    "ib": "PYP Arts – responding in context"
+   },
+   "story": [
+    [
+     "coco",
+     "Art changes as ideas change."
+    ],
+    [
+     "coco",
+     "Renaissance (realism, perspective) → Impressionism (light) → Cubism (shapes) → Surrealism (dreams) → Pop art (everyday) → contemporary art (anything goes!)."
+    ],
+    [
+     "buddy",
+     "Each one reacted to the one before!"
+    ]
+   ],
+   "scene": "🦜⏳🖼️",
+   "activity": {
+    "type": "order",
+    "say": "Put the movements in order, oldest first.",
+    "items": [
+     "Renaissance",
+     "Impressionism",
+     "Cubism",
+     "Surrealism",
+     "Pop art",
+     "Contemporary art"
+    ],
+    "explain": "About 1400 to today."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which came first?",
+     "choices": [
+      {
+       "t": "Impressionism",
+       "ok": true,
+       "why": "1870s."
+      },
+      {
+       "t": "Pop art",
+       "why": "1950s–60s."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Contemporary art means…",
+     "choices": [
+      {
+       "t": "art made now",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only old paintings",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why do art styles change?",
+     "choices": [
+      {
+       "t": "New ideas, technology and events",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "They never change",
+       "why": "They always do!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mini museum",
+    "time": "45 min",
+    "materials": [
+     "Paper",
+     "Colours"
+    ],
+    "steps": [
+     "Make the same subject (a palm tree) in 3 styles: Impressionist, Cubist, Pop.",
+     "Label each with the movement.",
+     "Display them in order."
+    ]
+   },
+   "remember": "Renaissance, Impressionism, Cubism, Surrealism, Pop, Contemporary."
+  },
+  {
+   "id": "art-3-21",
+   "unit": "u5",
+   "skill": "making",
+   "title": "Sculpture: carve, model, construct",
+   "goal": "I can describe the three main ways to make sculpture.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design Grades 4–5 – sculpture, architecture of the UAE, sustainable design",
+    "uk": "KS2 Art / DT – sculpture and architecture",
+    "us": "NCAS VA:Cr1.2.5 – 3D design",
+    "cbse": "Art and craft – 3D",
+    "ib": "PYP Arts – 3D"
+   },
+   "story": [
+    [
+     "coco",
+     "Carving takes material away (stone, wood, soap). Modelling adds material (clay). Constructing joins parts (wire, card, metal)."
+    ],
+    [
+     "buddy",
+     "Michelangelo carved David from one block of marble!"
+    ]
+   ],
+   "scene": "🦜🗿🔧",
+   "activity": {
+    "type": "sort",
+    "say": "Carving (take away), modelling (add) or constructing (join)?",
+    "bins": [
+     {
+      "name": "Carving",
+      "em": "🔪"
+     },
+     {
+      "name": "Modelling",
+      "em": "👐"
+     },
+     {
+      "name": "Constructing",
+      "em": "🔧"
+     }
+    ],
+    "items": [
+     {
+      "t": "Soap carving",
+      "bin": 0,
+      "why": "Taking away."
+     },
+     {
+      "t": "Marble statue",
+      "bin": 0,
+      "why": "Carved."
+     },
+     {
+      "t": "Clay pot",
+      "bin": 1,
+      "why": "Adding clay."
+     },
+     {
+      "t": "Plasticine figure",
+      "bin": 1,
+      "why": "Modelling."
+     },
+     {
+      "t": "Wire sculpture",
+      "bin": 2,
+      "why": "Joining wire."
+     },
+     {
+      "t": "Cardboard robot",
+      "bin": 2,
+      "why": "Joined parts."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Carving is…",
+     "choices": [
+      {
+       "t": "subtractive: taking away",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "additive",
+       "why": "That is modelling."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Michelangelo's David is made of…",
+     "choices": [
+      {
+       "t": "marble",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "clay",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A mobile that hangs and moves is…",
+     "choices": [
+      {
+       "t": "constructed",
+       "ok": true,
+       "why": "Parts joined together."
+      },
+      {
+       "t": "carved",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Soap carving",
+    "time": "30 min",
+    "materials": [
+     "A bar of soap",
+     "A blunt knife or lolly stick"
+    ],
+    "steps": [
+     "Draw a simple shape on the soap.",
+     "Carve away slowly.",
+     "Smooth it with a damp finger."
+    ],
+    "safety": "Use a blunt tool with a grown-up."
+   },
+   "remember": "Sculptors carve (take away), model (add) or construct (join)."
+  },
+  {
+   "id": "art-3-22",
+   "unit": "u5",
+   "skill": "making",
+   "title": "Architecture of the UAE",
+   "goal": "I can describe famous UAE buildings and their design ideas.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design Grades 4–5 – sculpture, architecture of the UAE, sustainable design",
+    "uk": "KS2 Art / DT – sculpture and architecture",
+    "us": "NCAS VA:Cr1.2.5 – 3D design",
+    "cbse": "Art and craft – 3D",
+    "ib": "PYP Arts – 3D"
+   },
+   "story": [
+    [
+     "coco",
+     "The Louvre Abu Dhabi dome (Jean Nouvel) lets in a \"rain of light\", like sun through palm leaves."
+    ],
+    [
+     "coco",
+     "The Burj Khalifa's shape was inspired by a desert flower, the spider lily."
+    ],
+    [
+     "coco",
+     "The Museum of the Future has windows made of Arabic calligraphy poetry."
+    ],
+    [
+     "buddy",
+     "Old ideas, new buildings!"
+    ]
+   ],
+   "scene": "🦜🏛️🌸",
+   "activity": {
+    "type": "match",
+    "say": "Match the building to its design idea.",
+    "pairs": [
+     [
+      "Louvre Abu Dhabi",
+      "rain of light like palm shade"
+     ],
+     [
+      "Burj Khalifa",
+      "inspired by a desert flower"
+     ],
+     [
+      "Museum of the Future",
+      "calligraphy windows"
+     ],
+     [
+      "Sheikh Zayed Grand Mosque",
+      "white marble domes and floral inlays"
+     ],
+     [
+      "Al Bahar Towers",
+      "moving screens inspired by mashrabiya"
+     ]
+    ],
+    "explain": "UAE architecture mixes tradition and technology."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A mashrabiya is…",
+     "choices": [
+      {
+       "t": "a carved screen for shade and privacy",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a type of food",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The Burj Khalifa is…",
+     "choices": [
+      {
+       "t": "the tallest building in the world",
+       "ok": true,
+       "why": "828 m."
+      },
+      {
+       "t": "the oldest building",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Biomimicry means…",
+     "choices": [
+      {
+       "t": "design inspired by nature",
+       "ok": true,
+       "why": "Like the flower-shaped tower."
+      },
+      {
+       "t": "copying robots",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Dream building",
+    "time": "45 min",
+    "materials": [
+     "Paper",
+     "Pencils"
+    ],
+    "steps": [
+     "Design a building inspired by something in nature or Emirati tradition.",
+     "Draw front and bird's-eye views.",
+     "Explain how it stays cool."
+    ]
+   },
+   "remember": "UAE architecture blends nature, tradition and new technology."
+  },
+  {
+   "id": "art-3-23",
+   "unit": "u5",
+   "skill": "making",
+   "title": "Strong structures",
+   "goal": "I can build a strong structure with triangles.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design Grades 4–5 – sculpture, architecture of the UAE, sustainable design",
+    "uk": "KS2 Art / DT – sculpture and architecture",
+    "us": "NCAS VA:Cr1.2.5 – 3D design",
+    "cbse": "Art and craft – 3D",
+    "ib": "PYP Arts – 3D"
+   },
+   "story": [
+    [
+     "coco",
+     "Triangles are the strongest shape for structures. Squares can wobble; triangles hold firm."
+    ],
+    [
+     "coco",
+     "Bridges, cranes and towers use triangle frames."
+    ],
+    [
+     "buddy",
+     "Let's build a tower from spaghetti and marshmallows!"
+    ]
+   ],
+   "scene": "🦜🔺🏗️",
+   "activity": {
+    "type": "sort",
+    "say": "Strong (braced) or wobbly?",
+    "bins": [
+     {
+      "name": "Strong",
+      "em": "💪"
+     },
+     {
+      "name": "Wobbly",
+      "em": "〰️"
+     }
+    ],
+    "items": [
+     {
+      "t": "Triangle frame",
+      "bin": 0,
+      "why": "Rigid."
+     },
+     {
+      "t": "Square with a diagonal brace",
+      "bin": 0,
+      "why": "Now it's two triangles!"
+     },
+     {
+      "t": "Wide base",
+      "bin": 0,
+      "why": "Stable."
+     },
+     {
+      "t": "Square frame alone",
+      "bin": 1,
+      "why": "Can squash into a diamond."
+     },
+     {
+      "t": "Tall and thin with a tiny base",
+      "bin": 1,
+      "why": "Tips over."
+     },
+     {
+      "t": "Heavy top, light bottom",
+      "bin": 1,
+      "why": "Unstable."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why are triangles strong?",
+     "choices": [
+      {
+       "t": "They can't change shape without breaking a side",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "They are pointy",
+       "why": "Not the reason."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A wide base makes a tower…",
+     "choices": [
+      {
+       "t": "more stable",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "fall over",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cranes use…",
+     "choices": [
+      {
+       "t": "triangle frames",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "circles only",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Spaghetti tower",
+    "time": "30 min",
+    "materials": [
+     "Dry spaghetti",
+     "Marshmallows or tape"
+    ],
+    "steps": [
+     "Build the tallest tower you can in 20 minutes.",
+     "Use triangles!",
+     "Test: can it hold a small toy on top?"
+    ]
+   },
+   "remember": "Triangles and wide bases make strong, stable structures."
+  },
+  {
+   "id": "art-3-24",
+   "unit": "u5",
+   "skill": "making",
+   "title": "Sustainable design",
+   "goal": "I can design with recycled and local materials.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design Grades 4–5 – sculpture, architecture of the UAE, sustainable design",
+    "uk": "KS2 Art / DT – sculpture and architecture",
+    "us": "NCAS VA:Cr1.2.5 – 3D design",
+    "cbse": "Art and craft – 3D",
+    "ib": "PYP Arts – 3D"
+   },
+   "story": [
+    [
+     "coco",
+     "Sustainable design uses less energy and materials, and reuses what we have."
+    ],
+    [
+     "coco",
+     "Masdar City in Abu Dhabi is designed with narrow shaded streets and a wind tower to stay cool with less energy."
+    ],
+    [
+     "buddy",
+     "Like old Emirati houses, using ideas from the past!"
+    ]
+   ],
+   "scene": "🦜♻️🏘️",
+   "activity": {
+    "type": "picker",
+    "say": "Pick 4 sustainable design choices.",
+    "groups": [
+     {
+      "name": "Sustainable",
+      "em": "♻️",
+      "need": 4
+     }
+    ],
+    "items": [
+     {
+      "t": "Shade and natural breezes",
+      "group": 0
+     },
+     {
+      "t": "Recycled materials",
+      "group": 0
+     },
+     {
+      "t": "Solar panels",
+      "group": 0
+     },
+     {
+      "t": "Local materials",
+      "group": 0
+     },
+     {
+      "t": "Glass walls facing the hot sun",
+      "group": -1,
+      "why": "They trap heat."
+     },
+     {
+      "t": "Throwaway plastic decorations",
+      "group": -1,
+      "why": "Wasteful."
+     }
+    ],
+    "explain": "Shade, recycle, solar, local.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Masdar City cools streets with…",
+     "choices": [
+      {
+       "t": "shade and a wind tower",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "giant fans only",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Using local materials helps because…",
+     "choices": [
+      {
+       "t": "less transport means less pollution",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "they are always prettier",
+       "why": "Not the reason."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Sustainable means…",
+     "choices": [
+      {
+       "t": "meeting needs today without harming the future",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "using everything up",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Upcycle",
+    "time": "45 min",
+    "materials": [
+     "Something old (jar, T-shirt, box)"
+    ],
+    "steps": [
+     "Turn something old into something useful.",
+     "Decorate it.",
+     "Explain how it helps the planet."
+    ]
+   },
+   "remember": "Sustainable design reuses, saves energy and uses local materials."
+  },
+  {
+   "id": "art-3-25",
+   "unit": "u5",
+   "skill": "making",
+   "title": "Public art",
+   "goal": "I can plan a sculpture for a public space.",
+   "tags": {
+    "uae": "MoE Visual Arts / Design Grades 4–5 – sculpture, architecture of the UAE, sustainable design",
+    "uk": "KS2 Art / DT – sculpture and architecture",
+    "us": "NCAS VA:Cr1.2.5 – 3D design",
+    "cbse": "Art and craft – 3D",
+    "ib": "PYP Arts – 3D"
+   },
+   "story": [
+    [
+     "coco",
+     "Public art is in parks, streets, airports and malls for everyone to enjoy."
+    ],
+    [
+     "coco",
+     "It must be safe, weatherproof and meaningful to the community."
+    ],
+    [
+     "buddy",
+     "Imagine a giant falcon sculpture at the corniche!"
+    ]
+   ],
+   "scene": "🦜🗽🌳",
+   "activity": {
+    "type": "order",
+    "say": "Put the public art plan in order.",
+    "items": [
+     "Choose the place and community",
+     "Research what matters to people there",
+     "Sketch ideas",
+     "Make a small model (maquette)",
+     "Plan materials that survive sun and wind"
+    ],
+    "explain": "Place, research, sketch, model, materials."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A maquette is…",
+     "choices": [
+      {
+       "t": "a small model of a sculpture",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a kind of cake",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Public art in the UAE must survive…",
+     "choices": [
+      {
+       "t": "strong sun and heat",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "heavy snow",
+       "why": "Rarely!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Good public art…",
+     "choices": [
+      {
+       "t": "means something to the community",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "is only for one person",
+       "why": "It's for everyone."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Maquette",
+    "time": "45 min",
+    "materials": [
+     "Clay, card or recycled bits"
+    ],
+    "steps": [
+     "Choose a place near you that needs art.",
+     "Make a small model.",
+     "Write a sign explaining its meaning."
+    ]
+   },
+   "remember": "Public art is for everyone. Plan with a maquette and weatherproof materials."
+  },
+  {
+   "id": "art-3-26",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Pixels and digital images",
+   "goal": "I can explain how digital images are made of pixels.",
+   "tags": {
+    "uae": "MoE Design and Technology / Computing Grades 4–5 – digital art, graphic design, pixels and RGB, ethical use of images and AI",
+    "uk": "KS2 Computing / Art – digital media; respectful use of technology",
+    "us": "NCAS Media Arts MA:Cr2.1.5; CSTA 1B-IC",
+    "cbse": "Art integrated learning – digital",
+    "ib": "PYP Arts – media"
+   },
+   "story": [
+    [
+     "coco",
+     "A digital image is made of tiny squares called pixels."
+    ],
+    [
+     "coco",
+     "Each pixel has a colour made of red, green and blue light (RGB)."
+    ],
+    [
+     "buddy",
+     "Zoom in very close and you see the squares!"
+    ]
+   ],
+   "scene": "🦜🟥🟩",
+   "activity": {
+    "type": "match",
+    "say": "Match the term to its meaning.",
+    "pairs": [
+     [
+      "pixel",
+      "tiny square of colour"
+     ],
+     [
+      "resolution",
+      "how many pixels"
+     ],
+     [
+      "RGB",
+      "red, green, blue light"
+     ],
+     [
+      "zoom",
+      "make it look bigger"
+     ]
+    ],
+    "explain": "Digital image words."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "A 10 × 10 pixel image has how many pixels?",
+     "answer": 100,
+     "explain": "10 × 10 = 100."
+    },
+    {
+     "type": "choice",
+     "q": "More pixels usually means…",
+     "choices": [
+      {
+       "t": "a sharper image",
+       "ok": true,
+       "why": "Higher resolution."
+      },
+      {
+       "t": "a blurrier image",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Pixel art uses…",
+     "choices": [
+      {
+       "t": "visible squares on purpose",
+       "ok": true,
+       "why": "Like old video games."
+      },
+      {
+       "t": "curvy brushstrokes",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Pixel art",
+    "time": "30 min",
+    "materials": [
+     "Squared paper",
+     "Colours"
+    ],
+    "steps": [
+     "Make a 16 × 16 pixel picture: a falcon, a palm or a face.",
+     "Use only 4 colours.",
+     "Count your pixels!"
+    ]
+   },
+   "remember": "Digital images are made of pixels coloured with RGB light."
+  },
+  {
+   "id": "art-3-27",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Graphic design basics",
+   "goal": "I can use contrast, alignment and hierarchy in a poster.",
+   "tags": {
+    "uae": "MoE Design and Technology / Computing Grades 4–5 – digital art, graphic design, pixels and RGB, ethical use of images and AI",
+    "uk": "KS2 Computing / Art – digital media; respectful use of technology",
+    "us": "NCAS Media Arts MA:Cr2.1.5; CSTA 1B-IC",
+    "cbse": "Art integrated learning – digital",
+    "ib": "PYP Arts – media"
+   },
+   "story": [
+    [
+     "coco",
+     "Graphic designers arrange words and images so they are easy to read."
+    ],
+    [
+     "coco",
+     "Contrast (light on dark), alignment (lined up neatly), hierarchy (most important thing biggest)."
+    ],
+    [
+     "buddy",
+     "Title big, details small!"
+    ]
+   ],
+   "scene": "🦜📰✨",
+   "activity": {
+    "type": "order",
+    "say": "Put poster information in order of hierarchy (biggest first).",
+    "items": [
+     "Event title",
+     "Date and place",
+     "Short description",
+     "Small print"
+    ],
+    "explain": "Most important biggest."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Contrast helps text…",
+     "choices": [
+      {
+       "t": "stand out and be readable",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "disappear",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Yellow text on white is…",
+     "choices": [
+      {
+       "t": "hard to read (low contrast)",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "easy to read",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Hierarchy means…",
+     "choices": [
+      {
+       "t": "showing what is most important",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "using random sizes",
+       "why": "No."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Event poster",
+    "time": "45 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Design a poster for Arabic Language Day or a school fair.",
+     "Use contrast, alignment and hierarchy.",
+     "Ask: can someone read the title from across the room?"
+    ]
+   },
+   "remember": "Good design uses contrast, alignment and hierarchy."
+  },
+  {
+   "id": "art-3-28",
+   "unit": "u6",
+   "skill": "making",
+   "title": "Animation basics",
+   "goal": "I can explain how animation creates movement.",
+   "tags": {
+    "uae": "MoE Design and Technology / Computing Grades 4–5 – digital art, graphic design, pixels and RGB, ethical use of images and AI",
+    "uk": "KS2 Computing / Art – digital media; respectful use of technology",
+    "us": "NCAS Media Arts MA:Cr2.1.5; CSTA 1B-IC",
+    "cbse": "Art integrated learning – digital",
+    "ib": "PYP Arts – media"
+   },
+   "story": [
+    [
+     "coco",
+     "Animation shows many still pictures quickly, one after another. Our brain sees movement!"
+    ],
+    [
+     "coco",
+     "Films use about 24 frames per second."
+    ],
+    [
+     "buddy",
+     "A flip book is a mini animation!"
+    ]
+   ],
+   "scene": "🦜🎞️🏃",
+   "activity": {
+    "type": "order",
+    "say": "Put the flip book steps in order.",
+    "items": [
+     "Plan a simple movement",
+     "Draw the first frame",
+     "Change it a little on each page",
+     "Flip quickly",
+     "Watch it move!"
+    ],
+    "explain": "Plan, draw, change, flip."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "Films often use how many frames per second?",
+     "answer": 24,
+     "explain": "24 frames per second."
+    },
+    {
+     "type": "choice",
+     "q": "Animation works because…",
+     "choices": [
+      {
+       "t": "our brain blends quick pictures into motion",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "the paper moves by itself",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Stop-motion uses…",
+     "choices": [
+      {
+       "t": "photos of models moved a tiny bit",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only drawings",
+       "why": "Models too!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Flip book",
+    "time": "45 min",
+    "materials": [
+     "Small sticky notes or a notepad",
+     "Pencil"
+    ],
+    "steps": [
+     "Draw a bouncing ball over 12 pages.",
+     "Move it a little each page.",
+     "Flip and watch!"
+    ]
+   },
+   "remember": "Animation shows still frames quickly so we see movement."
+  },
+  {
+   "id": "art-3-29",
+   "unit": "u6",
+   "skill": "making",
+   "title": "AI images and honesty",
+   "goal": "I can use digital tools and AI images honestly and safely.",
+   "tags": {
+    "uae": "MoE Design and Technology / Computing Grades 4–5 – digital art, graphic design, pixels and RGB, ethical use of images and AI",
+    "uk": "KS2 Computing / Art – digital media; respectful use of technology",
+    "us": "NCAS Media Arts MA:Cr2.1.5; CSTA 1B-IC",
+    "cbse": "Art integrated learning – digital",
+    "ib": "PYP Arts – media"
+   },
+   "story": [
+    [
+     "coco",
+     "Computers can now help make images, including AI image tools."
+    ],
+    [
+     "coco",
+     "Be honest: say when a picture is AI-made or edited. Respect artists: don't copy their work and call it yours."
+    ],
+    [
+     "coco",
+     "Some images online are fake. Check before you believe!"
+    ],
+    [
+     "buddy",
+     "Tools help; your ideas matter most!"
+    ]
+   ],
+   "scene": "🦜🤖🖼️",
+   "activity": {
+    "type": "sort",
+    "say": "Honest or not honest?",
+    "bins": [
+     {
+      "name": "Honest",
+      "em": "✅"
+     },
+     {
+      "name": "Not honest",
+      "em": "❌"
+     }
+    ],
+    "items": [
+     {
+      "t": "Saying \"made with an AI tool\"",
+      "bin": 0,
+      "why": "Transparent."
+     },
+     {
+      "t": "Crediting the photographer",
+      "bin": 0,
+      "why": "Respectful."
+     },
+     {
+      "t": "Using your own sketches as a starting point",
+      "bin": 0,
+      "why": "Your ideas!"
+     },
+     {
+      "t": "Entering an AI image in a \"hand-drawn\" contest",
+      "bin": 1,
+      "why": "Not fair."
+     },
+     {
+      "t": "Copying an artist's work and signing your name",
+      "bin": 1,
+      "why": "That is plagiarism."
+     },
+     {
+      "t": "Editing a photo to fool people",
+      "bin": 1,
+      "why": "Misleading."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Plagiarism means…",
+     "choices": [
+      {
+       "t": "copying someone's work as your own",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "drawing from life",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If you use an AI image, you should…",
+     "choices": [
+      {
+       "t": "say so",
+       "ok": true,
+       "why": "Be transparent."
+      },
+      {
+       "t": "hide it",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A photo online can be…",
+     "choices": [
+      {
+       "t": "edited or AI-made",
+       "ok": true,
+       "why": "Check carefully."
+      },
+      {
+       "t": "always real",
+       "why": "Not always."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Spot the edit",
+    "time": "20 min",
+    "materials": [
+     "A device, with a grown-up"
+    ],
+    "steps": [
+     "Look at photos and adverts with a grown-up.",
+     "Talk about which might be edited.",
+     "Make your own drawing and sign it proudly!"
+    ]
+   },
+   "remember": "Use digital and AI tools honestly: credit sources and say when images are made or edited."
+  },
+  {
+   "id": "art-3-30",
+   "unit": "u6",
+   "skill": "making",
+   "title": "My portfolio",
+   "goal": "I can choose and present my best work in a portfolio.",
+   "tags": {
+    "uae": "MoE Design and Technology / Computing Grades 4–5 – digital art, graphic design, pixels and RGB, ethical use of images and AI",
+    "uk": "KS2 Computing / Art – digital media; respectful use of technology",
+    "us": "NCAS Media Arts MA:Cr2.1.5; CSTA 1B-IC",
+    "cbse": "Art integrated learning – digital",
+    "ib": "PYP Arts – media"
+   },
+   "story": [
+    [
+     "coco",
+     "A portfolio shows your best work and how you have grown."
+    ],
+    [
+     "coco",
+     "Choose pieces, write a short artist statement for each: what, how, why."
+    ],
+    [
+     "buddy",
+     "Include a piece you improved after feedback!"
+    ]
+   ],
+   "scene": "🦜📁🌟",
+   "activity": {
+    "type": "order",
+    "say": "Put the portfolio steps in order.",
+    "items": [
+     "Gather all your work",
+     "Choose your best and most improved pieces",
+     "Write an artist statement for each",
+     "Arrange them neatly",
+     "Share your portfolio"
+    ],
+    "explain": "Gather, choose, write, arrange, share."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "An artist statement explains…",
+     "choices": [
+      {
+       "t": "what you made, how and why",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "your shoe size",
+       "why": "No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A portfolio should show…",
+     "choices": [
+      {
+       "t": "your best work and growth",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only your first ever drawing",
+       "why": "Show growth!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A digital portfolio can be…",
+     "choices": [
+      {
+       "t": "photos of your work in a folder or slideshow",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "impossible",
+       "why": "Easy!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Art portfolio",
+    "time": "1 hour",
+    "materials": [
+     "Your artworks",
+     "A folder",
+     "Paper"
+    ],
+    "steps": [
+     "Pick your 6 best pieces from this year.",
+     "Write 2 sentences about each.",
+     "Present them to your family like a gallery."
+    ]
+   },
+   "remember": "A portfolio shows my best work and growth, with artist statements."
+  }
+ ]
+}

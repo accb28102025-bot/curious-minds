@@ -1,0 +1,3675 @@
+{
+ "module": "arabic",
+ "band": 2,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Letter shapes and joining",
+   "skill": "writing"
+  },
+  {
+   "id": "u2",
+   "title": "Long vowels and special marks",
+   "skill": "harakat"
+  },
+  {
+   "id": "u3",
+   "title": "Reading words and sentences",
+   "skill": "reading"
+  },
+  {
+   "id": "u4",
+   "title": "Word themes",
+   "skill": "vocab"
+  },
+  {
+   "id": "u5",
+   "title": "Talking in Arabic",
+   "skill": "speaking"
+  },
+  {
+   "id": "u6",
+   "title": "Numbers to 100",
+   "skill": "numbers"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "arabic-2-01",
+   "unit": "u1",
+   "skill": "writing",
+   "title": "Letters change shape",
+   "goal": "I can spot a letter at the start, middle and end of a word.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – letter positions (initial, medial, final), joining rules, taa marbuta; neat handwriting (naskh)",
+    "uk": "KS2 Languages – write familiar words from memory with correct script",
+    "us": "ACTFL Novice Mid – write familiar words",
+    "cbse": "Arabic (optional) – Class 2–3 letter forms",
+    "ib": "PYP language acquisition, Phase 2 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic letters hold hands! When they join, they change shape a little."
+    ],
+    [
+     "jamal",
+     "Look at ب: at the start it is بـ, in the middle ـبـ, at the end ـب."
+    ],
+    [
+     "buddy",
+     "Like me: I sit, stand and run, but I am still me!"
+    ],
+    [
+     "jamal",
+     "Exactly. The dots never change, so look for them."
+    ]
+   ],
+   "scene": "🐪🤝🔤",
+   "activity": {
+    "type": "match",
+    "say": "Match each shape of ب to where it sits.",
+    "pairs": [
+     [
+      "بـ",
+      "start of a word"
+     ],
+     [
+      "ـبـ",
+      "middle of a word"
+     ],
+     [
+      "ـب",
+      "end of a word"
+     ],
+     [
+      "ب",
+      "all alone"
+     ]
+    ],
+    "explain": "One letter, four shapes: alone, start, middle, end."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In the word بيت (bayt, house), where is ب?",
+     "choices": [
+      {
+       "t": "At the start",
+       "ok": true,
+       "why": "بيت starts with ب."
+      },
+      {
+       "t": "In the middle",
+       "why": "Look right first: ب is the first letter."
+      },
+      {
+       "t": "At the end",
+       "why": "The last letter is ت."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which shows ع in the middle of a word?",
+     "choices": [
+      {
+       "t": "ـعـ",
+       "ok": true,
+       "why": "Joined on both sides."
+      },
+      {
+       "t": "عـ",
+       "why": "That is the start shape."
+      },
+      {
+       "t": "ع",
+       "why": "That is alone."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter is in the middle of كتاب (kitaab)?",
+     "choices": [
+      {
+       "t": "ت",
+       "ok": true,
+       "why": "ك - ت - ا - ب: ت joins in the middle."
+      },
+      {
+       "t": "ث",
+       "why": "ث has 3 dots. Count again."
+      },
+      {
+       "t": "ن",
+       "why": "ن has 1 dot."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shape detective",
+    "time": "15 min",
+    "materials": [
+     "A newspaper or magazine in Arabic",
+     "Highlighter"
+    ],
+    "steps": [
+     "Choose one letter, like م.",
+     "Find it at the start, middle and end of words.",
+     "Highlight each kind in a different colour if you can."
+    ]
+   },
+   "remember": "Letters change shape when they join, but their dots stay the same."
+  },
+  {
+   "id": "arabic-2-02",
+   "unit": "u1",
+   "skill": "writing",
+   "title": "Six letters that do not hold hands",
+   "goal": "I know the six letters that never join to the letter after them: ا د ذ ر ز و.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – letter positions (initial, medial, final), joining rules, taa marbuta; neat handwriting (naskh)",
+    "uk": "KS2 Languages – write familiar words from memory with correct script",
+    "us": "ACTFL Novice Mid – write familiar words",
+    "cbse": "Arabic (optional) – Class 2–3 letter forms",
+    "ib": "PYP language acquisition, Phase 2 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Six letters are a bit shy. They hold hands with the letter before them, but not after."
+    ],
+    [
+     "jamal",
+     "They are ا د ذ ر ز و."
+    ],
+    [
+     "buddy",
+     "So in دار (daar) there are gaps!"
+    ],
+    [
+     "jamal",
+     "Yes: د | ا | ر. None of them join forward."
+    ]
+   ],
+   "scene": "🐪🙅‍♂️✋",
+   "activity": {
+    "type": "sort",
+    "say": "Does the letter join to the next letter?",
+    "bins": [
+     {
+      "name": "Joins forward",
+      "em": "🤝"
+     },
+     {
+      "name": "Never joins forward",
+      "em": "✋"
+     }
+    ],
+    "items": [
+     {
+      "t": "ب",
+      "bin": 0,
+      "why": "ب joins: بـ."
+     },
+     {
+      "t": "م",
+      "bin": 0,
+      "why": "م joins: مـ."
+     },
+     {
+      "t": "س",
+      "bin": 0,
+      "why": "س joins: سـ."
+     },
+     {
+      "t": "ل",
+      "bin": 0,
+      "why": "ل joins: لـ."
+     },
+     {
+      "t": "ا",
+      "bin": 1,
+      "why": "Alif never joins forward."
+     },
+     {
+      "t": "د",
+      "bin": 1,
+      "why": "Daal never joins forward."
+     },
+     {
+      "t": "ر",
+      "bin": 1,
+      "why": "Raa never joins forward."
+     },
+     {
+      "t": "و",
+      "bin": 1,
+      "why": "Waaw never joins forward."
+     },
+     {
+      "t": "ز",
+      "bin": 1,
+      "why": "Zaay never joins forward."
+     },
+     {
+      "t": "ذ",
+      "bin": 1,
+      "why": "Dhaal never joins forward."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Why is there a gap in ورد (ward, roses)?",
+     "choices": [
+      {
+       "t": "و and ر do not join forward",
+       "ok": true,
+       "why": "و and ر are shy letters."
+      },
+      {
+       "t": "It is a spelling mistake",
+       "why": "No, that is the rule!"
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "How many letters never join forward?",
+     "answer": 6,
+     "explain": "ا د ذ ر ز و: six letters."
+    },
+    {
+     "type": "choice",
+     "q": "Which is a \"shy\" letter?",
+     "choices": [
+      {
+       "t": "ز",
+       "ok": true,
+       "why": "ز never joins forward."
+      },
+      {
+       "t": "ج",
+       "why": "ج joins: جـ."
+      },
+      {
+       "t": "ك",
+       "why": "ك joins: كـ."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Shy letter poster",
+    "time": "15 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Write the six shy letters big: ا د ذ ر ز و.",
+     "Draw each one with a little \"stop\" hand.",
+     "Write 3 words that have gaps, like دار, ورد, زيد."
+    ]
+   },
+   "remember": "ا د ذ ر ز و never join to the next letter."
+  },
+  {
+   "id": "arabic-2-03",
+   "unit": "u1",
+   "skill": "writing",
+   "title": "Taa marbuta: the tied taa",
+   "goal": "I can read ة at the end of a word.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – letter positions (initial, medial, final), joining rules, taa marbuta; neat handwriting (naskh)",
+    "uk": "KS2 Languages – write familiar words from memory with correct script",
+    "us": "ACTFL Novice Mid – write familiar words",
+    "cbse": "Arabic (optional) – Class 2–3 letter forms",
+    "ib": "PYP language acquisition, Phase 2 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "At the end of many words you see ة. It looks like ه with two dots."
+    ],
+    [
+     "jamal",
+     "It is called taa marbuta, the tied taa. Usually it sounds like a soft \"a\" at the end."
+    ],
+    [
+     "buddy",
+     "مدرسة (madrasa) — school!"
+    ],
+    [
+     "jamal",
+     "And شجرة (shajara) tree, سيارة (sayyaara) car."
+    ]
+   ],
+   "scene": "🐪🎀🏫",
+   "activity": {
+    "type": "match",
+    "say": "Read each ة word and match the picture.",
+    "pairs": [
+     [
+      "مدرسة (madrasa)",
+      "🏫 school"
+     ],
+     [
+      "شجرة (shajara)",
+      "🌳 tree"
+     ],
+     [
+      "سيارة (sayyaara)",
+      "🚗 car"
+     ],
+     [
+      "قطة (qiTTa)",
+      "🐱 cat"
+     ],
+     [
+      "تفاحة (tuffaaHa)",
+      "🍎 apple"
+     ]
+    ],
+    "explain": "All end in ة, the tied taa."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does ة look like?",
+     "choices": [
+      {
+       "t": "ه with two dots",
+       "ok": true,
+       "why": "Yes: ة."
+      },
+      {
+       "t": "ت with a line",
+       "why": "ت is the open taa."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where does taa marbuta come in a word?",
+     "choices": [
+      {
+       "t": "At the end",
+       "ok": true,
+       "why": "ة only comes at the end."
+      },
+      {
+       "t": "At the start",
+       "why": "Never at the start."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word ends with taa marbuta?",
+     "choices": [
+      {
+       "t": "طاولة (Taawila, table)",
+       "ok": true,
+       "why": "It ends with ة."
+      },
+      {
+       "t": "كتاب (kitaab)",
+       "why": "It ends with ب."
+      },
+      {
+       "t": "قلم (qalam)",
+       "why": "It ends with م."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "ة hunt",
+    "time": "10 min",
+    "materials": [
+     "Food packets, signs"
+    ],
+    "steps": [
+     "Find 5 words ending in ة on packets or signs.",
+     "Read them with a grown-up.",
+     "Many are \"girl\" words, like مُعَلِّمَة (teacher, female)."
+    ]
+   },
+   "remember": "ة is taa marbuta. It comes at the end of a word and often sounds like \"a\"."
+  },
+  {
+   "id": "arabic-2-04",
+   "unit": "u1",
+   "skill": "writing",
+   "title": "Building words",
+   "goal": "I can join letters to build a word.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – letter positions (initial, medial, final), joining rules, taa marbuta; neat handwriting (naskh)",
+    "uk": "KS2 Languages – write familiar words from memory with correct script",
+    "us": "ACTFL Novice Mid – write familiar words",
+    "cbse": "Arabic (optional) – Class 2–3 letter forms",
+    "ib": "PYP language acquisition, Phase 2 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Let's be word builders! Take ق + ل + م. Join them: قلم."
+    ],
+    [
+     "buddy",
+     "The letters hugged and changed shape!"
+    ],
+    [
+     "jamal",
+     "Right. Start from the right and join as you go."
+    ]
+   ],
+   "scene": "🐪🧱✍️",
+   "activity": {
+    "type": "order",
+    "say": "Put the letters in order (right to left) to build بيت, house.",
+    "items": [
+     "ب",
+     "ي",
+     "ت"
+    ],
+    "explain": "ب + ي + ت = بيت (bayt)."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "ش + م + س = ?",
+     "choices": [
+      {
+       "t": "شمس (shams, sun)",
+       "ok": true,
+       "why": "Joined: شمس."
+      },
+      {
+       "t": "سمش",
+       "why": "Wrong order."
+      },
+      {
+       "t": "شسم",
+       "why": "Wrong order."
+      }
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build جمل (camel). Put the letters in order.",
+     "items": [
+      "ج",
+      "م",
+      "ل"
+     ],
+     "explain": "ج + م + ل = جمل."
+    },
+    {
+     "type": "choice",
+     "q": "Which word is ب + ا + ب?",
+     "choices": [
+      {
+       "t": "باب (baab, door)",
+       "ok": true,
+       "why": "ب ا ب. Alif does not join forward, so there is a gap."
+      },
+      {
+       "t": "بيت",
+       "why": "بيت is ب ي ت."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Magnet words",
+    "time": "15 min",
+    "materials": [
+     "Letter magnets or cut-out paper letters"
+    ],
+    "steps": [
+     "Lay out letters: ق ل م ب ي ت.",
+     "Build قلم and بيت.",
+     "Can you build a new word? Ask a grown-up to check."
+    ]
+   },
+   "remember": "To build a word, join the letters from right to left."
+  },
+  {
+   "id": "arabic-2-05",
+   "unit": "u1",
+   "skill": "writing",
+   "title": "Neat handwriting",
+   "goal": "I can write letters on the line, the right size and from the right.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – letter positions (initial, medial, final), joining rules, taa marbuta; neat handwriting (naskh)",
+    "uk": "KS2 Languages – write familiar words from memory with correct script",
+    "us": "ACTFL Novice Mid – write familiar words",
+    "cbse": "Arabic (optional) – Class 2–3 letter forms",
+    "ib": "PYP language acquisition, Phase 2 – writing"
+   },
+   "story": [
+    [
+     "jamal",
+     "Beautiful handwriting is an art in Arabic. It is called khaTT, calligraphy."
+    ],
+    [
+     "jamal",
+     "Most letters sit on the line. Some, like ج ع م, dip below it."
+    ],
+    [
+     "buddy",
+     "And I always start from the right!"
+    ],
+    [
+     "jamal",
+     "Yes. Hold your pencil softly and take your time."
+    ]
+   ],
+   "scene": "🐪✍️🖋️",
+   "activity": {
+    "type": "sort",
+    "say": "Does the letter (alone) sit on the line or dip below it?",
+    "bins": [
+     {
+      "name": "Sits on the line",
+      "em": "➖"
+     },
+     {
+      "name": "Dips below",
+      "em": "⬇️"
+     }
+    ],
+    "items": [
+     {
+      "t": "ب",
+      "bin": 0,
+      "why": "ب sits on the line."
+     },
+     {
+      "t": "د",
+      "bin": 0,
+      "why": "د sits on the line."
+     },
+     {
+      "t": "ك",
+      "bin": 0,
+      "why": "ك sits on the line."
+     },
+     {
+      "t": "ط",
+      "bin": 0,
+      "why": "ط sits on the line."
+     },
+     {
+      "t": "ج",
+      "bin": 1,
+      "why": "ج has a bowl that goes below."
+     },
+     {
+      "t": "ع",
+      "bin": 1,
+      "why": "ع has a tail below."
+     },
+     {
+      "t": "م",
+      "bin": 1,
+      "why": "م has a tail below."
+     },
+     {
+      "t": "ي",
+      "bin": 1,
+      "why": "ي dips below with its dots."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Where do you start writing Arabic?",
+     "choices": [
+      {
+       "t": "On the right",
+       "ok": true,
+       "why": "Right to left!"
+      },
+      {
+       "t": "On the left",
+       "why": "That is English."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is beautiful Arabic writing called?",
+     "choices": [
+      {
+       "t": "khaTT (calligraphy)",
+       "ok": true,
+       "why": "Arabic calligraphy is a famous art."
+      },
+      {
+       "t": "qalam",
+       "why": "qalam is a pen."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which helps neat writing?",
+     "choices": [
+      {
+       "t": "Slow strokes on the line",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Pressing very hard and fast",
+       "why": "That makes it wobbly."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Calligraphy fun",
+    "time": "20 min",
+    "materials": [
+     "A thick marker or a flat pen",
+     "Paper"
+    ],
+    "steps": [
+     "Hold a flat pen at an angle.",
+     "Write your favourite letter 5 times. Make the lines thick and thin.",
+     "Look for calligraphy on a mosque, a coin or a book cover."
+    ]
+   },
+   "remember": "Write from the right, on the line. Arabic calligraphy is called khaTT."
+  },
+  {
+   "id": "arabic-2-06",
+   "unit": "u2",
+   "skill": "harakat",
+   "title": "Long vowels: aa, oo, ee",
+   "goal": "I can read long vowels made by ا و ي.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – long vowels (madd), shadda, tanween, sun and moon letters with ال",
+    "uk": "KS2 Languages – sound-spelling links in Arabic",
+    "us": "ACTFL Novice Mid – read vowelled words",
+    "cbse": "Arabic (optional) – Class 2–3 harakat and madd",
+    "ib": "PYP language acquisition, Phase 2 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Short vowels are tiny marks. Long vowels are real letters!"
+    ],
+    [
+     "jamal",
+     "Fatha + ا = aa: بَا baa. Damma + و = oo: بُو boo. Kasra + ي = ee: بِي bee."
+    ],
+    [
+     "buddy",
+     "Like نُور (noor, light) and فِيل (feel, elephant)!"
+    ]
+   ],
+   "scene": "🐪📏🎶",
+   "activity": {
+    "type": "sort",
+    "say": "Which long vowel is in each word?",
+    "bins": [
+     {
+      "name": "aa (ا)",
+      "em": "🅰️"
+     },
+     {
+      "name": "oo (و)",
+      "em": "⭕"
+     },
+     {
+      "name": "ee (ي)",
+      "em": "✳️"
+     }
+    ],
+    "items": [
+     {
+      "t": "بَاب baab",
+      "bin": 0,
+      "why": "baab: long aa."
+     },
+     {
+      "t": "نَار naar",
+      "bin": 0,
+      "why": "naar (fire): long aa."
+     },
+     {
+      "t": "نُور noor",
+      "bin": 1,
+      "why": "noor: long oo."
+     },
+     {
+      "t": "تُوت toot",
+      "bin": 1,
+      "why": "toot (berries): long oo."
+     },
+     {
+      "t": "فِيل feel",
+      "bin": 2,
+      "why": "feel: long ee."
+     },
+     {
+      "t": "دِيك deek",
+      "bin": 2,
+      "why": "deek (rooster): long ee."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does بُو say?",
+     "choices": [
+      {
+       "t": "boo",
+       "ok": true,
+       "why": "Damma + و = long oo."
+      },
+      {
+       "t": "ba",
+       "why": "That is بَ."
+      },
+      {
+       "t": "bee",
+       "why": "That is بِي."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which letter makes the long \"ee\" sound?",
+     "choices": [
+      {
+       "t": "ي",
+       "ok": true,
+       "why": "Kasra + ي = ee."
+      },
+      {
+       "t": "و",
+       "why": "و makes oo."
+      },
+      {
+       "t": "ا",
+       "why": "ا makes aa."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: سُور",
+     "choices": [
+      {
+       "t": "soor (wall)",
+       "ok": true,
+       "why": "س + long oo + ر."
+      },
+      {
+       "t": "sar",
+       "why": "There is a long vowel."
+      },
+      {
+       "t": "seer",
+       "why": "That would need ي."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Stretch the sound",
+    "time": "10 min",
+    "materials": [
+     "A rubber band (optional)"
+    ],
+    "steps": [
+     "Say ba, then stretch it: baaaa.",
+     "Stretch a band as you say long vowels.",
+     "Read باب, فيل, نور and stretch the long sound."
+    ]
+   },
+   "remember": "ا و ي can be long vowels: aa, oo, ee."
+  },
+  {
+   "id": "arabic-2-07",
+   "unit": "u2",
+   "skill": "harakat",
+   "title": "Shadda: say it twice",
+   "goal": "I can read a letter with shadda ّ, which doubles it.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – long vowels (madd), shadda, tanween, sun and moon letters with ال",
+    "uk": "KS2 Languages – sound-spelling links in Arabic",
+    "us": "ACTFL Novice Mid – read vowelled words",
+    "cbse": "Arabic (optional) – Class 2–3 harakat and madd",
+    "ib": "PYP language acquisition, Phase 2 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "This little w-shape ّ is shadda. It means say the letter twice."
+    ],
+    [
+     "jamal",
+     "أُمّ (umm) has shadda on م: um-m."
+    ],
+    [
+     "buddy",
+     "And قِطَّة (qiT-Ta) cat!"
+    ]
+   ],
+   "scene": "🐪✌️🐱",
+   "activity": {
+    "type": "match",
+    "say": "Read each shadda word and match it.",
+    "pairs": [
+     [
+      "قِطَّة",
+      "🐱 cat"
+     ],
+     [
+      "أُمّ",
+      "👩 mother"
+     ],
+     [
+      "سُكَّر",
+      "🍬 sugar"
+     ],
+     [
+      "دُبّ",
+      "🐻 bear"
+     ],
+     [
+      "جَدّ",
+      "👴 grandfather"
+     ]
+    ],
+    "explain": "Shadda doubles the letter: qiT-Ta, um-m, suk-kar, dub-b, jad-d."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does shadda do?",
+     "choices": [
+      {
+       "t": "Doubles the letter",
+       "ok": true,
+       "why": "Say it twice."
+      },
+      {
+       "t": "Makes it quiet",
+       "why": "That is sukun."
+      },
+      {
+       "t": "Adds \"i\"",
+       "why": "That is kasra."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: سُكَّر",
+     "choices": [
+      {
+       "t": "sukkar (sugar)",
+       "ok": true,
+       "why": "suk-kar."
+      },
+      {
+       "t": "sukar",
+       "why": "Shadda doubles the k."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word has shadda?",
+     "choices": [
+      {
+       "t": "مُعَلِّم (mu'allim, teacher)",
+       "ok": true,
+       "why": "ّ is on ل."
+      },
+      {
+       "t": "قَلَم",
+       "why": "No shadda here."
+      },
+      {
+       "t": "بَاب",
+       "why": "No shadda here."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Double clap",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Read قِطَّة and clap twice on the shadda.",
+     "Try أُمّ, جَدّ, سُكَّر.",
+     "Find shadda in an Arabic book."
+    ]
+   },
+   "remember": "Shadda ّ means say the letter twice: قِطَّة qiT-Ta."
+  },
+  {
+   "id": "arabic-2-08",
+   "unit": "u2",
+   "skill": "harakat",
+   "title": "Tanween: the \"n\" ending",
+   "goal": "I can read tanween: ٌ un, ً an, ٍ in.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – long vowels (madd), shadda, tanween, sun and moon letters with ال",
+    "uk": "KS2 Languages – sound-spelling links in Arabic",
+    "us": "ACTFL Novice Mid – read vowelled words",
+    "cbse": "Arabic (optional) – Class 2–3 harakat and madd",
+    "ib": "PYP language acquisition, Phase 2 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Sometimes a word ends with a double vowel. That adds an \"n\" sound. It is called tanween."
+    ],
+    [
+     "jamal",
+     "كِتَابٌ kitaabun, كِتَابًا kitaaban, كِتَابٍ kitaabin."
+    ],
+    [
+     "buddy",
+     "So two marks make an \"n\"!"
+    ]
+   ],
+   "scene": "🐪✖️2️⃣",
+   "activity": {
+    "type": "match",
+    "say": "Match each tanween to its sound.",
+    "pairs": [
+     [
+      "بٌ",
+      "bun"
+     ],
+     [
+      "بًا",
+      "ban"
+     ],
+     [
+      "بٍ",
+      "bin"
+     ]
+    ],
+    "explain": "Double damma un, double fatha an, double kasra in."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What does قَلَمٌ say?",
+     "choices": [
+      {
+       "t": "qalamun",
+       "ok": true,
+       "why": "Double damma: un."
+      },
+      {
+       "t": "qalaman",
+       "why": "That needs double fatha."
+      },
+      {
+       "t": "qalam",
+       "why": "Tanween adds \"n\"."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which tanween says \"in\"?",
+     "choices": [
+      {
+       "t": "ٍ (double kasra)",
+       "ok": true,
+       "why": "Below the letter: in."
+      },
+      {
+       "t": "ً (double fatha)",
+       "why": "That says an."
+      },
+      {
+       "t": "ٌ (double damma)",
+       "why": "That says un."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Tanween comes…",
+     "choices": [
+      {
+       "t": "at the end of a word",
+       "ok": true,
+       "why": "Yes, only at the end."
+      },
+      {
+       "t": "at the start",
+       "why": "Never at the start."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Tanween tunes",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Say bayt-un, bayt-an, bayt-in in a song.",
+     "Try with qalam and kitaab.",
+     "Ask a grown-up to show you tanween in the Quran or a storybook."
+    ]
+   },
+   "remember": "Tanween is a double vowel at the end of a word that adds \"n\": ٌ un, ً an, ٍ in."
+  },
+  {
+   "id": "arabic-2-09",
+   "unit": "u2",
+   "skill": "harakat",
+   "title": "Sun letters and moon letters",
+   "goal": "I know when the ل in ال is silent.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – long vowels (madd), shadda, tanween, sun and moon letters with ال",
+    "uk": "KS2 Languages – sound-spelling links in Arabic",
+    "us": "ACTFL Novice Mid – read vowelled words",
+    "cbse": "Arabic (optional) – Class 2–3 harakat and madd",
+    "ib": "PYP language acquisition, Phase 2 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "ال means \"the\". In القمر (al-qamar, the moon) we say the ل."
+    ],
+    [
+     "jamal",
+     "In الشمس (ash-shams, the sun) the ل goes silent and the ش is doubled!"
+    ],
+    [
+     "buddy",
+     "So letters are sun letters or moon letters!"
+    ],
+    [
+     "jamal",
+     "Yes, 14 of each. Say \"al\" and the next letter: if the ل hides, it is a sun letter."
+    ]
+   ],
+   "scene": "🐪☀️🌙",
+   "activity": {
+    "type": "sort",
+    "say": "Is the first letter after ال a sun letter (ل silent) or a moon letter (ل said)?",
+    "bins": [
+     {
+      "name": "☀️ Sun letter",
+      "em": "☀️"
+     },
+     {
+      "name": "🌙 Moon letter",
+      "em": "🌙"
+     }
+    ],
+    "items": [
+     {
+      "t": "الشمس ash-shams",
+      "bin": 0,
+      "why": "ش is a sun letter."
+     },
+     {
+      "t": "السمك as-samak",
+      "bin": 0,
+      "why": "س is a sun letter."
+     },
+     {
+      "t": "النور an-noor",
+      "bin": 0,
+      "why": "ن is a sun letter."
+     },
+     {
+      "t": "التفاح at-tuffaaH",
+      "bin": 0,
+      "why": "ت is a sun letter."
+     },
+     {
+      "t": "القمر al-qamar",
+      "bin": 1,
+      "why": "ق is a moon letter."
+     },
+     {
+      "t": "الباب al-baab",
+      "bin": 1,
+      "why": "ب is a moon letter."
+     },
+     {
+      "t": "الكتاب al-kitaab",
+      "bin": 1,
+      "why": "ك is a moon letter."
+     },
+     {
+      "t": "الجمل al-jamal",
+      "bin": 1,
+      "why": "ج is a moon letter."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say الشمس?",
+     "choices": [
+      {
+       "t": "ash-shams",
+       "ok": true,
+       "why": "Sun letter: the ل is silent."
+      },
+      {
+       "t": "al-shams",
+       "why": "ش is a sun letter, so ل goes quiet."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you say القلم?",
+     "choices": [
+      {
+       "t": "al-qalam",
+       "ok": true,
+       "why": "ق is a moon letter: say the ل."
+      },
+      {
+       "t": "aq-qalam",
+       "why": "ق is a moon letter."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does ال mean?",
+     "choices": [
+      {
+       "t": "the",
+       "ok": true,
+       "why": "ال = the."
+      },
+      {
+       "t": "a",
+       "why": "There is no word for \"a\" in Arabic."
+      },
+      {
+       "t": "and",
+       "why": "\"and\" is و."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sun and moon cards",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Draw a sun and a moon.",
+     "Write words with ال and sort them under the sun or moon.",
+     "Read each one aloud."
+    ]
+   },
+   "remember": "In ال words, sun letters hide the ل (ash-shams); moon letters keep it (al-qamar)."
+  },
+  {
+   "id": "arabic-2-10",
+   "unit": "u2",
+   "skill": "harakat",
+   "title": "Mark master",
+   "goal": "I can read words with all the marks I know.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – long vowels (madd), shadda, tanween, sun and moon letters with ال",
+    "uk": "KS2 Languages – sound-spelling links in Arabic",
+    "us": "ACTFL Novice Mid – read vowelled words",
+    "cbse": "Arabic (optional) – Class 2–3 harakat and madd",
+    "ib": "PYP language acquisition, Phase 2 – decoding"
+   },
+   "story": [
+    [
+     "jamal",
+     "Fatha, kasra, damma, sukun, shadda, tanween and long vowels. You know them all!"
+    ],
+    [
+     "buddy",
+     "Let's read a sentence!"
+    ],
+    [
+     "jamal",
+     "ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ: dhahaba al-waladu ilaa al-madrasati. The boy went to school."
+    ]
+   ],
+   "scene": "🐪🏆📖",
+   "activity": {
+    "type": "match",
+    "say": "Match each mark to its name.",
+    "pairs": [
+     [
+      "َ",
+      "fatha"
+     ],
+     [
+      "ِ",
+      "kasra"
+     ],
+     [
+      "ُ",
+      "damma"
+     ],
+     [
+      "ْ",
+      "sukun"
+     ],
+     [
+      "ّ",
+      "shadda"
+     ],
+     [
+      "ٌ",
+      "tanween"
+     ]
+    ],
+    "explain": "You know all the marks!"
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Read: مَدْرَسَةٌ",
+     "choices": [
+      {
+       "t": "madrasatun",
+       "ok": true,
+       "why": "ma-d-ra-sa-tun."
+      },
+      {
+       "t": "madarisa",
+       "why": "Look at the sukun on د."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Read: شَجَرَةٌ",
+     "choices": [
+      {
+       "t": "shajaratun (a tree)",
+       "ok": true,
+       "why": "sha-ja-ra-tun."
+      },
+      {
+       "t": "shajratun",
+       "why": "ج has fatha."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ, who went?",
+     "choices": [
+      {
+       "t": "الوَلَد (the boy)",
+       "ok": true,
+       "why": "The boy went to school."
+      },
+      {
+       "t": "المَدْرَسَة",
+       "why": "That is the school."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Read to someone",
+    "time": "10 min",
+    "materials": [
+     "A vowelled Arabic storybook"
+    ],
+    "steps": [
+     "Read one page aloud to a grown-up.",
+     "Point to one example of each mark.",
+     "Ask what one new word means."
+    ]
+   },
+   "remember": "Harakat help me read every word correctly."
+  },
+  {
+   "id": "arabic-2-11",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "This is…: هذا and هذه",
+   "goal": "I can say \"this is\" for boy words and girl words.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – read vowelled sentences fluently; question words; short texts (Arabic Reading Challenge readiness)",
+    "uk": "KS2 Languages – read and understand short written phrases",
+    "us": "ACTFL Novice Mid – interpretive reading",
+    "cbse": "Arabic (optional) – Class 2–3 reading",
+    "ib": "PYP language acquisition, Phase 2 – reading"
+   },
+   "story": [
+    [
+     "jamal",
+     "هذا (haadhaa) means \"this\" for boy words. هذه (haadhihi) is for girl words."
+    ],
+    [
+     "jamal",
+     "هذا بيت: this is a house. هذه شجرة: this is a tree."
+    ],
+    [
+     "buddy",
+     "Girl words often end with ة!"
+    ]
+   ],
+   "scene": "🐪👉🏠",
+   "activity": {
+    "type": "sort",
+    "say": "هذا or هذه?",
+    "bins": [
+     {
+      "name": "هذا (boy words)",
+      "em": "👦"
+     },
+     {
+      "name": "هذه (girl words)",
+      "em": "👧"
+     }
+    ],
+    "items": [
+     {
+      "t": "بيت house",
+      "bin": 0,
+      "why": "هذا بيت."
+     },
+     {
+      "t": "قلم pencil",
+      "bin": 0,
+      "why": "هذا قلم."
+     },
+     {
+      "t": "كتاب book",
+      "bin": 0,
+      "why": "هذا كتاب."
+     },
+     {
+      "t": "جمل camel",
+      "bin": 0,
+      "why": "هذا جمل."
+     },
+     {
+      "t": "شجرة tree",
+      "bin": 1,
+      "why": "هذه شجرة: it ends with ة."
+     },
+     {
+      "t": "سيارة car",
+      "bin": 1,
+      "why": "هذه سيارة."
+     },
+     {
+      "t": "مدرسة school",
+      "bin": 1,
+      "why": "هذه مدرسة."
+     },
+     {
+      "t": "قطة cat",
+      "bin": 1,
+      "why": "هذه قطة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Finish: ___ وردة (a rose)",
+     "choices": [
+      {
+       "t": "هذه",
+       "ok": true,
+       "why": "وردة ends with ة, so هذه."
+      },
+      {
+       "t": "هذا",
+       "why": "ة tells us to use هذه."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Finish: ___ باب (a door)",
+     "choices": [
+      {
+       "t": "هذا",
+       "ok": true,
+       "why": "باب is a boy word."
+      },
+      {
+       "t": "هذه",
+       "why": "No ة, so هذا."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does \"haadhaa kitaab\" mean?",
+     "choices": [
+      {
+       "t": "This is a book.",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "I have a book.",
+       "why": "That is \"indee kitaab\"."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Point and say",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Point to things at home and say هذا or هذه.",
+     "Your grown-up checks: boy word or girl word?",
+     "Try 10 things!"
+    ]
+   },
+   "remember": "هذا for boy words, هذه for girl words (often ending in ة)."
+  },
+  {
+   "id": "arabic-2-12",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Question words",
+   "goal": "I can understand من، ماذا، أين، متى، كم.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – read vowelled sentences fluently; question words; short texts (Arabic Reading Challenge readiness)",
+    "uk": "KS2 Languages – read and understand short written phrases",
+    "us": "ACTFL Novice Mid – interpretive reading",
+    "cbse": "Arabic (optional) – Class 2–3 reading",
+    "ib": "PYP language acquisition, Phase 2 – reading"
+   },
+   "story": [
+    [
+     "jamal",
+     "Questions help us learn! من (man) = who? ماذا (maadhaa) = what? أين (ayna) = where?"
+    ],
+    [
+     "jamal",
+     "متى (mataa) = when? كم (kam) = how many?"
+    ],
+    [
+     "buddy",
+     "أين الجمل؟ Where is the camel? Here I am!"
+    ]
+   ],
+   "scene": "🐪❓🔎",
+   "activity": {
+    "type": "match",
+    "say": "Match each question word to its meaning.",
+    "pairs": [
+     [
+      "من (man)",
+      "Who?"
+     ],
+     [
+      "ماذا (maadhaa)",
+      "What?"
+     ],
+     [
+      "أين (ayna)",
+      "Where?"
+     ],
+     [
+      "متى (mataa)",
+      "When?"
+     ],
+     [
+      "كم (kam)",
+      "How many?"
+     ]
+    ],
+    "explain": "man, maadhaa, ayna, mataa, kam."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"أين الكتاب؟\" is asking…",
+     "choices": [
+      {
+       "t": "Where is the book?",
+       "ok": true,
+       "why": "ayna = where."
+      },
+      {
+       "t": "What is the book?",
+       "why": "What is maadhaa/maa."
+      },
+      {
+       "t": "Who has the book?",
+       "why": "Who is man."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word asks \"how many\"?",
+     "choices": [
+      {
+       "t": "كم (kam)",
+       "ok": true,
+       "why": "kam = how many."
+      },
+      {
+       "t": "متى (mataa)",
+       "why": "mataa = when."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"من هذا؟\" What is the answer about?",
+     "choices": [
+      {
+       "t": "A person",
+       "ok": true,
+       "why": "man = who."
+      },
+      {
+       "t": "A time",
+       "why": "Time is mataa."
+      },
+      {
+       "t": "A place",
+       "why": "Place is ayna."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Question game",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Ask a family member 5 questions using Arabic question words.",
+     "Mix English answers are OK!",
+     "Then they ask you."
+    ]
+   },
+   "remember": "man who, maadhaa what, ayna where, mataa when, kam how many."
+  },
+  {
+   "id": "arabic-2-13",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Reading a short story",
+   "goal": "I can read a short Arabic story and answer questions.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – read vowelled sentences fluently; question words; short texts (Arabic Reading Challenge readiness)",
+    "uk": "KS2 Languages – read and understand short written phrases",
+    "us": "ACTFL Novice Mid – interpretive reading",
+    "cbse": "Arabic (optional) – Class 2–3 reading",
+    "ib": "PYP language acquisition, Phase 2 – reading"
+   },
+   "story": [
+    [
+     "jamal",
+     "Read with me: سَلْمَى بِنْتٌ صَغِيرَةٌ. عِنْدَهَا قِطَّةٌ بَيْضَاءُ. القِطَّةُ تُحِبُّ الحَلِيبَ."
+    ],
+    [
+     "jamal",
+     "Salma is a little girl. She has a white cat. The cat loves milk."
+    ],
+    [
+     "buddy",
+     "Let me answer the questions!"
+    ]
+   ],
+   "scene": "🐪👧🐱🥛",
+   "activity": {
+    "type": "order",
+    "say": "Put the story sentences in order.",
+    "items": [
+     "سَلْمَى بِنْتٌ صَغِيرَةٌ.",
+     "عِنْدَهَا قِطَّةٌ بَيْضَاءُ.",
+     "القِطَّةُ تُحِبُّ الحَلِيبَ."
+    ],
+    "explain": "Salma first, then her cat, then what the cat loves."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "مَنْ سَلْمَى؟ (Who is Salma?)",
+     "choices": [
+      {
+       "t": "بِنْتٌ صَغِيرَةٌ (a little girl)",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "قِطَّةٌ (a cat)",
+       "why": "The cat is hers."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "ما لَوْنُ القِطَّةِ؟ (What colour is the cat?)",
+     "choices": [
+      {
+       "t": "بَيْضَاءُ (white)",
+       "ok": true,
+       "why": "The cat is white."
+      },
+      {
+       "t": "سَوْدَاءُ (black)",
+       "why": "Read again: بيضاء."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "مَاذَا تُحِبُّ القِطَّةُ؟ (What does the cat love?)",
+     "choices": [
+      {
+       "t": "الحَلِيبَ (milk)",
+       "ok": true,
+       "why": "Yes, milk!"
+      },
+      {
+       "t": "السَّمَكَ (fish)",
+       "why": "Not in this story."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Story time",
+    "time": "15 min",
+    "materials": [
+     "An Arabic picture book"
+    ],
+    "steps": [
+     "Read a short Arabic book with a grown-up.",
+     "Answer: who, where, what happened?",
+     "Draw your favourite page."
+    ]
+   },
+   "remember": "I read, then answer who, what and where."
+  },
+  {
+   "id": "arabic-2-14",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Describing words",
+   "goal": "I can add a describing word (adjective) after a noun.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – read vowelled sentences fluently; question words; short texts (Arabic Reading Challenge readiness)",
+    "uk": "KS2 Languages – read and understand short written phrases",
+    "us": "ACTFL Novice Mid – interpretive reading",
+    "cbse": "Arabic (optional) – Class 2–3 reading",
+    "ib": "PYP language acquisition, Phase 2 – reading"
+   },
+   "story": [
+    [
+     "jamal",
+     "In Arabic the describing word comes AFTER the thing: بَيْتٌ كَبِيرٌ = house big = a big house."
+    ],
+    [
+     "jamal",
+     "For girl words, add ة: شَجَرَةٌ كَبِيرَةٌ = a big tree."
+    ],
+    [
+     "buddy",
+     "جَمَلٌ سَرِيعٌ = a fast camel. That's me!"
+    ]
+   ],
+   "scene": "🐪🏠📏",
+   "activity": {
+    "type": "match",
+    "say": "Match each phrase to its meaning.",
+    "pairs": [
+     [
+      "بَيْتٌ كَبِيرٌ",
+      "a big house"
+     ],
+     [
+      "قِطَّةٌ صَغِيرَةٌ",
+      "a small cat"
+     ],
+     [
+      "جَمَلٌ سَرِيعٌ",
+      "a fast camel"
+     ],
+     [
+      "وَرْدَةٌ جَمِيلَةٌ",
+      "a beautiful rose"
+     ]
+    ],
+    "explain": "The describing word comes after and matches boy/girl."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say \"a big tree\"? (tree = شجرة)",
+     "choices": [
+      {
+       "t": "شَجَرَةٌ كَبِيرَةٌ",
+       "ok": true,
+       "why": "Girl word, so كبيرة with ة."
+      },
+      {
+       "t": "شَجَرَةٌ كَبِيرٌ",
+       "why": "Add ة to match the girl word."
+      },
+      {
+       "t": "كَبِيرَةٌ شَجَرَةٌ",
+       "why": "The describing word comes after."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is \"صغير\"?",
+     "choices": [
+      {
+       "t": "small",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "big",
+       "why": "Big is كبير."
+      },
+      {
+       "t": "fast",
+       "why": "Fast is سريع."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "In Arabic, where does the describing word go?",
+     "choices": [
+      {
+       "t": "After the noun",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Before the noun",
+       "why": "That is English."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Describe it",
+    "time": "10 min",
+    "materials": [
+     "Toys"
+    ],
+    "steps": [
+     "Pick 3 toys.",
+     "Describe each in Arabic: سيارة حمراء (a red car).",
+     "Remember to add ة for girl words!"
+    ]
+   },
+   "remember": "The describing word comes after the noun and matches it: بيت كبير، شجرة كبيرة."
+  },
+  {
+   "id": "arabic-2-15",
+   "unit": "u3",
+   "skill": "reading",
+   "title": "Reading challenge",
+   "goal": "I can read a paragraph and find facts.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – read vowelled sentences fluently; question words; short texts (Arabic Reading Challenge readiness)",
+    "uk": "KS2 Languages – read and understand short written phrases",
+    "us": "ACTFL Novice Mid – interpretive reading",
+    "cbse": "Arabic (optional) – Class 2–3 reading",
+    "ib": "PYP language acquisition, Phase 2 – reading"
+   },
+   "story": [
+    [
+     "jamal",
+     "In the UAE, children take part in the Arab Reading Challenge, reading many books each year!"
+    ],
+    [
+     "jamal",
+     "Read: الصَّقْرُ طَائِرٌ قَوِيٌّ. يَعِيشُ فِي الصَّحْرَاءِ. يَطِيرُ بِسُرْعَةٍ كَبِيرَةٍ."
+    ],
+    [
+     "jamal",
+     "The falcon is a strong bird. It lives in the desert. It flies very fast."
+    ]
+   ],
+   "scene": "🐪🦅📚",
+   "activity": {
+    "type": "picker",
+    "say": "Read the falcon text. Pick the 3 true facts.",
+    "groups": [
+     {
+      "name": "True",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "الصقر طائر (it is a bird)",
+      "group": 0
+     },
+     {
+      "t": "الصقر قوي (it is strong)",
+      "group": 0
+     },
+     {
+      "t": "يطير بسرعة (it flies fast)",
+      "group": 0
+     },
+     {
+      "t": "يعيش في البحر (lives in the sea)",
+      "group": -1,
+      "why": "The text says the desert."
+     },
+     {
+      "t": "الصقر صغير وضعيف (small and weak)",
+      "group": -1,
+      "why": "The text says strong."
+     }
+    ],
+    "explain": "The falcon is a strong, fast bird of the desert.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "أَيْنَ يَعِيشُ الصَّقْرُ؟",
+     "choices": [
+      {
+       "t": "فِي الصَّحْرَاءِ (in the desert)",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "فِي البَحْرِ (in the sea)",
+       "why": "Read again."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does \"يطير\" mean?",
+     "choices": [
+      {
+       "t": "it flies",
+       "ok": true,
+       "why": "يطير = flies."
+      },
+      {
+       "t": "it eats",
+       "why": "Eats is يأكل."
+      },
+      {
+       "t": "it sleeps",
+       "why": "Sleeps is ينام."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The falcon is the national bird of the UAE. In Arabic it is…",
+     "choices": [
+      {
+       "t": "صقر (Saqr)",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "جمل (jamal)",
+       "why": "That is a camel."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Reading log",
+    "time": "1 week",
+    "materials": [
+     "A notebook"
+    ],
+    "steps": [
+     "Read a little Arabic every day this week.",
+     "Write the title and one new word for each.",
+     "Count your pages on Friday!"
+    ]
+   },
+   "remember": "I read carefully and find facts in the text."
+  },
+  {
+   "id": "arabic-2-16",
+   "unit": "u4",
+   "skill": "vocab",
+   "title": "Food and fruit",
+   "goal": "I can name foods in Arabic and say \"I like\".",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – thematic vocabulary: food, animals, body, weather, days",
+    "uk": "KS2 Languages – broaden vocabulary",
+    "us": "ACTFL Novice Mid – familiar topics",
+    "cbse": "Arabic (optional) – Class 2–3 vocabulary",
+    "ib": "PYP language acquisition, Phase 2 – vocabulary"
+   },
+   "story": [
+    [
+     "jamal",
+     "Ahlan! Let's visit the market. تَمْر (tamr) dates, مَوْز (mawz) bananas, عِنَب (inab) grapes."
+    ],
+    [
+     "jamal",
+     "بُرْتُقَال (burtuqaal) orange, خُبْز (khubz) bread, مَاء (maa') water."
+    ],
+    [
+     "buddy",
+     "أُحِبُّ التَّمْر! (uHibbu at-tamr) I love dates!"
+    ]
+   ],
+   "scene": "🐪🍇🛒",
+   "activity": {
+    "type": "match",
+    "say": "Match each food word to its picture.",
+    "pairs": [
+     [
+      "تمر (tamr)",
+      "🌴 dates"
+     ],
+     [
+      "موز (mawz)",
+      "🍌 banana"
+     ],
+     [
+      "عنب (inab)",
+      "🍇 grapes"
+     ],
+     [
+      "برتقال (burtuqaal)",
+      "🍊 orange"
+     ],
+     [
+      "خبز (khubz)",
+      "🍞 bread"
+     ],
+     [
+      "ماء (maa')",
+      "💧 water"
+     ]
+    ],
+    "explain": "tamr, mawz, inab, burtuqaal, khubz, maa'."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is \"khubz\"?",
+     "choices": [
+      {
+       "t": "🍞 bread",
+       "ok": true,
+       "why": "خبز = bread."
+      },
+      {
+       "t": "🍇 grapes",
+       "why": "Grapes is inab."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you say \"I like\"?",
+     "choices": [
+      {
+       "t": "أُحِبُّ (uHibbu)",
+       "ok": true,
+       "why": "uHibbu = I love/like."
+      },
+      {
+       "t": "أُرِيدُ (ureedu)",
+       "why": "ureedu means I want."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a fruit?",
+     "choices": [
+      {
+       "t": "عنب (inab)",
+       "ok": true,
+       "why": "Grapes!"
+      },
+      {
+       "t": "خبز (khubz)",
+       "why": "Bread is not a fruit."
+      },
+      {
+       "t": "ماء (maa')",
+       "why": "Water is a drink."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Market list",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a shopping list in Arabic with a grown-up.",
+     "Take it to the shop or kitchen.",
+     "Tick each food you find."
+    ]
+   },
+   "remember": "uHibbu… = I like… tamr, mawz, inab, khubz."
+  },
+  {
+   "id": "arabic-2-17",
+   "unit": "u4",
+   "skill": "vocab",
+   "title": "Animals of the UAE",
+   "goal": "I can name animals in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – thematic vocabulary: food, animals, body, weather, days",
+    "uk": "KS2 Languages – broaden vocabulary",
+    "us": "ACTFL Novice Mid – familiar topics",
+    "cbse": "Arabic (optional) – Class 2–3 vocabulary",
+    "ib": "PYP language acquisition, Phase 2 – vocabulary"
+   },
+   "story": [
+    [
+     "jamal",
+     "The UAE has amazing animals! جَمَل (jamal) camel, صَقْر (Saqr) falcon, مَهَا (maha) oryx."
+    ],
+    [
+     "jamal",
+     "سُلَحْفَاة (sulaHfaat) turtle, غَزَال (ghazaal) gazelle, حِصَان (Hisaan) horse."
+    ],
+    [
+     "buddy",
+     "The Arabian oryx was saved from disappearing!"
+    ]
+   ],
+   "scene": "🐪🦅🐢",
+   "activity": {
+    "type": "match",
+    "say": "Match each animal word to its picture.",
+    "pairs": [
+     [
+      "جمل (jamal)",
+      "🐪 camel"
+     ],
+     [
+      "صقر (Saqr)",
+      "🦅 falcon"
+     ],
+     [
+      "سلحفاة (sulaHfaat)",
+      "🐢 turtle"
+     ],
+     [
+      "غزال (ghazaal)",
+      "🦌 gazelle"
+     ],
+     [
+      "حصان (Hisaan)",
+      "🐴 horse"
+     ],
+     [
+      "سمكة (samaka)",
+      "🐟 fish"
+     ]
+    ],
+    "explain": "jamal, Saqr, sulaHfaat, ghazaal, Hisaan, samaka."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is \"sulaHfaat\"?",
+     "choices": [
+      {
+       "t": "🐢 turtle",
+       "ok": true,
+       "why": "سلحفاة = turtle."
+      },
+      {
+       "t": "🐟 fish",
+       "why": "Fish is samaka."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which animal is the national bird of the UAE?",
+     "choices": [
+      {
+       "t": "صقر (Saqr)",
+       "ok": true,
+       "why": "The falcon!"
+      },
+      {
+       "t": "حمامة (Hamaama, dove)",
+       "why": "Not the national bird."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "مها (maha) is…",
+     "choices": [
+      {
+       "t": "the Arabian oryx",
+       "ok": true,
+       "why": "A white antelope with long horns."
+      },
+      {
+       "t": "a camel",
+       "why": "Camel is jamal."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Animal charades",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Act out an animal.",
+     "Your family guesses in Arabic!",
+     "Swap turns."
+    ]
+   },
+   "remember": "jamal camel, Saqr falcon, sulaHfaat turtle, ghazaal gazelle."
+  },
+  {
+   "id": "arabic-2-18",
+   "unit": "u4",
+   "skill": "vocab",
+   "title": "My body",
+   "goal": "I can name parts of my body in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – thematic vocabulary: food, animals, body, weather, days",
+    "uk": "KS2 Languages – broaden vocabulary",
+    "us": "ACTFL Novice Mid – familiar topics",
+    "cbse": "Arabic (optional) – Class 2–3 vocabulary",
+    "ib": "PYP language acquisition, Phase 2 – vocabulary"
+   },
+   "story": [
+    [
+     "jamal",
+     "Head, shoulders, knees… in Arabic! رَأْس (ra's) head, عَيْن (ayn) eye, أُذُن (udhun) ear."
+    ],
+    [
+     "jamal",
+     "أَنْف (anf) nose, فَم (fam) mouth, يَد (yad) hand, رِجْل (rijl) leg."
+    ],
+    [
+     "buddy",
+     "Let's play \"touch your…\"!"
+    ]
+   ],
+   "scene": "🐪🧍👀",
+   "activity": {
+    "type": "match",
+    "say": "Match each body word.",
+    "pairs": [
+     [
+      "رأس (ra's)",
+      "🗣️ head"
+     ],
+     [
+      "عين (ayn)",
+      "👁️ eye"
+     ],
+     [
+      "أذن (udhun)",
+      "👂 ear"
+     ],
+     [
+      "أنف (anf)",
+      "👃 nose"
+     ],
+     [
+      "فم (fam)",
+      "👄 mouth"
+     ],
+     [
+      "يد (yad)",
+      "✋ hand"
+     ]
+    ],
+    "explain": "ra's, ayn, udhun, anf, fam, yad."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is \"anf\"?",
+     "choices": [
+      {
+       "t": "👃 nose",
+       "ok": true,
+       "why": "أنف = nose."
+      },
+      {
+       "t": "👂 ear",
+       "why": "Ear is udhun."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What do we see with?",
+     "choices": [
+      {
+       "t": "عين (ayn)",
+       "ok": true,
+       "why": "Eyes!"
+      },
+      {
+       "t": "أذن (udhun)",
+       "why": "We hear with ears."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is \"rijl\"?",
+     "choices": [
+      {
+       "t": "🦵 leg",
+       "ok": true,
+       "why": "رجل = leg/foot."
+      },
+      {
+       "t": "✋ hand",
+       "why": "Hand is yad."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Simon says in Arabic",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Play Simon says: \"Simon says touch your ra's!\"",
+     "Use all the body words.",
+     "Let your child be Simon."
+    ]
+   },
+   "remember": "ra's head, ayn eye, udhun ear, anf nose, fam mouth, yad hand."
+  },
+  {
+   "id": "arabic-2-19",
+   "unit": "u4",
+   "skill": "vocab",
+   "title": "Weather words",
+   "goal": "I can talk about the weather in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – thematic vocabulary: food, animals, body, weather, days",
+    "uk": "KS2 Languages – broaden vocabulary",
+    "us": "ACTFL Novice Mid – familiar topics",
+    "cbse": "Arabic (optional) – Class 2–3 vocabulary",
+    "ib": "PYP language acquisition, Phase 2 – vocabulary"
+   },
+   "story": [
+    [
+     "jamal",
+     "Kayfa aT-Taqs? How is the weather?"
+    ],
+    [
+     "jamal",
+     "حَارّ (Haarr) hot, بَارِد (baarid) cold, مُشْمِس (mushmis) sunny, مُمْطِر (mumTir) rainy, غَائِم (ghaa'im) cloudy."
+    ],
+    [
+     "buddy",
+     "In the UAE summer it is very Haarr!"
+    ]
+   ],
+   "scene": "🐪🌤️🌡️",
+   "activity": {
+    "type": "match",
+    "say": "Match each weather word.",
+    "pairs": [
+     [
+      "حار (Haarr)",
+      "🥵 hot"
+     ],
+     [
+      "بارد (baarid)",
+      "🥶 cold"
+     ],
+     [
+      "مشمس (mushmis)",
+      "☀️ sunny"
+     ],
+     [
+      "ممطر (mumTir)",
+      "🌧️ rainy"
+     ],
+     [
+      "غائم (ghaa'im)",
+      "☁️ cloudy"
+     ]
+    ],
+    "explain": "Haarr, baarid, mushmis, mumTir, ghaa'im."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "July in Dubai is…",
+     "choices": [
+      {
+       "t": "حار (Haarr)",
+       "ok": true,
+       "why": "Very hot!"
+      },
+      {
+       "t": "بارد (baarid)",
+       "why": "Not in July!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is \"mumTir\"?",
+     "choices": [
+      {
+       "t": "🌧️ rainy",
+       "ok": true,
+       "why": "ممطر = rainy."
+      },
+      {
+       "t": "☀️ sunny",
+       "why": "Sunny is mushmis."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What should you wear when it is baarid?",
+     "choices": [
+      {
+       "t": "🧥 a jacket",
+       "ok": true,
+       "why": "Cold weather, warm clothes."
+      },
+      {
+       "t": "🩳 shorts",
+       "why": "Brr!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Weather reporter",
+    "time": "1 week",
+    "materials": [
+     "A chart"
+    ],
+    "steps": [
+     "Each morning look outside.",
+     "Say the weather in Arabic and draw it.",
+     "At the end of the week: which weather happened most?"
+    ]
+   },
+   "remember": "Haarr hot, baarid cold, mushmis sunny, mumTir rainy."
+  },
+  {
+   "id": "arabic-2-20",
+   "unit": "u4",
+   "skill": "vocab",
+   "title": "Days of the week",
+   "goal": "I can say the days of the week in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – thematic vocabulary: food, animals, body, weather, days",
+    "uk": "KS2 Languages – broaden vocabulary",
+    "us": "ACTFL Novice Mid – familiar topics",
+    "cbse": "Arabic (optional) – Class 2–3 vocabulary",
+    "ib": "PYP language acquisition, Phase 2 – vocabulary"
+   },
+   "story": [
+    [
+     "jamal",
+     "The days have number clues! الأحد (al-aHad) comes from \"one\", الاثنين (al-ithnayn) from \"two\"…"
+    ],
+    [
+     "jamal",
+     "Then الثلاثاء three, الأربعاء four, الخميس five, الجمعة (al-jumu'a, gathering day), السبت (as-sabt)."
+    ],
+    [
+     "buddy",
+     "Sunday is day one, Thursday is day five!"
+    ]
+   ],
+   "scene": "🐪📅🗓️",
+   "activity": {
+    "type": "order",
+    "say": "Put the days in order, starting with Sunday (al-aHad).",
+    "items": [
+     "الأحد (al-aHad)",
+     "الاثنين (al-ithnayn)",
+     "الثلاثاء (ath-thulaathaa')",
+     "الأربعاء (al-arbi'aa')",
+     "الخميس (al-khamees)",
+     "الجمعة (al-jumu'a)",
+     "السبت (as-sabt)"
+    ],
+    "explain": "aHad, ithnayn, thulaathaa', arbi'aa', khamees, jumu'a, sabt."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which day is \"al-khamees\"?",
+     "choices": [
+      {
+       "t": "Thursday",
+       "ok": true,
+       "why": "khamees comes from khamsa, five: day five."
+      },
+      {
+       "t": "Friday",
+       "why": "Friday is al-jumu'a."
+      },
+      {
+       "t": "Tuesday",
+       "why": "Tuesday is ath-thulaathaa'."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "al-ithnayn (from ithnaan, two) is…",
+     "choices": [
+      {
+       "t": "Monday",
+       "ok": true,
+       "why": "The second day."
+      },
+      {
+       "t": "Sunday",
+       "why": "Sunday is al-aHad."
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Match the Arabic day to the English.",
+     "pairs": [
+      [
+       "الأحد",
+       "Sunday"
+      ],
+      [
+       "الجمعة",
+       "Friday"
+      ],
+      [
+       "السبت",
+       "Saturday"
+      ],
+      [
+       "الأربعاء",
+       "Wednesday"
+      ]
+     ],
+     "explain": "aHad Sunday, jumu'a Friday, sabt Saturday, arbi'aa' Wednesday."
+    }
+   ],
+   "home": {
+    "title": "Arabic calendar",
+    "time": "10 min",
+    "materials": [
+     "A calendar"
+    ],
+    "steps": [
+     "Write the Arabic day names on a family calendar.",
+     "Each morning say \"al-yawm …\" (today is…).",
+     "What is your favourite day?"
+    ]
+   },
+   "remember": "The day names hide numbers: aHad (1), ithnayn (2), thulaathaa' (3), arbi'aa' (4), khamees (5)."
+  },
+  {
+   "id": "arabic-2-21",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "All about me",
+   "goal": "I can say my name, age and where I live.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – speaking: ask and answer about self, home, likes; polite requests",
+    "uk": "KS2 Languages – engage in conversations; ask and answer questions",
+    "us": "ACTFL Novice Mid – interpersonal communication",
+    "cbse": "Arabic (optional) – conversation",
+    "ib": "PYP language acquisition, Phase 2 – speaking"
+   },
+   "story": [
+    [
+     "jamal",
+     "Introduce yourself! اِسْمِي … (ismi…) My name is…"
+    ],
+    [
+     "jamal",
+     "عُمْرِي … سَنَوَات (umri … sanawaat) I am … years old."
+    ],
+    [
+     "jamal",
+     "أَسْكُنُ فِي … (askunu fee…) I live in…"
+    ],
+    [
+     "buddy",
+     "Ismi {buddy}. Askunu fee Dubai!"
+    ]
+   ],
+   "scene": "🐪🙋🏠",
+   "activity": {
+    "type": "match",
+    "say": "Match each question to its answer.",
+    "pairs": [
+     [
+      "ما اسمك؟ (maa ismuk?)",
+      "اسمي سارة (ismi Saara)"
+     ],
+     [
+      "كم عمرك؟ (kam umruk?)",
+      "عمري ثماني سنوات (umri thamaani sanawaat)"
+     ],
+     [
+      "أين تسكن؟ (ayna taskun?)",
+      "أسكن في أبوظبي (askunu fee Abu Dhabi)"
+     ]
+    ],
+    "explain": "Name, age, home."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"kam umruk?\" asks about your…",
+     "choices": [
+      {
+       "t": "age",
+       "ok": true,
+       "why": "How old are you?"
+      },
+      {
+       "t": "name",
+       "why": "Name is maa ismuk?"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How do you say \"I live in Sharjah\"?",
+     "choices": [
+      {
+       "t": "أسكن في الشارقة",
+       "ok": true,
+       "why": "askunu fee ash-shaariqa."
+      },
+      {
+       "t": "اسمي الشارقة",
+       "why": "That says \"my name is Sharjah\"!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"umri sab'u sanawaat\" means…",
+     "choices": [
+      {
+       "t": "I am 7 years old.",
+       "ok": true,
+       "why": "sab'a = 7."
+      },
+      {
+       "t": "I have 7 cats.",
+       "why": "sanawaat = years."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Video intro",
+    "time": "10 min",
+    "materials": [
+     "A phone, with a grown-up"
+    ],
+    "steps": [
+     "Record a short video: say your name, age and where you live in Arabic.",
+     "Watch it back.",
+     "Send it to a grandparent!"
+    ]
+   },
+   "remember": "ismi… umri… askunu fee…: my name, my age, where I live."
+  },
+  {
+   "id": "arabic-2-22",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "How do you feel?",
+   "goal": "I can say how I feel in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – speaking: ask and answer about self, home, likes; polite requests",
+    "uk": "KS2 Languages – engage in conversations; ask and answer questions",
+    "us": "ACTFL Novice Mid – interpersonal communication",
+    "cbse": "Arabic (optional) – conversation",
+    "ib": "PYP language acquisition, Phase 2 – speaking"
+   },
+   "story": [
+    [
+     "jamal",
+     "كيف حالك؟ (kayfa Haaluk?) How are you?"
+    ],
+    [
+     "jamal",
+     "أنا سعيد (anaa sa'eed) I am happy. أنا تعبان (anaa ta'baan) I am tired."
+    ],
+    [
+     "jamal",
+     "أنا جائع (anaa jaa'i') I am hungry. أنا عطشان (anaa aTshaan) I am thirsty."
+    ],
+    [
+     "buddy",
+     "Girls add ة: أنا سعيدة (sa'eeda)!"
+    ]
+   ],
+   "scene": "🐪😀😴",
+   "activity": {
+    "type": "match",
+    "say": "Match each feeling.",
+    "pairs": [
+     [
+      "سعيد (sa'eed)",
+      "😀 happy"
+     ],
+     [
+      "حزين (Hazeen)",
+      "😢 sad"
+     ],
+     [
+      "تعبان (ta'baan)",
+      "😴 tired"
+     ],
+     [
+      "جائع (jaa'i')",
+      "🍽️ hungry"
+     ],
+     [
+      "عطشان (aTshaan)",
+      "🥤 thirsty"
+     ]
+    ],
+    "explain": "sa'eed, Hazeen, ta'baan, jaa'i', aTshaan."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "You want water. You say…",
+     "choices": [
+      {
+       "t": "أنا عطشان (anaa aTshaan)",
+       "ok": true,
+       "why": "I am thirsty."
+      },
+      {
+       "t": "أنا جائع (anaa jaa'i')",
+       "why": "That is hungry."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A girl says she is happy:",
+     "choices": [
+      {
+       "t": "أنا سعيدة",
+       "ok": true,
+       "why": "Girls add ة."
+      },
+      {
+       "t": "أنا سعيد",
+       "why": "Boys say sa'eed; girls say sa'eeda."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does \"Hazeen\" mean?",
+     "choices": [
+      {
+       "t": "sad",
+       "ok": true,
+       "why": "حزين = sad."
+      },
+      {
+       "t": "tired",
+       "why": "Tired is ta'baan."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Feelings check",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "At dinner, each person says how they feel in Arabic.",
+     "Ask kayfa Haaluk? to everyone.",
+     "Help someone who feels Hazeen."
+    ]
+   },
+   "remember": "anaa sa'eed (happy), ta'baan (tired), jaa'i' (hungry), aTshaan (thirsty)."
+  },
+  {
+   "id": "arabic-2-23",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "At the shop",
+   "goal": "I can ask for things and ask the price politely.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – speaking: ask and answer about self, home, likes; polite requests",
+    "uk": "KS2 Languages – engage in conversations; ask and answer questions",
+    "us": "ACTFL Novice Mid – interpersonal communication",
+    "cbse": "Arabic (optional) – conversation",
+    "ib": "PYP language acquisition, Phase 2 – speaking"
+   },
+   "story": [
+    [
+     "jamal",
+     "أُرِيدُ … مِنْ فَضْلِك (ureedu … min faDlak) I want … please."
+    ],
+    [
+     "jamal",
+     "بِكَمْ هَذَا؟ (bikam haadhaa?) How much is this?"
+    ],
+    [
+     "buddy",
+     "بِخَمْسَةِ دَرَاهِم: five dirhams!"
+    ]
+   ],
+   "scene": "🐪🛍️💰",
+   "activity": {
+    "type": "scenario",
+    "say": "You are at the shop. What do you say?",
+    "scenes": [
+     {
+      "em": "🧃",
+      "text": "You want juice.",
+      "options": [
+       {
+        "t": "أريد عصيرا من فضلك (ureedu aSeeran min faDlak)",
+        "good": true,
+        "result": "Polite and clear!"
+       },
+       {
+        "t": "عصير! (aSeer!)",
+        "good": false,
+        "result": "Add ureedu and min faDlak."
+       }
+      ]
+     },
+     {
+      "em": "🏷️",
+      "text": "You want to know the price.",
+      "options": [
+       {
+        "t": "بكم هذا؟ (bikam haadhaa?)",
+        "good": true,
+        "result": "How much is this?"
+       },
+       {
+        "t": "أين هذا؟ (ayna haadhaa?)",
+        "good": false,
+        "result": "That asks where it is."
+       }
+      ]
+     },
+     {
+      "em": "🙏",
+      "text": "The shopkeeper gives you the juice.",
+      "options": [
+       {
+        "t": "شكرا (shukran)",
+        "good": true,
+        "result": "Thank you!"
+       },
+       {
+        "t": "لا (laa)",
+        "good": false,
+        "result": "laa means no."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"ureedu\" means…",
+     "choices": [
+      {
+       "t": "I want",
+       "ok": true,
+       "why": "أريد = I want."
+      },
+      {
+       "t": "I like",
+       "why": "I like is uHibbu."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"bikam haadhaa?\" asks…",
+     "choices": [
+      {
+       "t": "How much is this?",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "What is this?",
+       "why": "That is maa haadhaa?"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The UAE money is the…",
+     "choices": [
+      {
+       "t": "درهم (dirham)",
+       "ok": true,
+       "why": "Yes, dirhams!"
+      },
+      {
+       "t": "دينار (dinar)",
+       "why": "Some countries use dinars, the UAE uses dirhams."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Play shop",
+    "time": "15 min",
+    "materials": [
+     "Toys or food",
+     "Paper money"
+    ],
+    "steps": [
+     "Set up a pretend shop.",
+     "Buy things using ureedu… min faDlak and bikam haadhaa?",
+     "Pay in dirhams and say shukran!"
+    ]
+   },
+   "remember": "ureedu… min faDlak (I want… please). bikam haadhaa? (How much?)"
+  },
+  {
+   "id": "arabic-2-24",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "What do you like?",
+   "goal": "I can ask and say what I like and don't like.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – speaking: ask and answer about self, home, likes; polite requests",
+    "uk": "KS2 Languages – engage in conversations; ask and answer questions",
+    "us": "ACTFL Novice Mid – interpersonal communication",
+    "cbse": "Arabic (optional) – conversation",
+    "ib": "PYP language acquisition, Phase 2 – speaking"
+   },
+   "story": [
+    [
+     "jamal",
+     "مَاذَا تُحِبُّ؟ (maadhaa tuHibb?) What do you like?"
+    ],
+    [
+     "jamal",
+     "أُحِبُّ كُرَةَ القَدَمِ (uHibbu kurat al-qadam) I like football."
+    ],
+    [
+     "jamal",
+     "لا أُحِبُّ … (laa uHibbu…) I don't like…"
+    ],
+    [
+     "buddy",
+     "uHibbu ar-rasm: I like drawing!"
+    ]
+   ],
+   "scene": "🐪⚽🎨",
+   "activity": {
+    "type": "match",
+    "say": "Match each hobby.",
+    "pairs": [
+     [
+      "كرة القدم (kurat al-qadam)",
+      "⚽ football"
+     ],
+     [
+      "الرسم (ar-rasm)",
+      "🎨 drawing"
+     ],
+     [
+      "السباحة (as-sibaaHa)",
+      "🏊 swimming"
+     ],
+     [
+      "القراءة (al-qiraa'a)",
+      "📚 reading"
+     ]
+    ],
+    "explain": "kurat al-qadam, ar-rasm, as-sibaaHa, al-qiraa'a."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "How do you say \"I don't like\"?",
+     "choices": [
+      {
+       "t": "لا أحب (laa uHibbu)",
+       "ok": true,
+       "why": "laa = no/not."
+      },
+      {
+       "t": "أحب (uHibbu)",
+       "why": "That means I like."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"uHibbu as-sibaaHa\" means…",
+     "choices": [
+      {
+       "t": "I like swimming.",
+       "ok": true,
+       "why": "sibaaHa = swimming."
+      },
+      {
+       "t": "I like reading.",
+       "why": "Reading is al-qiraa'a."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which question asks what you like?",
+     "choices": [
+      {
+       "t": "ماذا تحب؟",
+       "ok": true,
+       "why": "maadhaa tuHibb?"
+      },
+      {
+       "t": "كم عمرك؟",
+       "why": "That asks your age."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Likes survey",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Ask 3 people \"maadhaa tuHibb?\"",
+     "Write or draw their answers.",
+     "Report back: \"Mama tuHibbu…\""
+    ]
+   },
+   "remember": "uHibbu… (I like…). laa uHibbu… (I don't like…)."
+  },
+  {
+   "id": "arabic-2-25",
+   "unit": "u5",
+   "skill": "speaking",
+   "title": "Telling a short story aloud",
+   "goal": "I can tell 3 sentences about my day in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic Grades 2–3 – speaking: ask and answer about self, home, likes; polite requests",
+    "uk": "KS2 Languages – engage in conversations; ask and answer questions",
+    "us": "ACTFL Novice Mid – interpersonal communication",
+    "cbse": "Arabic (optional) – conversation",
+    "ib": "PYP language acquisition, Phase 2 – speaking"
+   },
+   "story": [
+    [
+     "jamal",
+     "Let's tell about our day: فِي الصَّبَاحِ ذَهَبْتُ إِلَى المَدْرَسَةِ. In the morning I went to school."
+    ],
+    [
+     "jamal",
+     "ثُمَّ لَعِبْتُ مَعَ أَصْدِقَائِي. Then I played with my friends."
+    ],
+    [
+     "jamal",
+     "فِي المَسَاءِ قَرَأْتُ كِتَابًا. In the evening I read a book."
+    ],
+    [
+     "buddy",
+     "First, then, in the evening!"
+    ]
+   ],
+   "scene": "🐪🗣️🌅",
+   "activity": {
+    "type": "order",
+    "say": "Put the day in order.",
+    "items": [
+     "فِي الصَّبَاحِ ذَهَبْتُ إِلَى المَدْرَسَةِ (morning: school)",
+     "ثُمَّ لَعِبْتُ مَعَ أَصْدِقَائِي (then: played)",
+     "فِي المَسَاءِ قَرَأْتُ كِتَابًا (evening: read)"
+    ],
+    "explain": "Morning, then, evening."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"thumma\" means…",
+     "choices": [
+      {
+       "t": "then",
+       "ok": true,
+       "why": "ثم = then."
+      },
+      {
+       "t": "morning",
+       "why": "Morning is aS-SabaaH."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"fee al-masaa'\" means…",
+     "choices": [
+      {
+       "t": "in the evening",
+       "ok": true,
+       "why": "masaa' = evening."
+      },
+      {
+       "t": "at school",
+       "why": "School is al-madrasa."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"la'ibtu\" means…",
+     "choices": [
+      {
+       "t": "I played",
+       "ok": true,
+       "why": "لعبت = I played."
+      },
+      {
+       "t": "I read",
+       "why": "I read is qara'tu."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Bedtime recap",
+    "time": "5 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "At bedtime, tell 3 sentences about your day in Arabic.",
+     "Use fee aS-SabaaH, thumma, fee al-masaa'.",
+     "English words are OK when you get stuck!"
+    ]
+   },
+   "remember": "fee aS-SabaaH (morning), thumma (then), fee al-masaa' (evening)."
+  },
+  {
+   "id": "arabic-2-26",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Numbers 11 to 20",
+   "goal": "I can count from 11 to 20 in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics Grades 2–3 – number words 11–100, Arabic-Indic digits, money (dirhams)",
+    "uk": "KS2 Languages – numbers to 100",
+    "us": "ACTFL Novice Mid – numbers",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 2 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "11 is أَحَدَ عَشَرَ (aHada ashar), 12 is اثْنَا عَشَرَ (ithnaa ashar)."
+    ],
+    [
+     "jamal",
+     "Then thalaathata ashar (13), arba'ata ashar (14)… up to tis'ata ashar (19)."
+    ],
+    [
+     "jamal",
+     "And 20 is عِشْرُون (ishroon)!"
+    ],
+    [
+     "buddy",
+     "So teen numbers are \"number + ashar\"!"
+    ]
+   ],
+   "scene": "🐪🔢2️⃣0️⃣",
+   "activity": {
+    "type": "match",
+    "say": "Match each number word to its digits.",
+    "pairs": [
+     [
+      "أحد عشر (aHada ashar)",
+      "11 ١١"
+     ],
+     [
+      "اثنا عشر (ithnaa ashar)",
+      "12 ١٢"
+     ],
+     [
+      "خمسة عشر (khamsata ashar)",
+      "15 ١٥"
+     ],
+     [
+      "تسعة عشر (tis'ata ashar)",
+      "19 ١٩"
+     ],
+     [
+      "عشرون (ishroon)",
+      "20 ٢٠"
+     ]
+    ],
+    "explain": "Teens are number + ashar. 20 is ishroon."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "khamsata ashar = ?",
+     "answer": 15,
+     "explain": "5 + 10 = 15."
+    },
+    {
+     "type": "choice",
+     "q": "How do you say 20?",
+     "choices": [
+      {
+       "t": "عشرون (ishroon)",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "عشرة (ashara)",
+       "why": "ashara is 10."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "What number is ١٧?",
+     "answer": 17,
+     "explain": "١٧ = 17, sab'ata ashar."
+    }
+   ],
+   "home": {
+    "title": "Count to 20",
+    "time": "5 min",
+    "materials": [
+     "Small objects"
+    ],
+    "steps": [
+     "Count 20 beans or buttons in Arabic.",
+     "Make groups of ten: ashara + ashara = ishroon.",
+     "Count backwards from ishroon!"
+    ]
+   },
+   "remember": "Teens: number + ashar. 20 = ishroon."
+  },
+  {
+   "id": "arabic-2-27",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Counting in tens",
+   "goal": "I can count in tens to 100 in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics Grades 2–3 – number words 11–100, Arabic-Indic digits, money (dirhams)",
+    "uk": "KS2 Languages – numbers to 100",
+    "us": "ACTFL Novice Mid – numbers",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 2 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "Tens end in -oon: ثلاثون thalaathoon (30), أربعون arba'oon (40), خمسون khamsoon (50)."
+    ],
+    [
+     "jamal",
+     "And 100 is مِئَة (mi'a)!"
+    ],
+    [
+     "buddy",
+     "thalaatha (3) → thalaathoon (30). I see the pattern!"
+    ]
+   ],
+   "scene": "🐪💯🔟",
+   "activity": {
+    "type": "order",
+    "say": "Put the tens in order.",
+    "items": [
+     "عشرون (ishroon)",
+     "ثلاثون (thalaathoon)",
+     "أربعون (arba'oon)",
+     "خمسون (khamsoon)",
+     "ستون (sittoon)",
+     "سبعون (sab'oon)",
+     "ثمانون (thamaanoon)",
+     "تسعون (tis'oon)",
+     "مئة (mi'a)"
+    ],
+    "explain": "ishroon, thalaathoon, arba'oon, khamsoon, sittoon, sab'oon, thamaanoon, tis'oon, mi'a."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "khamsoon = ?",
+     "answer": 50,
+     "explain": "khamsa (5) → khamsoon (50)."
+    },
+    {
+     "type": "choice",
+     "q": "How do you say 100?",
+     "choices": [
+      {
+       "t": "مئة (mi'a)",
+       "ok": true,
+       "why": "100 = mi'a."
+      },
+      {
+       "t": "عشرون (ishroon)",
+       "why": "ishroon is 20."
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "q": "What is ٤٠ in our digits?",
+     "answer": 40,
+     "explain": "٤٠ = 40, arba'oon."
+    }
+   ],
+   "home": {
+    "title": "Tens walk",
+    "time": "10 min",
+    "materials": [
+     "Space to walk"
+    ],
+    "steps": [
+     "Take 10 steps and say ashara.",
+     "Another 10: ishroon. Keep going to mi'a!",
+     "How far did you walk?"
+    ]
+   },
+   "remember": "Tens end in -oon: ishroon, thalaathoon… 100 is mi'a."
+  },
+  {
+   "id": "arabic-2-28",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Big Arabic digits",
+   "goal": "I can read two-digit numbers in Arabic digits.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics Grades 2–3 – number words 11–100, Arabic-Indic digits, money (dirhams)",
+    "uk": "KS2 Languages – numbers to 100",
+    "us": "ACTFL Novice Mid – numbers",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 2 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "Arabic digits are written left to right inside a number, just like ours!"
+    ],
+    [
+     "jamal",
+     "٢٥ is 25. ٤٧ is 47. ٩٩ is 99."
+    ],
+    [
+     "buddy",
+     "Even though words go right to left, numbers go left to right. Funny!"
+    ]
+   ],
+   "scene": "🐪🔢🚗",
+   "activity": {
+    "type": "match",
+    "say": "Match each Arabic number to our digits.",
+    "pairs": [
+     [
+      "٢٥",
+      "25"
+     ],
+     [
+      "٤٧",
+      "47"
+     ],
+     [
+      "٦٣",
+      "63"
+     ],
+     [
+      "٨٠",
+      "80"
+     ],
+     [
+      "٩٩",
+      "99"
+     ]
+    ],
+    "explain": "Read the digits left to right."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "What is ٣٦?",
+     "answer": 36,
+     "explain": "٣ = 3, ٦ = 6: 36."
+    },
+    {
+     "type": "number",
+     "q": "What is ٥٢?",
+     "answer": 52,
+     "explain": "٥ = 5, ٢ = 2: 52.",
+     "traps": {
+      "25": "Numbers go left to right: ٥ then ٢ = 52."
+     }
+    },
+    {
+     "type": "number",
+     "q": "What is ٧٤?",
+     "answer": 74,
+     "explain": "٧ = 7, ٤ = 4: 74."
+    }
+   ],
+   "home": {
+    "title": "Number plate game",
+    "time": "10 min",
+    "materials": [
+     "A car trip or a walk, with a grown-up"
+    ],
+    "steps": [
+     "Read Arabic digits on car plates and signs.",
+     "Say them in English and in Arabic.",
+     "Find the biggest number!"
+    ]
+   },
+   "remember": "Arabic digits in a number go left to right: ٢٥ = 25."
+  },
+  {
+   "id": "arabic-2-29",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "Dirhams and fils",
+   "goal": "I can count UAE money and say prices in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics Grades 2–3 – number words 11–100, Arabic-Indic digits, money (dirhams)",
+    "uk": "KS2 Languages – numbers to 100",
+    "us": "ACTFL Novice Mid – numbers",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 2 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "UAE money is the dirham (درهم). 100 fils (فلس) make one dirham."
+    ],
+    [
+     "jamal",
+     "Coins: 1 dirham, 50 fils, 25 fils. Notes: 5, 10, 20, 50, 100 and more."
+    ],
+    [
+     "buddy",
+     "عشرون درهما: twenty dirhams!"
+    ]
+   ],
+   "scene": "🐪💵🪙",
+   "activity": {
+    "type": "sort",
+    "say": "Coin or note?",
+    "bins": [
+     {
+      "name": "Coin 🪙",
+      "em": "🪙"
+     },
+     {
+      "name": "Note 💵",
+      "em": "💵"
+     }
+    ],
+    "items": [
+     {
+      "t": "1 dirham",
+      "bin": 0,
+      "why": "A 1-dirham coin."
+     },
+     {
+      "t": "50 fils",
+      "bin": 0,
+      "why": "A 50-fils coin."
+     },
+     {
+      "t": "25 fils",
+      "bin": 0,
+      "why": "A 25-fils coin."
+     },
+     {
+      "t": "5 dirhams",
+      "bin": 1,
+      "why": "A 5-dirham note."
+     },
+     {
+      "t": "10 dirhams",
+      "bin": 1,
+      "why": "A 10-dirham note."
+     },
+     {
+      "t": "100 dirhams",
+      "bin": 1,
+      "why": "A 100-dirham note."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many fils make 1 dirham?",
+     "answer": 100,
+     "explain": "100 fils = 1 dirham."
+    },
+    {
+     "type": "number",
+     "q": "You pay with a 10-dirham note for a 6-dirham juice. Change?",
+     "answer": 4,
+     "explain": "10 − 6 = 4 dirhams, arba'at daraahim."
+    },
+    {
+     "type": "number",
+     "q": "2 × 50 fils = how many dirhams?",
+     "answer": 1,
+     "explain": "50 + 50 = 100 fils = 1 dirham."
+    }
+   ],
+   "home": {
+    "title": "Money count",
+    "time": "15 min",
+    "materials": [
+     "Some coins and notes, with a grown-up"
+    ],
+    "steps": [
+     "Sort real coins and notes.",
+     "Read the Arabic digits on them.",
+     "Make 10 dirhams in two different ways."
+    ]
+   },
+   "remember": "100 fils = 1 dirham. I can say prices in Arabic."
+  },
+  {
+   "id": "arabic-2-30",
+   "unit": "u6",
+   "skill": "numbers",
+   "title": "What time is it?",
+   "goal": "I can say o'clock times in Arabic.",
+   "tags": {
+    "uae": "MoE Arabic and Mathematics Grades 2–3 – number words 11–100, Arabic-Indic digits, money (dirhams)",
+    "uk": "KS2 Languages – numbers to 100",
+    "us": "ACTFL Novice Mid – numbers",
+    "cbse": "Arabic (optional) – numbers",
+    "ib": "PYP language acquisition, Phase 2 – numbers"
+   },
+   "story": [
+    [
+     "jamal",
+     "كَمِ السَّاعَةُ؟ (kam as-saa'a?) What time is it?"
+    ],
+    [
+     "jamal",
+     "السَّاعَةُ الثَّالِثَةُ (as-saa'a ath-thaalitha) It is 3 o'clock."
+    ],
+    [
+     "jamal",
+     "Times use \"ordinal\" words: الواحدة 1, الثانية 2, الثالثة 3, الرابعة 4, الخامسة 5."
+    ],
+    [
+     "buddy",
+     "I wake up at as-saa'a as-saadisa: six o'clock!"
+    ]
+   ],
+   "scene": "🐪🕒⏰",
+   "activity": {
+    "type": "match",
+    "say": "Match each time.",
+    "pairs": [
+     [
+      "الساعة الواحدة",
+      "🕐 1:00"
+     ],
+     [
+      "الساعة الثانية",
+      "🕑 2:00"
+     ],
+     [
+      "الساعة الثالثة",
+      "🕒 3:00"
+     ],
+     [
+      "الساعة الرابعة",
+      "🕓 4:00"
+     ],
+     [
+      "الساعة الخامسة",
+      "🕔 5:00"
+     ]
+    ],
+    "explain": "waaHida, thaaniya, thaalitha, raabi'a, khaamisa."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"kam as-saa'a?\" asks…",
+     "choices": [
+      {
+       "t": "What time is it?",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "How many hours?",
+       "why": "It is how we ask the time."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "🕒 is…",
+     "choices": [
+      {
+       "t": "الساعة الثالثة",
+       "ok": true,
+       "why": "3 o'clock."
+      },
+      {
+       "t": "الساعة الثانية",
+       "why": "That is 2 o'clock."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"as-saa'a al-khaamisa\" is…",
+     "choices": [
+      {
+       "t": "5 o'clock",
+       "ok": true,
+       "why": "khaamisa = fifth."
+      },
+      {
+       "t": "4 o'clock",
+       "why": "4 is ar-raabi'a."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Time teller",
+    "time": "1 day",
+    "materials": [
+     "A clock"
+    ],
+    "steps": [
+     "Say the time in Arabic at breakfast, lunch and bedtime.",
+     "Ask your family \"kam as-saa'a?\"",
+     "Draw a clock showing your bedtime."
+    ]
+   },
+   "remember": "kam as-saa'a? as-saa'a ath-thaalitha = It is 3 o'clock."
+  }
+ ]
+}

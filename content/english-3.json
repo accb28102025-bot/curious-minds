@@ -1,0 +1,4185 @@
+{
+ "module": "english",
+ "band": 3,
+ "units": [
+  {
+   "id": "u1",
+   "title": "Word roots and families",
+   "skill": "spelling"
+  },
+  {
+   "id": "u2",
+   "title": "Deeper reading",
+   "skill": "comprehension"
+  },
+  {
+   "id": "u3",
+   "title": "Figurative language",
+   "skill": "vocab"
+  },
+  {
+   "id": "u4",
+   "title": "Grammar for writers",
+   "skill": "grammar"
+  },
+  {
+   "id": "u5",
+   "title": "Writing for a purpose",
+   "skill": "writing"
+  },
+  {
+   "id": "u6",
+   "title": "Speaking, research and media",
+   "skill": "speaking"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "english-3-01",
+   "unit": "u1",
+   "skill": "spelling",
+   "title": "Word families",
+   "goal": "I can use a root word to understand a family of words.",
+   "tags": {
+    "uae": "MoE G3–G5 English – morphology: prefixes, suffixes, roots",
+    "uk": "Y5–Y6 English spelling – prefixes, suffixes (-tion, -ous, -able/-ible), word families",
+    "us": "CCSS RF.4.3a, L.4.4b – Greek and Latin affixes and roots",
+    "cbse": "Classes 4–5 English – word building",
+    "ib": "PYP Phase 3 – reading: morphology"
+   },
+   "story": [
+    [
+     "inky",
+     "Sign, signal, signature: one root, a whole family!"
+    ],
+    [
+     "buddy",
+     "Like a family tree for words?"
+    ],
+    [
+     "inky",
+     "Exactly. Know the root and you can work out its relatives."
+    ]
+   ],
+   "scene": "🐙🌳🔤",
+   "activity": {
+    "type": "sort",
+    "say": "Which word family does each word belong to?",
+    "bins": [
+     {
+      "name": "act",
+      "em": "🎭"
+     },
+     {
+      "name": "help",
+      "em": "🤝"
+     },
+     {
+      "name": "child",
+      "em": "👶"
+     }
+    ],
+    "items": [
+     {
+      "t": "action",
+      "bin": 0,
+      "why": "act + ion."
+     },
+     {
+      "t": "actor",
+      "bin": 0,
+      "why": "Someone who acts."
+     },
+     {
+      "t": "react",
+      "bin": 0,
+      "why": "re + act."
+     },
+     {
+      "t": "helpful",
+      "bin": 1,
+      "why": "help + ful."
+     },
+     {
+      "t": "unhelpful",
+      "bin": 1,
+      "why": "un + help + ful."
+     },
+     {
+      "t": "helper",
+      "bin": 1,
+      "why": "help + er."
+     },
+     {
+      "t": "childhood",
+      "bin": 2,
+      "why": "child + hood."
+     },
+     {
+      "t": "children",
+      "bin": 2,
+      "why": "More than one child."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which word is NOT in the \"light\" family?",
+     "choices": [
+      {
+       "t": "lift",
+       "ok": true,
+       "why": "lift is a different root."
+      },
+      {
+       "t": "lightning",
+       "why": "light + ning."
+      },
+      {
+       "t": "delight",
+       "why": "de + light."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What is the root of \"unbelievable\"?",
+     "choices": [
+      {
+       "t": "believe",
+       "ok": true,
+       "why": "un + believe + able."
+      },
+      {
+       "t": "able",
+       "why": "able is the suffix."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Sign\", \"signal\", \"signature\" all link to…",
+     "choices": [
+      {
+       "t": "a mark that shows something",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a kind of food",
+       "why": "No link to food."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Knowing roots helps you…",
+     "choices": [
+      {
+       "t": "work out meanings of new words",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "skip reading",
+       "why": "It helps reading!"
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Word family tree",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Draw a tree. Write a root on the trunk: play, form or port.",
+     "Add branches with family words: player, replay, playful…",
+     "Use a dictionary to find more."
+    ]
+   },
+   "remember": "A root word grows a family of words."
+  },
+  {
+   "id": "english-3-02",
+   "unit": "u1",
+   "skill": "spelling",
+   "title": "Prefixes: mis-, dis-, pre-, sub-",
+   "goal": "I can use prefixes to change meaning.",
+   "tags": {
+    "uae": "MoE G3–G5 English – morphology: prefixes, suffixes, roots",
+    "uk": "Y5–Y6 English spelling – prefixes, suffixes (-tion, -ous, -able/-ible), word families",
+    "us": "CCSS RF.4.3a, L.4.4b – Greek and Latin affixes and roots",
+    "cbse": "Classes 4–5 English – word building",
+    "ib": "PYP Phase 3 – reading: morphology"
+   },
+   "story": [
+    [
+     "inky",
+     "A submarine goes under the sea. Sub- means under!"
+    ],
+    [
+     "buddy",
+     "What about pre-?"
+    ],
+    [
+     "inky",
+     "Pre- means before. Mis- means wrongly, dis- means not or the opposite."
+    ]
+   ],
+   "scene": "🐙🔡⬇️",
+   "activity": {
+    "type": "match",
+    "say": "Match each prefix to its meaning.",
+    "pairs": [
+     [
+      "sub-",
+      "under"
+     ],
+     [
+      "pre-",
+      "before"
+     ],
+     [
+      "mis-",
+      "wrongly"
+     ],
+     [
+      "dis-",
+      "not / opposite"
+     ],
+     [
+      "inter-",
+      "between"
+     ]
+    ],
+    "explain": "Prefixes are small but powerful."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"Preview\" means…",
+     "choices": [
+      {
+       "t": "look at before",
+       "ok": true,
+       "why": "pre = before."
+      },
+      {
+       "t": "look at again",
+       "why": "That is review."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Misbehave\" means…",
+     "choices": [
+      {
+       "t": "behave badly",
+       "ok": true,
+       "why": "mis = wrongly."
+      },
+      {
+       "t": "behave well",
+       "why": "mis means wrongly."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A \"subway\" goes…",
+     "choices": [
+      {
+       "t": "under the ground",
+       "ok": true,
+       "why": "sub = under."
+      },
+      {
+       "t": "over the clouds",
+       "why": "sub means under."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which word means \"not appear\"?",
+     "choices": [
+      {
+       "t": "disappear",
+       "ok": true,
+       "why": "dis = not/opposite."
+      },
+      {
+       "t": "preappear",
+       "why": "Not a word."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Prefix machine",
+    "time": "15 min",
+    "materials": [
+     "Cards"
+    ],
+    "steps": [
+     "Write prefixes on cards: sub, pre, mis, dis, inter.",
+     "Write roots: marine, view, spell, agree, national.",
+     "Combine them and explain each new word."
+    ]
+   },
+   "remember": "Prefixes change meaning: sub = under, pre = before, mis = wrongly."
+  },
+  {
+   "id": "english-3-03",
+   "unit": "u1",
+   "skill": "spelling",
+   "title": "-tion, -sion and -ous",
+   "goal": "I can spell words ending in -tion, -sion and -ous.",
+   "tags": {
+    "uae": "MoE G3–G5 English – morphology: prefixes, suffixes, roots",
+    "uk": "Y5–Y6 English spelling – prefixes, suffixes (-tion, -ous, -able/-ible), word families",
+    "us": "CCSS RF.4.3a, L.4.4b – Greek and Latin affixes and roots",
+    "cbse": "Classes 4–5 English – word building",
+    "ib": "PYP Phase 3 – reading: morphology"
+   },
+   "story": [
+    [
+     "inky",
+     "Action, television, famous: tricky endings!"
+    ],
+    [
+     "buddy",
+     "They don't sound like they look!"
+    ],
+    [
+     "inky",
+     "-tion says \"shun\". -ous says \"us\". Let's practise."
+    ]
+   ],
+   "scene": "🐙📺🔚",
+   "activity": {
+    "type": "sort",
+    "say": "Which ending completes the word?",
+    "bins": [
+     {
+      "name": "-tion",
+      "em": "🔚"
+     },
+     {
+      "name": "-sion",
+      "em": "📺"
+     },
+     {
+      "name": "-ous",
+      "em": "⭐"
+     }
+    ],
+    "items": [
+     {
+      "t": "ac___",
+      "bin": 0,
+      "why": "action."
+     },
+     {
+      "t": "sta___",
+      "bin": 0,
+      "why": "station."
+     },
+     {
+      "t": "televi___",
+      "bin": 1,
+      "why": "television."
+     },
+     {
+      "t": "deci___",
+      "bin": 1,
+      "why": "decision."
+     },
+     {
+      "t": "fam___",
+      "bin": 2,
+      "why": "famous."
+     },
+     {
+      "t": "danger___",
+      "bin": 2,
+      "why": "dangerous."
+     },
+     {
+      "t": "educa___",
+      "bin": 0,
+      "why": "education."
+     },
+     {
+      "t": "nerv___",
+      "bin": 2,
+      "why": "nervous."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is spelt right?",
+     "choices": [
+      {
+       "t": "information",
+       "ok": true,
+       "why": "-tion ending."
+      },
+      {
+       "t": "informashun",
+       "why": "Use -tion."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is spelt right?",
+     "choices": [
+      {
+       "t": "enormous",
+       "ok": true,
+       "why": "-ous ending."
+      },
+      {
+       "t": "enormus",
+       "why": "The ending is -ous."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is spelt right?",
+     "choices": [
+      {
+       "t": "invasion",
+       "ok": true,
+       "why": "-sion often follows s sounds."
+      },
+      {
+       "t": "invation",
+       "why": "It is invasion."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"-ous\" words are usually…",
+     "choices": [
+      {
+       "t": "adjectives (describing)",
+       "ok": true,
+       "why": "famous, dangerous, curious."
+      },
+      {
+       "t": "verbs",
+       "why": "They describe."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Ending hunt",
+    "time": "15 min",
+    "materials": [
+     "A newspaper or magazine"
+    ],
+    "steps": [
+     "Hunt for -tion, -sion and -ous words.",
+     "Highlight them.",
+     "Sort them into three lists."
+    ]
+   },
+   "remember": "-tion and -sion say \"shun\". -ous says \"us\"."
+  },
+  {
+   "id": "english-3-04",
+   "unit": "u1",
+   "skill": "spelling",
+   "title": "-able or -ible?",
+   "goal": "I can choose between -able and -ible.",
+   "tags": {
+    "uae": "MoE G3–G5 English – morphology: prefixes, suffixes, roots",
+    "uk": "Y5–Y6 English spelling – prefixes, suffixes (-tion, -ous, -able/-ible), word families",
+    "us": "CCSS RF.4.3a, L.4.4b – Greek and Latin affixes and roots",
+    "cbse": "Classes 4–5 English – word building",
+    "ib": "PYP Phase 3 – reading: morphology"
+   },
+   "story": [
+    [
+     "inky",
+     "Readable, possible, comfortable, visible…"
+    ],
+    [
+     "buddy",
+     "How do I know which?"
+    ],
+    [
+     "inky",
+     "Tip: if you can hear a whole word before it, it's often -able: read-able, enjoy-able."
+    ]
+   ],
+   "scene": "🐙🤔📝",
+   "activity": {
+    "type": "sort",
+    "say": "-able or -ible?",
+    "bins": [
+     {
+      "name": "-able",
+      "em": "🅰️"
+     },
+     {
+      "name": "-ible",
+      "em": "🅸"
+     }
+    ],
+    "items": [
+     {
+      "t": "enjoy___",
+      "bin": 0,
+      "why": "enjoy is a whole word: enjoyable."
+     },
+     {
+      "t": "read___",
+      "bin": 0,
+      "why": "readable."
+     },
+     {
+      "t": "wash___",
+      "bin": 0,
+      "why": "washable."
+     },
+     {
+      "t": "poss___",
+      "bin": 1,
+      "why": "poss is not a word: possible."
+     },
+     {
+      "t": "vis___",
+      "bin": 1,
+      "why": "visible."
+     },
+     {
+      "t": "terr___",
+      "bin": 1,
+      "why": "terrible."
+     },
+     {
+      "t": "comfort___",
+      "bin": 0,
+      "why": "comfortable."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is correct?",
+     "choices": [
+      {
+       "t": "reliable",
+       "ok": true,
+       "why": "rely → reliable."
+      },
+      {
+       "t": "relible",
+       "why": "Keep the a: reliable."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct?",
+     "choices": [
+      {
+       "t": "horrible",
+       "ok": true,
+       "why": "horr is not a word: -ible."
+      },
+      {
+       "t": "horrable",
+       "why": "Use -ible."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct?",
+     "choices": [
+      {
+       "t": "breakable",
+       "ok": true,
+       "why": "break is a whole word."
+      },
+      {
+       "t": "breakible",
+       "why": "Use -able."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does -able mean?",
+     "choices": [
+      {
+       "t": "can be done",
+       "ok": true,
+       "why": "washable = can be washed."
+      },
+      {
+       "t": "cannot be done",
+       "why": "That is un-…-able."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Can it be done?",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Look around: is the table washable? Is the cup breakable?",
+     "Make 5 -able words about things at home.",
+     "Find one -ible word in a book."
+    ]
+   },
+   "remember": "A whole word before the ending? Usually -able. Otherwise often -ible."
+  },
+  {
+   "id": "english-3-05",
+   "unit": "u1",
+   "skill": "spelling",
+   "title": "Tricky homophones",
+   "goal": "I can tell apart tricky homophones like affect/effect and whose/who's.",
+   "tags": {
+    "uae": "MoE G3–G5 English – morphology: prefixes, suffixes, roots",
+    "uk": "Y5–Y6 English spelling – prefixes, suffixes (-tion, -ous, -able/-ible), word families",
+    "us": "CCSS RF.4.3a, L.4.4b – Greek and Latin affixes and roots",
+    "cbse": "Classes 4–5 English – word building",
+    "ib": "PYP Phase 3 – reading: morphology"
+   },
+   "story": [
+    [
+     "inky",
+     "Even grown-ups mix these up!"
+    ],
+    [
+     "buddy",
+     "Who's ready for a challenge?"
+    ],
+    [
+     "inky",
+     "Ha! Who's = who is. Whose = belonging to whom."
+    ]
+   ],
+   "scene": "🐙🔀🔤",
+   "activity": {
+    "type": "match",
+    "say": "Match each word to its meaning.",
+    "pairs": [
+     [
+      "whose",
+      "belonging to whom"
+     ],
+     [
+      "who's",
+      "who is"
+     ],
+     [
+      "affect",
+      "to change something (verb)"
+     ],
+     [
+      "effect",
+      "a result (noun)"
+     ],
+     [
+      "practice",
+      "the noun: piano practice"
+     ],
+     [
+      "practise",
+      "the verb (UK): to practise piano"
+     ]
+    ],
+    "explain": "Meaning decides spelling."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"___ bag is this?\"",
+     "choices": [
+      {
+       "t": "Whose",
+       "ok": true,
+       "why": "belonging to whom."
+      },
+      {
+       "t": "Who's",
+       "why": "who is bag? No."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The rain had a big ___ on the match.\"",
+     "choices": [
+      {
+       "t": "effect",
+       "ok": true,
+       "why": "a result: noun."
+      },
+      {
+       "t": "affect",
+       "why": "affect is a verb."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The weather can ___ our mood.\"",
+     "choices": [
+      {
+       "t": "affect",
+       "ok": true,
+       "why": "to change: verb."
+      },
+      {
+       "t": "effect",
+       "why": "effect is a noun."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"I walked ___ the park.\" (past)",
+     "choices": [
+      {
+       "t": "passed",
+       "ok": true,
+       "why": "passed = went by."
+      },
+      {
+       "t": "past",
+       "why": "past is a noun/preposition: walked past the park also works, but \"passed\" is the verb."
+      },
+      {
+       "t": "parst",
+       "why": "Not a word."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Homophone posters",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Pick 2 tricky pairs.",
+     "Make a poster with a picture and sentence for each.",
+     "Stick it near your desk."
+    ]
+   },
+   "remember": "Check the meaning: whose/who's, affect/effect."
+  },
+  {
+   "id": "english-3-06",
+   "unit": "u2",
+   "skill": "comprehension",
+   "title": "Finding the theme",
+   "goal": "I can find the theme (the big message) of a story.",
+   "tags": {
+    "uae": "MoE G3–G5 English comprehension – theme, point of view, comparing texts",
+    "uk": "Y5–Y6 English reading – themes, viewpoint, fact and opinion, comparing texts",
+    "us": "CCSS RL.4.2, RL.4.6, RI.4.9, RL.5.2 – theme, point of view, integrating texts",
+    "cbse": "Classes 4–5 English – reading for meaning",
+    "ib": "PYP Phase 3 – reading: critical reading"
+   },
+   "story": [
+    [
+     "inky",
+     "A plot is what happens. A theme is what it's REALLY about."
+    ],
+    [
+     "buddy",
+     "Like friendship or never giving up?"
+    ],
+    [
+     "inky",
+     "Yes! Themes are big ideas that many stories share."
+    ]
+   ],
+   "scene": "🐙💎📖",
+   "activity": {
+    "type": "match",
+    "say": "Match each story to its theme.",
+    "pairs": [
+     [
+      "A boy keeps training after losing and wins next year",
+      "perseverance"
+     ],
+     [
+      "Two rivals help each other in a storm",
+      "friendship and kindness"
+     ],
+     [
+      "A greedy king loses everything he loves",
+      "greed causes harm"
+     ],
+     [
+      "A girl tells the truth even though she may get in trouble",
+      "honesty"
+     ]
+    ],
+    "explain": "Themes are the big lessons stories teach."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "What is a theme?",
+     "choices": [
+      {
+       "t": "The big message or idea",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Where the story happens",
+       "why": "That is the setting."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The Ant and the Grasshopper\" theme?",
+     "choices": [
+      {
+       "t": "plan ahead and work hard",
+       "ok": true,
+       "why": "The ant prepared for winter."
+      },
+      {
+       "t": "grasshoppers are green",
+       "why": "That is a detail."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Themes are usually…",
+     "choices": [
+      {
+       "t": "not stated directly",
+       "ok": true,
+       "why": "You infer them."
+      },
+      {
+       "t": "the first sentence",
+       "why": "You work them out."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a theme?",
+     "choices": [
+      {
+       "t": "courage",
+       "ok": true,
+       "why": "A big idea."
+      },
+      {
+       "t": "a red car",
+       "why": "That is a thing."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Theme talk",
+    "time": "15 min",
+    "materials": [
+     "A favourite film or book"
+    ],
+    "steps": [
+     "Name the theme of a favourite film.",
+     "What events show it?",
+     "Do you agree with the message?"
+    ]
+   },
+   "remember": "The theme is the big message underneath the story."
+  },
+  {
+   "id": "english-3-07",
+   "unit": "u2",
+   "skill": "comprehension",
+   "title": "Point of view",
+   "goal": "I can tell who is telling a story and how that changes it.",
+   "tags": {
+    "uae": "MoE G3–G5 English comprehension – theme, point of view, comparing texts",
+    "uk": "Y5–Y6 English reading – themes, viewpoint, fact and opinion, comparing texts",
+    "us": "CCSS RL.4.2, RL.4.6, RI.4.9, RL.5.2 – theme, point of view, integrating texts",
+    "cbse": "Classes 4–5 English – reading for meaning",
+    "ib": "PYP Phase 3 – reading: critical reading"
+   },
+   "story": [
+    [
+     "inky",
+     "\"I opened the door…\" Who is talking?"
+    ],
+    [
+     "buddy",
+     "The character! That's first person."
+    ],
+    [
+     "inky",
+     "Yes. \"She opened the door…\" is third person: a narrator outside."
+    ]
+   ],
+   "scene": "🐙👁️📖",
+   "activity": {
+    "type": "sort",
+    "say": "First person or third person?",
+    "bins": [
+     {
+      "name": "First person (I, we)",
+      "em": "🙋"
+     },
+     {
+      "name": "Third person (he, she, they)",
+      "em": "📢"
+     }
+    ],
+    "items": [
+     {
+      "t": "I ran as fast as I could.",
+      "bin": 0,
+      "why": "Uses I."
+     },
+     {
+      "t": "We hid behind the dune.",
+      "bin": 0,
+      "why": "Uses we."
+     },
+     {
+      "t": "My heart was pounding.",
+      "bin": 0,
+      "why": "Uses my."
+     },
+     {
+      "t": "She grabbed the map.",
+      "bin": 1,
+      "why": "Uses she."
+     },
+     {
+      "t": "They sailed the dhow at dawn.",
+      "bin": 1,
+      "why": "Uses they."
+     },
+     {
+      "t": "He laughed loudly.",
+      "bin": 1,
+      "why": "Uses he."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In first person, we learn…",
+     "choices": [
+      {
+       "t": "the narrator's own thoughts",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "everyone's secret thoughts",
+       "why": "First person only knows its own."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The wolf's side of the Three Little Pigs\" changes…",
+     "choices": [
+      {
+       "t": "the point of view",
+       "ok": true,
+       "why": "Same events, a new view!"
+      },
+      {
+       "t": "nothing",
+       "why": "A new view changes how we feel."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which words show third person?",
+     "choices": [
+      {
+       "t": "he, she, they",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "I, me, my",
+       "why": "Those are first person."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why change the point of view?",
+     "choices": [
+      {
+       "t": "To show how another character sees it",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To make it shorter",
+       "why": "It changes understanding."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Other side of the story",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Pick a fairy tale.",
+     "Retell one part from the \"baddie's\" point of view, using I.",
+     "Does your view of the baddie change?"
+    ]
+   },
+   "remember": "Who tells the story changes how we see it."
+  },
+  {
+   "id": "english-3-08",
+   "unit": "u2",
+   "skill": "comprehension",
+   "title": "Fact or opinion?",
+   "goal": "I can tell facts from opinions.",
+   "tags": {
+    "uae": "MoE G3–G5 English comprehension – theme, point of view, comparing texts",
+    "uk": "Y5–Y6 English reading – themes, viewpoint, fact and opinion, comparing texts",
+    "us": "CCSS RL.4.2, RL.4.6, RI.4.9, RL.5.2 – theme, point of view, integrating texts",
+    "cbse": "Classes 4–5 English – reading for meaning",
+    "ib": "PYP Phase 3 – reading: critical reading"
+   },
+   "story": [
+    [
+     "inky",
+     "A fact can be proved. An opinion is what someone thinks."
+    ],
+    [
+     "buddy",
+     "Burj Khalifa is the tallest building — fact!"
+    ],
+    [
+     "inky",
+     "Yes. \"It is the most beautiful\" — opinion!"
+    ]
+   ],
+   "scene": "🐙✅💭",
+   "activity": {
+    "type": "sort",
+    "say": "Fact or opinion?",
+    "bins": [
+     {
+      "name": "Fact",
+      "em": "✅"
+     },
+     {
+      "name": "Opinion",
+      "em": "💭"
+     }
+    ],
+    "items": [
+     {
+      "t": "The UAE has seven emirates.",
+      "bin": 0,
+      "why": "You can check this."
+     },
+     {
+      "t": "Water freezes at 0°C.",
+      "bin": 0,
+      "why": "Can be proved."
+     },
+     {
+      "t": "Falcons can dive very fast.",
+      "bin": 0,
+      "why": "Scientists measured it."
+     },
+     {
+      "t": "Falcons are the coolest birds.",
+      "bin": 1,
+      "why": "Some may disagree."
+     },
+     {
+      "t": "Maths is the best subject.",
+      "bin": 1,
+      "why": "That is what someone thinks."
+     },
+     {
+      "t": "Summer is too hot to enjoy.",
+      "bin": 1,
+      "why": "Some people enjoy summer."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a fact?",
+     "choices": [
+      {
+       "t": "Dubai is in the UAE.",
+       "ok": true,
+       "why": "It can be checked."
+      },
+      {
+       "t": "Dubai is the best city.",
+       "why": "That is an opinion."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Opinion words include…",
+     "choices": [
+      {
+       "t": "best, worst, I think",
+       "ok": true,
+       "why": "They show feelings."
+      },
+      {
+       "t": "7, metres, born in",
+       "why": "Those often go with facts."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An advert says \"the yummiest cereal ever!\" This is…",
+     "choices": [
+      {
+       "t": "an opinion",
+       "ok": true,
+       "why": "Adverts use opinions to sell."
+      },
+      {
+       "t": "a fact",
+       "why": "Yummiest cannot be proved."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "How can you check a fact?",
+     "choices": [
+      {
+       "t": "Look in a trusted source",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Ask what someone likes",
+       "why": "That gives an opinion."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Advert check",
+    "time": "15 min",
+    "materials": [
+     "Adverts in a magazine or online, with a grown-up"
+    ],
+    "steps": [
+     "Find 3 adverts.",
+     "Write one fact and one opinion from each.",
+     "Which advert used more opinions?"
+    ]
+   },
+   "remember": "Facts can be proved. Opinions are what people think."
+  },
+  {
+   "id": "english-3-09",
+   "unit": "u2",
+   "skill": "comprehension",
+   "title": "Comparing two texts",
+   "goal": "I can compare two texts on the same topic.",
+   "tags": {
+    "uae": "MoE G3–G5 English comprehension – theme, point of view, comparing texts",
+    "uk": "Y5–Y6 English reading – themes, viewpoint, fact and opinion, comparing texts",
+    "us": "CCSS RL.4.2, RL.4.6, RI.4.9, RL.5.2 – theme, point of view, integrating texts",
+    "cbse": "Classes 4–5 English – reading for meaning",
+    "ib": "PYP Phase 3 – reading: critical reading"
+   },
+   "story": [
+    [
+     "inky",
+     "Two books about camels can tell different things."
+    ],
+    [
+     "buddy",
+     "One might be a poem, one a fact book!"
+    ],
+    [
+     "inky",
+     "Yes. Comparing shows us more than either alone."
+    ]
+   ],
+   "scene": "🐙📘📗",
+   "activity": {
+    "type": "sort",
+    "say": "Text A is a fact page about falcons. Text B is a poem about a falcon. Which text would include each?",
+    "bins": [
+     {
+      "name": "A: fact page",
+      "em": "📘"
+     },
+     {
+      "name": "B: poem",
+      "em": "📗"
+     }
+    ],
+    "items": [
+     {
+      "t": "Falcons can dive at over 300 km per hour.",
+      "bin": 0,
+      "why": "A measured fact."
+     },
+     {
+      "t": "Headings and a diagram",
+      "bin": 0,
+      "why": "Fact pages use text features."
+     },
+     {
+      "t": "A glossary of bird words",
+      "bin": 0,
+      "why": "Fact pages explain terms."
+     },
+     {
+      "t": "A falcon, a feathered arrow of the sky",
+      "bin": 1,
+      "why": "Poetic, figurative language."
+     },
+     {
+      "t": "Rhythm and line breaks",
+      "bin": 1,
+      "why": "Poems are written in lines."
+     },
+     {
+      "t": "Feelings of wonder",
+      "bin": 1,
+      "why": "Poems share feelings."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Both texts are about falcons. That is the…",
+     "choices": [
+      {
+       "t": "same topic",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "same author",
+       "why": "Not necessarily."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why compare texts?",
+     "choices": [
+      {
+       "t": "To learn more and spot different views",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To find spelling mistakes",
+       "why": "Compare ideas."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A poem and a fact page have different…",
+     "choices": [
+      {
+       "t": "purposes",
+       "ok": true,
+       "why": "One shares feelings, one informs."
+      },
+      {
+       "t": "alphabets",
+       "why": "Same alphabet!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A Venn diagram shows…",
+     "choices": [
+      {
+       "t": "what is the same and different",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only numbers",
+       "why": "It compares ideas."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Venn compare",
+    "time": "20 min",
+    "materials": [
+     "Two texts on one topic"
+    ],
+    "steps": [
+     "Read a story and a fact page about the same animal.",
+     "Draw a Venn diagram: what is the same, what is different.",
+     "Which text did you enjoy more? Why?"
+    ]
+   },
+   "remember": "Comparing two texts shows the same topic in different ways."
+  },
+  {
+   "id": "english-3-10",
+   "unit": "u2",
+   "skill": "comprehension",
+   "title": "Author's purpose",
+   "goal": "I can work out why an author wrote a text.",
+   "tags": {
+    "uae": "MoE G3–G5 English comprehension – theme, point of view, comparing texts",
+    "uk": "Y5–Y6 English reading – themes, viewpoint, fact and opinion, comparing texts",
+    "us": "CCSS RL.4.2, RL.4.6, RI.4.9, RL.5.2 – theme, point of view, integrating texts",
+    "cbse": "Classes 4–5 English – reading for meaning",
+    "ib": "PYP Phase 3 – reading: critical reading"
+   },
+   "story": [
+    [
+     "inky",
+     "Authors write to entertain, inform or persuade."
+    ],
+    [
+     "buddy",
+     "PIE! Persuade, Inform, Entertain!"
+    ],
+    [
+     "inky",
+     "Yes! Some texts do more than one."
+    ]
+   ],
+   "scene": "🐙🥧✍️",
+   "activity": {
+    "type": "sort",
+    "say": "Why was it written?",
+    "bins": [
+     {
+      "name": "Persuade",
+      "em": "📣"
+     },
+     {
+      "name": "Inform",
+      "em": "ℹ️"
+     },
+     {
+      "name": "Entertain",
+      "em": "🎭"
+     }
+    ],
+    "items": [
+     {
+      "t": "Visit Al Ain Zoo this weekend: you will love it!",
+      "bin": 0,
+      "why": "Trying to make you go."
+     },
+     {
+      "t": "Vote for me as class captain!",
+      "bin": 0,
+      "why": "Trying to convince you."
+     },
+     {
+      "t": "How the heart pumps blood",
+      "bin": 1,
+      "why": "Gives facts."
+     },
+     {
+      "t": "Train timetable",
+      "bin": 1,
+      "why": "Gives information."
+     },
+     {
+      "t": "A funny story about a talking camel",
+      "bin": 2,
+      "why": "Made to entertain."
+     },
+     {
+      "t": "A comic about a superhero cat",
+      "bin": 2,
+      "why": "Fun to read."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A recipe is written to…",
+     "choices": [
+      {
+       "t": "inform",
+       "ok": true,
+       "why": "It tells you how."
+      },
+      {
+       "t": "persuade",
+       "why": "It mostly informs."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A poster saying \"Save water!\" is written to…",
+     "choices": [
+      {
+       "t": "persuade",
+       "ok": true,
+       "why": "It wants you to act."
+      },
+      {
+       "t": "entertain",
+       "why": "Its main job is to persuade."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A fairy tale is written mainly to…",
+     "choices": [
+      {
+       "t": "entertain",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "inform",
+       "why": "It is made up for enjoyment."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why does purpose matter?",
+     "choices": [
+      {
+       "t": "It helps us read it the right way",
+       "ok": true,
+       "why": "Yes, and spot persuasion."
+      },
+      {
+       "t": "It does not matter",
+       "why": "Knowing purpose helps us think."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "PIE hunt",
+    "time": "15 min",
+    "materials": [
+     "Leaflets, labels, books"
+    ],
+    "steps": [
+     "Find one text for each: persuade, inform, entertain.",
+     "Explain the clues.",
+     "Find one that does two at once."
+    ]
+   },
+   "remember": "Authors write to Persuade, Inform or Entertain: PIE."
+  },
+  {
+   "id": "english-3-11",
+   "unit": "u3",
+   "skill": "vocab",
+   "title": "Similes",
+   "goal": "I can use similes: comparisons with like or as.",
+   "tags": {
+    "uae": "MoE G3 English – literal and figurative language",
+    "uk": "Y5–Y6 English – figurative language: similes, metaphors, personification",
+    "us": "CCSS L.4.5, L.5.5 – figurative language, idioms",
+    "cbse": "Classes 4–5 English – poetry and figures of speech",
+    "ib": "PYP Phase 3 – reading and writing: figurative language"
+   },
+   "story": [
+    [
+     "inky",
+     "\"As brave as a lion.\" \"She ran like the wind.\""
+    ],
+    [
+     "buddy",
+     "Comparing with like or as!"
+    ],
+    [
+     "inky",
+     "Those are similes. They paint pictures."
+    ]
+   ],
+   "scene": "🐙🦁💨",
+   "activity": {
+    "type": "match",
+    "say": "Finish each simile.",
+    "pairs": [
+     [
+      "as busy as",
+      "a bee"
+     ],
+     [
+      "as cold as",
+      "ice"
+     ],
+     [
+      "as light as",
+      "a feather"
+     ],
+     [
+      "ran like",
+      "the wind"
+     ],
+     [
+      "as quiet as",
+      "a mouse"
+     ]
+    ],
+    "explain": "Similes compare using like or as."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a simile?",
+     "choices": [
+      {
+       "t": "Her eyes shone like stars.",
+       "ok": true,
+       "why": "Uses like to compare."
+      },
+      {
+       "t": "Her eyes are blue.",
+       "why": "That is a plain description."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Finish: \"as tall as…\"",
+     "choices": [
+      {
+       "t": "a palm tree",
+       "ok": true,
+       "why": "A good comparison!"
+      },
+      {
+       "t": "an ant",
+       "why": "Ants are tiny."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Similes use the words…",
+     "choices": [
+      {
+       "t": "like or as",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "and or but",
+       "why": "Those are joining words."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why use similes?",
+     "choices": [
+      {
+       "t": "To help readers picture something",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To make text shorter",
+       "why": "They add pictures."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Simile poem",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write 4 lines about the sea or the desert.",
+     "Each line has a simile: The dunes are like…",
+     "Read it aloud."
+    ]
+   },
+   "remember": "A simile compares using like or as."
+  },
+  {
+   "id": "english-3-12",
+   "unit": "u3",
+   "skill": "vocab",
+   "title": "Metaphors",
+   "goal": "I can understand metaphors: saying one thing IS another.",
+   "tags": {
+    "uae": "MoE G3 English – literal and figurative language",
+    "uk": "Y5–Y6 English – figurative language: similes, metaphors, personification",
+    "us": "CCSS L.4.5, L.5.5 – figurative language, idioms",
+    "cbse": "Classes 4–5 English – poetry and figures of speech",
+    "ib": "PYP Phase 3 – reading and writing: figurative language"
+   },
+   "story": [
+    [
+     "inky",
+     "\"The classroom was a zoo!\" Was it really a zoo?"
+    ],
+    [
+     "buddy",
+     "No! It was noisy and wild!"
+    ],
+    [
+     "inky",
+     "That's a metaphor. No like or as: it says it IS something."
+    ]
+   ],
+   "scene": "🐙🦓🏫",
+   "activity": {
+    "type": "match",
+    "say": "What does each metaphor really mean?",
+    "pairs": [
+     [
+      "The classroom was a zoo.",
+      "It was noisy and wild."
+     ],
+     [
+      "Time is money.",
+      "Do not waste time."
+     ],
+     [
+      "He is a night owl.",
+      "He stays up late."
+     ],
+     [
+      "The snow was a white blanket.",
+      "Snow covered everything."
+     ]
+    ],
+    "explain": "Metaphors say one thing is another to show what it is like."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a metaphor?",
+     "choices": [
+      {
+       "t": "My brother is a couch potato.",
+       "ok": true,
+       "why": "It says he IS something."
+      },
+      {
+       "t": "My brother is like a potato.",
+       "why": "That uses like: a simile."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Her heart was a stone.\" She was…",
+     "choices": [
+      {
+       "t": "cold and unkind",
+       "ok": true,
+       "why": "A stone heart feels nothing."
+      },
+      {
+       "t": "very heavy",
+       "why": "It is not literal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Metaphor or simile? \"The moon was a silver coin.\"",
+     "choices": [
+      {
+       "t": "metaphor",
+       "ok": true,
+       "why": "No like or as."
+      },
+      {
+       "t": "simile",
+       "why": "There is no like or as."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The stars were diamonds.\" The stars were…",
+     "choices": [
+      {
+       "t": "sparkly and bright",
+       "ok": true,
+       "why": "Like diamonds."
+      },
+      {
+       "t": "expensive",
+       "why": "Not literally."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Metaphor me",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Make a metaphor about yourself: I am a rocket in the morning!",
+     "Explain what it means.",
+     "Make one for each family member (kindly!)."
+    ]
+   },
+   "remember": "A metaphor says one thing IS another."
+  },
+  {
+   "id": "english-3-13",
+   "unit": "u3",
+   "skill": "vocab",
+   "title": "Personification",
+   "goal": "I can give human actions to things (personification).",
+   "tags": {
+    "uae": "MoE G3 English – literal and figurative language",
+    "uk": "Y5–Y6 English – figurative language: similes, metaphors, personification",
+    "us": "CCSS L.4.5, L.5.5 – figurative language, idioms",
+    "cbse": "Classes 4–5 English – poetry and figures of speech",
+    "ib": "PYP Phase 3 – reading and writing: figurative language"
+   },
+   "story": [
+    [
+     "inky",
+     "\"The wind whispered through the palms.\""
+    ],
+    [
+     "buddy",
+     "Wind can't whisper!"
+    ],
+    [
+     "inky",
+     "Exactly! Giving things human actions is personification."
+    ]
+   ],
+   "scene": "🐙🌬️🌴",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the examples of personification.",
+    "groups": [
+     {
+      "name": "Personification",
+      "em": "🗣️",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "The sun smiled down on us.",
+      "group": 0
+     },
+     {
+      "t": "The old door groaned.",
+      "group": 0
+     },
+     {
+      "t": "The waves danced on the shore.",
+      "group": 0
+     },
+     {
+      "t": "The sun is hot.",
+      "group": -1,
+      "why": "That is a plain fact."
+     },
+     {
+      "t": "The door is brown.",
+      "group": -1,
+      "why": "That only describes colour."
+     }
+    ],
+    "explain": "Personification gives human actions or feelings to non-human things.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"The alarm clock screamed.\" Alarm clocks…",
+     "choices": [
+      {
+       "t": "cannot really scream",
+       "ok": true,
+       "why": "It is personification."
+      },
+      {
+       "t": "really scream",
+       "why": "It is a way to describe the loud sound."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is personification?",
+     "choices": [
+      {
+       "t": "The thunder grumbled angrily.",
+       "ok": true,
+       "why": "Thunder cannot be angry."
+      },
+      {
+       "t": "The thunder was loud.",
+       "why": "Plain description."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why do writers use it?",
+     "choices": [
+      {
+       "t": "To make writing vivid and alive",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To confuse readers",
+       "why": "It helps readers feel the scene."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The flowers ___ in the breeze.\" Best personification:",
+     "choices": [
+      {
+       "t": "waved hello",
+       "ok": true,
+       "why": "Flowers acting like people."
+      },
+      {
+       "t": "were yellow",
+       "why": "Plain description."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Talking objects",
+    "time": "15 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Pick 3 things in your house.",
+     "Give each a human action: the kettle sings, the fridge hums…",
+     "Write a short scene where they \"talk\"."
+    ]
+   },
+   "remember": "Personification gives human actions to things."
+  },
+  {
+   "id": "english-3-14",
+   "unit": "u3",
+   "skill": "vocab",
+   "title": "Idioms",
+   "goal": "I can understand idioms: phrases that don't mean what the words say.",
+   "tags": {
+    "uae": "MoE G3 English – literal and figurative language",
+    "uk": "Y5–Y6 English – figurative language: similes, metaphors, personification",
+    "us": "CCSS L.4.5, L.5.5 – figurative language, idioms",
+    "cbse": "Classes 4–5 English – poetry and figures of speech",
+    "ib": "PYP Phase 3 – reading and writing: figurative language"
+   },
+   "story": [
+    [
+     "inky",
+     "\"It's raining cats and dogs!\""
+    ],
+    [
+     "buddy",
+     "Animals falling from the sky?!"
+    ],
+    [
+     "inky",
+     "No! It means raining very hard. That's an idiom."
+    ]
+   ],
+   "scene": "🐙🐈🌧️",
+   "activity": {
+    "type": "match",
+    "say": "Match each idiom to its meaning.",
+    "pairs": [
+     [
+      "a piece of cake",
+      "very easy"
+     ],
+     [
+      "break the ice",
+      "start a friendly chat"
+     ],
+     [
+      "under the weather",
+      "feeling ill"
+     ],
+     [
+      "hit the books",
+      "study hard"
+     ],
+     [
+      "let the cat out of the bag",
+      "tell a secret"
+     ]
+    ],
+    "explain": "Idioms have hidden meanings."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"Hold your horses!\" means…",
+     "choices": [
+      {
+       "t": "wait a moment",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "grab a horse",
+       "why": "It is not literal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"I'm all ears.\" means…",
+     "choices": [
+      {
+       "t": "I'm listening carefully",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "I have big ears",
+       "why": "It is not literal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Cost an arm and a leg\" means…",
+     "choices": [
+      {
+       "t": "very expensive",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "hurt yourself",
+       "why": "It is not literal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Idioms are…",
+     "choices": [
+      {
+       "t": "sayings with a hidden meaning",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "always about animals",
+       "why": "Many are not."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Idiom drawings",
+    "time": "20 min",
+    "materials": [
+     "Paper",
+     "Pens"
+    ],
+    "steps": [
+     "Draw the silly literal meaning of an idiom.",
+     "Write the real meaning underneath.",
+     "Ask family for idioms from their languages!"
+    ]
+   },
+   "remember": "Idioms mean something different from their words."
+  },
+  {
+   "id": "english-3-15",
+   "unit": "u3",
+   "skill": "vocab",
+   "title": "Sound effects in words",
+   "goal": "I can use alliteration and onomatopoeia.",
+   "tags": {
+    "uae": "MoE G3 English – literal and figurative language",
+    "uk": "Y5–Y6 English – figurative language: similes, metaphors, personification",
+    "us": "CCSS L.4.5, L.5.5 – figurative language, idioms",
+    "cbse": "Classes 4–5 English – poetry and figures of speech",
+    "ib": "PYP Phase 3 – reading and writing: figurative language"
+   },
+   "story": [
+    [
+     "inky",
+     "\"Seven silly snakes sang softly.\" Hear the s?"
+    ],
+    [
+     "buddy",
+     "That's alliteration!"
+    ],
+    [
+     "inky",
+     "Yes! And words that sound like their sound — buzz, splash, crunch — are onomatopoeia."
+    ]
+   ],
+   "scene": "🐙🐍💥",
+   "activity": {
+    "type": "sort",
+    "say": "Alliteration or onomatopoeia?",
+    "bins": [
+     {
+      "name": "Alliteration",
+      "em": "🔁"
+     },
+     {
+      "name": "Onomatopoeia",
+      "em": "💥"
+     }
+    ],
+    "items": [
+     {
+      "t": "Big brown bears bounce",
+      "bin": 0,
+      "why": "Same first sound b."
+     },
+     {
+      "t": "Purple parrots peck peaches",
+      "bin": 0,
+      "why": "Same first sound p."
+     },
+     {
+      "t": "Dancing dolphins dive deep",
+      "bin": 0,
+      "why": "Same first sound d."
+     },
+     {
+      "t": "BUZZ",
+      "bin": 1,
+      "why": "Sounds like a bee."
+     },
+     {
+      "t": "SPLASH",
+      "bin": 1,
+      "why": "Sounds like water."
+     },
+     {
+      "t": "crunch",
+      "bin": 1,
+      "why": "Sounds like crunching."
+     },
+     {
+      "t": "tick-tock",
+      "bin": 1,
+      "why": "Sounds like a clock."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is alliteration?",
+     "choices": [
+      {
+       "t": "Funny frogs flip fast",
+       "ok": true,
+       "why": "Same first sound."
+      },
+      {
+       "t": "The frog jumped",
+       "why": "No repeated sound."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is onomatopoeia?",
+     "choices": [
+      {
+       "t": "sizzle",
+       "ok": true,
+       "why": "It sounds like frying."
+      },
+      {
+       "t": "pan",
+       "why": "pan does not sound like anything."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why use alliteration?",
+     "choices": [
+      {
+       "t": "It is catchy and fun to say",
+       "ok": true,
+       "why": "Great for poems and slogans."
+      },
+      {
+       "t": "To confuse people",
+       "why": "It makes words memorable."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "The sound of a door being knocked:",
+     "choices": [
+      {
+       "t": "knock knock",
+       "ok": true,
+       "why": "Onomatopoeia!"
+      },
+      {
+       "t": "wooden",
+       "why": "That describes the door."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sound poem",
+    "time": "15 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a 4-line poem about a storm or a market.",
+     "Use 2 onomatopoeia words and 1 alliteration.",
+     "Perform it with sound effects!"
+    ]
+   },
+   "remember": "Alliteration repeats first sounds. Onomatopoeia sounds like the noise."
+  },
+  {
+   "id": "english-3-16",
+   "unit": "u4",
+   "skill": "grammar",
+   "title": "Fronted adverbials",
+   "goal": "I can start sentences with fronted adverbials and a comma.",
+   "tags": {
+    "uae": "MoE G3–G5 English grammar – fronted adverbials, clauses, cohesion",
+    "uk": "Y4–Y6 English grammar – fronted adverbials, relative clauses, modal verbs, cohesion",
+    "us": "CCSS L.4.1, L.5.1 – relative pronouns, modal auxiliaries, conjunctions",
+    "cbse": "Classes 4–5 English – grammar in context",
+    "ib": "PYP Phase 3 – writing: sentence structure"
+   },
+   "story": [
+    [
+     "inky",
+     "\"After lunch, we went swimming.\" The first part tells when."
+    ],
+    [
+     "buddy",
+     "And it's followed by a comma!"
+    ],
+    [
+     "inky",
+     "Yes. Fronted adverbials say when, where or how, at the front."
+    ]
+   ],
+   "scene": "🐙⏰,",
+   "activity": {
+    "type": "match",
+    "say": "Match each fronted adverbial to a sentence ending.",
+    "pairs": [
+     [
+      "As the sun set,",
+      "the desert turned orange."
+     ],
+     [
+      "Without a sound,",
+      "the cat crept closer."
+     ],
+     [
+      "Under the bridge,",
+      "a troll was waiting."
+     ],
+     [
+      "Later that day,",
+      "we visited Grandma."
+     ]
+    ],
+    "explain": "Fronted adverbials go first, followed by a comma."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which is a fronted adverbial?",
+     "choices": [
+      {
+       "t": "In the morning,",
+       "ok": true,
+       "why": "It tells when, at the front."
+      },
+      {
+       "t": "the morning",
+       "why": "It needs to start the sentence and tell when/where/how."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Where does the comma go?",
+     "choices": [
+      {
+       "t": "After the fronted adverbial",
+       "ok": true,
+       "why": "Yes: \"Slowly, the door opened.\""
+      },
+      {
+       "t": "At the end of the sentence",
+       "why": "A full stop goes there."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"___ the camel walked across the dunes.\" Best fit:",
+     "choices": [
+      {
+       "t": "Slowly,",
+       "ok": true,
+       "why": "Tells how."
+      },
+      {
+       "t": "Camel,",
+       "why": "Not an adverbial."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why use them?",
+     "choices": [
+      {
+       "t": "To vary sentence starts",
+       "ok": true,
+       "why": "Yes, it makes writing interesting."
+      },
+      {
+       "t": "To end sentences",
+       "why": "They start sentences."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Sentence starters",
+    "time": "10 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write 5 sentences about your morning.",
+     "Start each with a different fronted adverbial: First thing, Quickly, After breakfast…",
+     "Check the commas."
+    ]
+   },
+   "remember": "Fronted adverbials start a sentence and need a comma."
+  },
+  {
+   "id": "english-3-17",
+   "unit": "u4",
+   "skill": "grammar",
+   "title": "Relative clauses",
+   "goal": "I can add extra information with who, which, where and whose.",
+   "tags": {
+    "uae": "MoE G3–G5 English grammar – fronted adverbials, clauses, cohesion",
+    "uk": "Y4–Y6 English grammar – fronted adverbials, relative clauses, modal verbs, cohesion",
+    "us": "CCSS L.4.1, L.5.1 – relative pronouns, modal auxiliaries, conjunctions",
+    "cbse": "Classes 4–5 English – grammar in context",
+    "ib": "PYP Phase 3 – writing: sentence structure"
+   },
+   "story": [
+    [
+     "inky",
+     "\"My aunt, who lives in Fujairah, makes the best luqaimat.\""
+    ],
+    [
+     "buddy",
+     "The \"who lives in Fujairah\" part is extra info!"
+    ],
+    [
+     "inky",
+     "Yes! That's a relative clause."
+    ]
+   ],
+   "scene": "🐙➕🍩",
+   "activity": {
+    "type": "match",
+    "say": "Join with the right relative pronoun.",
+    "pairs": [
+     [
+      "The girl",
+      "who won the race smiled."
+     ],
+     [
+      "The book",
+      "which I borrowed was great."
+     ],
+     [
+      "The beach",
+      "where we swam was clean."
+     ],
+     [
+      "The boy",
+      "whose kite flew highest cheered."
+     ]
+    ],
+    "explain": "who for people, which for things, where for places, whose for belonging."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "\"The dog ___ barked all night was tired.\"",
+     "choices": [
+      {
+       "t": "which",
+       "ok": true,
+       "why": "For animals and things (or \"that\")."
+      },
+      {
+       "t": "who",
+       "why": "who is mainly for people."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"The teacher ___ helped me is kind.\"",
+     "choices": [
+      {
+       "t": "who",
+       "ok": true,
+       "why": "For people."
+      },
+      {
+       "t": "where",
+       "why": "where is for places."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"That's the park ___ we play.\"",
+     "choices": [
+      {
+       "t": "where",
+       "ok": true,
+       "why": "For places."
+      },
+      {
+       "t": "whose",
+       "why": "whose is for belonging."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What does a relative clause add?",
+     "choices": [
+      {
+       "t": "extra information about a noun",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a full stop",
+       "why": "It adds detail."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Expand it",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Take a plain sentence: \"The cat slept.\"",
+     "Add a relative clause: \"The cat, which was very fat, slept.\"",
+     "Make it funnier each time!"
+    ]
+   },
+   "remember": "Relative clauses add information using who, which, where or whose."
+  },
+  {
+   "id": "english-3-18",
+   "unit": "u4",
+   "skill": "grammar",
+   "title": "Modal verbs",
+   "goal": "I can use modal verbs to show how likely something is.",
+   "tags": {
+    "uae": "MoE G3–G5 English grammar – fronted adverbials, clauses, cohesion",
+    "uk": "Y4–Y6 English grammar – fronted adverbials, relative clauses, modal verbs, cohesion",
+    "us": "CCSS L.4.1, L.5.1 – relative pronouns, modal auxiliaries, conjunctions",
+    "cbse": "Classes 4–5 English – grammar in context",
+    "ib": "PYP Phase 3 – writing: sentence structure"
+   },
+   "story": [
+    [
+     "inky",
+     "It will rain. It might rain. It could rain."
+    ],
+    [
+     "buddy",
+     "They mean different things!"
+    ],
+    [
+     "inky",
+     "Yes! Modal verbs show possibility: will, must, should, might, could."
+    ]
+   ],
+   "scene": "🐙🌦️🎲",
+   "activity": {
+    "type": "order",
+    "say": "Order these from LEAST to MOST certain.",
+    "items": [
+     "It might snow in Dubai.",
+     "It could rain tomorrow.",
+     "It should be sunny.",
+     "It will be hot in August."
+    ],
+    "explain": "might is least sure, will is very sure."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which shows something must happen?",
+     "choices": [
+      {
+       "t": "You must wear a seatbelt.",
+       "ok": true,
+       "why": "must = necessary."
+      },
+      {
+       "t": "You might wear a seatbelt.",
+       "why": "might is unsure."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is a modal verb?",
+     "choices": [
+      {
+       "t": "could",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "running",
+       "why": "running is not a modal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"We ___ go to the beach if it is not too windy.\"",
+     "choices": [
+      {
+       "t": "might",
+       "ok": true,
+       "why": "It depends: possibility."
+      },
+      {
+       "t": "must",
+       "why": "must is too certain."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence gives advice?",
+     "choices": [
+      {
+       "t": "You should drink more water.",
+       "ok": true,
+       "why": "should = advice."
+      },
+      {
+       "t": "You will drink water.",
+       "why": "will is a prediction."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Weather forecaster",
+    "time": "10 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Make tomorrow's forecast using will, might and could.",
+     "Say it aloud like a TV forecaster.",
+     "Check tomorrow: were you right?"
+    ]
+   },
+   "remember": "Modal verbs show how likely: might, could, should, will, must."
+  },
+  {
+   "id": "english-3-19",
+   "unit": "u4",
+   "skill": "grammar",
+   "title": "Clear pronouns and cohesion",
+   "goal": "I can make my writing flow and avoid confusing pronouns.",
+   "tags": {
+    "uae": "MoE G3–G5 English grammar – fronted adverbials, clauses, cohesion",
+    "uk": "Y4–Y6 English grammar – fronted adverbials, relative clauses, modal verbs, cohesion",
+    "us": "CCSS L.4.1, L.5.1 – relative pronouns, modal auxiliaries, conjunctions",
+    "cbse": "Classes 4–5 English – grammar in context",
+    "ib": "PYP Phase 3 – writing: sentence structure"
+   },
+   "story": [
+    [
+     "inky",
+     "\"Sara met Lina. She was happy.\" Who was happy?"
+    ],
+    [
+     "buddy",
+     "Confusing!"
+    ],
+    [
+     "inky",
+     "Yes. Use names when needed, and linking words to make writing flow."
+    ]
+   ],
+   "scene": "🐙🧵📄",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the clear sentences.",
+    "groups": [
+     {
+      "name": "Clear",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "Sara met Lina, and Lina was happy.",
+      "group": 0
+     },
+     {
+      "t": "The dog chased the ball until the ball rolled away.",
+      "group": 0
+     },
+     {
+      "t": "Omar gave Ali his book, and Ali said thanks.",
+      "group": 0
+     },
+     {
+      "t": "Sara met Lina. She was happy.",
+      "group": -1,
+      "why": "She could be Sara or Lina."
+     },
+     {
+      "t": "The cat saw the mouse and it ran.",
+      "group": -1,
+      "why": "Which one ran?"
+     }
+    ],
+    "explain": "If a pronoun could mean two people, use the name.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Which word links ideas across sentences?",
+     "choices": [
+      {
+       "t": "However",
+       "ok": true,
+       "why": "However links contrasting ideas."
+      },
+      {
+       "t": "Purple",
+       "why": "Purple is a colour."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Firstly… Secondly… Finally…\" are…",
+     "choices": [
+      {
+       "t": "linking (cohesive) words",
+       "ok": true,
+       "why": "They help writing flow."
+      },
+      {
+       "t": "adjectives",
+       "why": "They link ideas."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cohesion means…",
+     "choices": [
+      {
+       "t": "writing that sticks together and flows",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "messy writing",
+       "why": "It means flow."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Best fix: \"The boys met their dads. They were tall.\"",
+     "choices": [
+      {
+       "t": "The dads were tall.",
+       "ok": true,
+       "why": "Clear!"
+      },
+      {
+       "t": "They were tall.",
+       "why": "Still unclear."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fix the muddle",
+    "time": "10 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a short paragraph about two friends.",
+     "Find any \"he\", \"she\" or \"they\" that could confuse.",
+     "Fix it, and add a linking word."
+    ]
+   },
+   "remember": "Clear pronouns and linking words make writing flow."
+  },
+  {
+   "id": "english-3-20",
+   "unit": "u4",
+   "skill": "grammar",
+   "title": "Formal and informal",
+   "goal": "I can choose formal or informal language for my audience.",
+   "tags": {
+    "uae": "MoE G3–G5 English grammar – fronted adverbials, clauses, cohesion",
+    "uk": "Y4–Y6 English grammar – fronted adverbials, relative clauses, modal verbs, cohesion",
+    "us": "CCSS L.4.1, L.5.1 – relative pronouns, modal auxiliaries, conjunctions",
+    "cbse": "Classes 4–5 English – grammar in context",
+    "ib": "PYP Phase 3 – writing: sentence structure"
+   },
+   "story": [
+    [
+     "inky",
+     "\"Hey! Wanna come?\" or \"Would you like to join us?\""
+    ],
+    [
+     "buddy",
+     "Depends who you're talking to!"
+    ],
+    [
+     "inky",
+     "Yes! Friends = informal. Head teacher = formal."
+    ]
+   ],
+   "scene": "🐙🎩🧢",
+   "activity": {
+    "type": "sort",
+    "say": "Formal or informal?",
+    "bins": [
+     {
+      "name": "Formal",
+      "em": "🎩"
+     },
+     {
+      "name": "Informal",
+      "em": "🧢"
+     }
+    ],
+    "items": [
+     {
+      "t": "Dear Sir or Madam,",
+      "bin": 0,
+      "why": "A formal letter opening."
+     },
+     {
+      "t": "I would be grateful if…",
+      "bin": 0,
+      "why": "Polite and formal."
+     },
+     {
+      "t": "Yours faithfully,",
+      "bin": 0,
+      "why": "A formal ending."
+     },
+     {
+      "t": "Hi mate!",
+      "bin": 1,
+      "why": "Friendly and casual."
+     },
+     {
+      "t": "Gonna be awesome!",
+      "bin": 1,
+      "why": "Casual."
+     },
+     {
+      "t": "See ya!",
+      "bin": 1,
+      "why": "Casual goodbye."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Writing to the mayor, start with…",
+     "choices": [
+      {
+       "t": "Dear Mayor,",
+       "ok": true,
+       "why": "Formal."
+      },
+      {
+       "t": "Yo Mayor!",
+       "why": "Too casual."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A text to your best friend can be…",
+     "choices": [
+      {
+       "t": "informal",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "very formal",
+       "why": "Friends get informal."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Formal writing avoids…",
+     "choices": [
+      {
+       "t": "slang and contractions",
+       "ok": true,
+       "why": "Mostly, yes."
+      },
+      {
+       "t": "full sentences",
+       "why": "Formal uses full sentences."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is more formal?",
+     "choices": [
+      {
+       "t": "Could you please help me?",
+       "ok": true,
+       "why": "Polite and formal."
+      },
+      {
+       "t": "Help me out?",
+       "why": "Informal."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Two letters",
+    "time": "20 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a short note to a friend inviting them to play (informal).",
+     "Write a letter to your school asking for a new club (formal).",
+     "Compare the words you used."
+    ]
+   },
+   "remember": "Formal for officials, informal for friends: think about your audience."
+  },
+  {
+   "id": "english-3-21",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Persuasive letter",
+   "goal": "I can write a persuasive letter with reasons and evidence.",
+   "tags": {
+    "uae": "MoE G3–G5 English writing – opinion, informative and narrative texts",
+    "uk": "Y5–Y6 English composition – writing for purpose and audience",
+    "us": "CCSS W.4.1–3, W.5.1–3 – opinion, informative, narrative",
+    "cbse": "Classes 4–5 English – letters, reports, stories",
+    "ib": "PYP Phase 3 – writing: purpose, audience and form"
+   },
+   "story": [
+    [
+     "inky",
+     "Want to change something? Write a persuasive letter!"
+    ],
+    [
+     "buddy",
+     "Like asking for more shade in the playground?"
+    ],
+    [
+     "inky",
+     "Yes! Clear opinion, strong reasons, evidence and a polite ending."
+    ]
+   ],
+   "scene": "🐙✉️📣",
+   "activity": {
+    "type": "order",
+    "say": "Order the persuasive letter.",
+    "items": [
+     "Dear Principal,",
+     "I am writing to ask for more shade in the playground.",
+     "Firstly, children get too hot at break.",
+     "Secondly, shade protects our skin from the sun.",
+     "Therefore, please consider adding sun sails.",
+     "Yours sincerely, Maya"
+    ],
+    "explain": "Greeting, opinion, reasons, conclusion, sign-off."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A persuasive letter should be…",
+     "choices": [
+      {
+       "t": "polite and clear",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "rude to get attention",
+       "why": "Rudeness persuades no one."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Best evidence?",
+     "choices": [
+      {
+       "t": "A survey found 25 of 30 children feel too hot.",
+       "ok": true,
+       "why": "Facts and numbers persuade."
+      },
+      {
+       "t": "It's hot, trust me.",
+       "why": "Evidence is stronger."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which persuasive phrase?",
+     "choices": [
+      {
+       "t": "Surely everyone agrees that…",
+       "ok": true,
+       "why": "A persuasive phrase."
+      },
+      {
+       "t": "Once upon a time…",
+       "why": "That is for stories."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "End with…",
+     "choices": [
+      {
+       "t": "a clear request",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a joke",
+       "why": "A request is better."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Real letter",
+    "time": "30 min",
+    "materials": [
+     "Paper or email"
+    ],
+    "steps": [
+     "Think of something to improve at home or in your community.",
+     "Write a persuasive letter with 3 reasons.",
+     "With a grown-up, decide whether to send it!"
+    ]
+   },
+   "remember": "Opinion, reasons, evidence, polite request."
+  },
+  {
+   "id": "english-3-22",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Non-chronological report",
+   "goal": "I can write a report organised by subheadings.",
+   "tags": {
+    "uae": "MoE G3–G5 English writing – opinion, informative and narrative texts",
+    "uk": "Y5–Y6 English composition – writing for purpose and audience",
+    "us": "CCSS W.4.1–3, W.5.1–3 – opinion, informative, narrative",
+    "cbse": "Classes 4–5 English – letters, reports, stories",
+    "ib": "PYP Phase 3 – writing: purpose, audience and form"
+   },
+   "story": [
+    [
+     "inky",
+     "A report gives facts about a topic, grouped by headings."
+    ],
+    [
+     "buddy",
+     "Like a report on the Arabian oryx!"
+    ],
+    [
+     "inky",
+     "Yes: introduction, sections with subheadings, conclusion."
+    ]
+   ],
+   "scene": "🐙📊🦌",
+   "activity": {
+    "type": "sort",
+    "say": "Which section of an oryx report does each fact go in?",
+    "bins": [
+     {
+      "name": "Appearance",
+      "em": "🦌"
+     },
+     {
+      "name": "Habitat",
+      "em": "🏜️"
+     },
+     {
+      "name": "Conservation",
+      "em": "🛡️"
+     }
+    ],
+    "items": [
+     {
+      "t": "White coat and long straight horns",
+      "bin": 0,
+      "why": "What it looks like."
+     },
+     {
+      "t": "Dark markings on its face and legs",
+      "bin": 0,
+      "why": "Appearance."
+     },
+     {
+      "t": "Lives in desert and gravel plains",
+      "bin": 1,
+      "why": "Where it lives."
+     },
+     {
+      "t": "Can survive without drinking for weeks",
+      "bin": 1,
+      "why": "How it lives in its habitat."
+     },
+     {
+      "t": "Once extinct in the wild",
+      "bin": 2,
+      "why": "A conservation fact."
+     },
+     {
+      "t": "Brought back by breeding programmes, including in the UAE",
+      "bin": 2,
+      "why": "How it was saved."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A report is written to…",
+     "choices": [
+      {
+       "t": "inform",
+       "ok": true,
+       "why": "Yes, with facts."
+      },
+      {
+       "t": "entertain with magic",
+       "why": "That is a story."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Reports are written in…",
+     "choices": [
+      {
+       "t": "present tense mostly",
+       "ok": true,
+       "why": "Oryx live… they eat…"
+      },
+      {
+       "t": "future tense",
+       "why": "Mostly present."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Subheadings help…",
+     "choices": [
+      {
+       "t": "organise facts into sections",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "make it longer",
+       "why": "They organise."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A report should use…",
+     "choices": [
+      {
+       "t": "facts and technical words",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only opinions",
+       "why": "Reports use facts."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Animal report",
+    "time": "30 min",
+    "materials": [
+     "Books or a trusted website with a grown-up"
+    ],
+    "steps": [
+     "Choose a UAE animal: dugong, oryx, falcon, hawksbill turtle.",
+     "Find facts for 3 subheadings.",
+     "Write a short report with a labelled drawing."
+    ]
+   },
+   "remember": "Reports give facts in sections with subheadings."
+  },
+  {
+   "id": "english-3-23",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Explanation text",
+   "goal": "I can explain how or why something happens, step by step.",
+   "tags": {
+    "uae": "MoE G3–G5 English writing – opinion, informative and narrative texts",
+    "uk": "Y5–Y6 English composition – writing for purpose and audience",
+    "us": "CCSS W.4.1–3, W.5.1–3 – opinion, informative, narrative",
+    "cbse": "Classes 4–5 English – letters, reports, stories",
+    "ib": "PYP Phase 3 – writing: purpose, audience and form"
+   },
+   "story": [
+    [
+     "inky",
+     "How does a desalination plant make seawater drinkable?"
+    ],
+    [
+     "buddy",
+     "I wonder!"
+    ],
+    [
+     "inky",
+     "An explanation text tells how or why, using cause and effect."
+    ]
+   ],
+   "scene": "🐙💧⚙️",
+   "activity": {
+    "type": "order",
+    "say": "Order the explanation of the water cycle.",
+    "items": [
+     "The sun heats water in the sea.",
+     "The water evaporates and rises as vapour.",
+     "The vapour cools and condenses into clouds.",
+     "Drops grow heavy and fall as rain.",
+     "The rain flows back to the sea."
+    ],
+    "explain": "Explanations use cause and effect in order."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Explanation texts often use…",
+     "choices": [
+      {
+       "t": "because, so, as a result",
+       "ok": true,
+       "why": "Cause and effect words."
+      },
+      {
+       "t": "once upon a time",
+       "why": "That is for stories."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An explanation answers…",
+     "choices": [
+      {
+       "t": "how or why",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "who is best",
+       "why": "That is opinion."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "What helps readers follow it?",
+     "choices": [
+      {
+       "t": "diagrams and steps in order",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "no order at all",
+       "why": "Order matters."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which is an explanation title?",
+     "choices": [
+      {
+       "t": "How Do Bees Make Honey?",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "My Favourite Bee",
+       "why": "That is opinion."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "How does it work?",
+    "time": "30 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Pick something: how a fridge keeps food cold, why we have seasons.",
+     "Research it with a grown-up.",
+     "Write 5 steps with because or so, and draw a diagram."
+    ]
+   },
+   "remember": "Explanations show how or why, using cause and effect."
+  },
+  {
+   "id": "english-3-24",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Writing poetry",
+   "goal": "I can write a poem using imagery and line breaks.",
+   "tags": {
+    "uae": "MoE G3–G5 English writing – opinion, informative and narrative texts",
+    "uk": "Y5–Y6 English composition – writing for purpose and audience",
+    "us": "CCSS W.4.1–3, W.5.1–3 – opinion, informative, narrative",
+    "cbse": "Classes 4–5 English – letters, reports, stories",
+    "ib": "PYP Phase 3 – writing: purpose, audience and form"
+   },
+   "story": [
+    [
+     "inky",
+     "Poems paint pictures with few words."
+    ],
+    [
+     "buddy",
+     "Do they have to rhyme?"
+    ],
+    [
+     "inky",
+     "No! Free verse doesn't rhyme. Haiku has 5-7-5 syllables."
+    ]
+   ],
+   "scene": "🐙🌙📝",
+   "activity": {
+    "type": "match",
+    "say": "Match each poem type to its feature.",
+    "pairs": [
+     [
+      "haiku",
+      "3 lines: 5, 7, 5 syllables"
+     ],
+     [
+      "acrostic",
+      "first letters spell a word"
+     ],
+     [
+      "limerick",
+      "funny, 5 lines, AABBA rhyme"
+     ],
+     [
+      "free verse",
+      "no fixed rhyme or rhythm"
+     ]
+    ],
+    "explain": "Different poems follow different patterns."
+   },
+   "practice": [
+    {
+     "type": "number",
+     "q": "How many syllables in the first line of a haiku?",
+     "answer": 5,
+     "explain": "Haiku: 5, 7, 5."
+    },
+    {
+     "type": "choice",
+     "q": "Which line uses strong imagery?",
+     "choices": [
+      {
+       "t": "Golden dunes ripple like a sleeping sea",
+       "ok": true,
+       "why": "Paints a picture."
+      },
+      {
+       "t": "The sand is there",
+       "why": "Little imagery."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "An acrostic for SEA starts lines with…",
+     "choices": [
+      {
+       "t": "S, E, A",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "any letters",
+       "why": "The first letters spell the word."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Poems should be read…",
+     "choices": [
+      {
+       "t": "aloud with feeling",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "as fast as possible",
+       "why": "Slow down and enjoy."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Haiku walk",
+    "time": "20 min",
+    "materials": [
+     "Notebook"
+    ],
+    "steps": [
+     "Go outside and notice 3 things.",
+     "Write a haiku: 5, 7, 5 syllables.",
+     "Clap the syllables to check. Perform it!"
+    ]
+   },
+   "remember": "Poems use imagery, sound and shape."
+  },
+  {
+   "id": "english-3-25",
+   "unit": "u5",
+   "skill": "writing",
+   "title": "Story with dialogue",
+   "goal": "I can write a story scene with dialogue that shows character.",
+   "tags": {
+    "uae": "MoE G3–G5 English writing – opinion, informative and narrative texts",
+    "uk": "Y5–Y6 English composition – writing for purpose and audience",
+    "us": "CCSS W.4.1–3, W.5.1–3 – opinion, informative, narrative",
+    "cbse": "Classes 4–5 English – letters, reports, stories",
+    "ib": "PYP Phase 3 – writing: purpose, audience and form"
+   },
+   "story": [
+    [
+     "inky",
+     "Dialogue makes characters come alive."
+    ],
+    [
+     "buddy",
+     "And it shows how they feel!"
+    ],
+    [
+     "inky",
+     "Yes. New speaker, new line, and speech punctuation."
+    ]
+   ],
+   "scene": "🐙💬📖",
+   "activity": {
+    "type": "picker",
+    "say": "Pick the dialogue lines punctuated correctly.",
+    "groups": [
+     {
+      "name": "Correct",
+      "em": "✅",
+      "need": 3
+     }
+    ],
+    "items": [
+     {
+      "t": "\"Where are you going?\" asked Hamad.",
+      "group": 0
+     },
+     {
+      "t": "\"To the souq,\" replied Noor.",
+      "group": 0
+     },
+     {
+      "t": "\"Wait for me!\" shouted Hamad.",
+      "group": 0
+     },
+     {
+      "t": "\"Where are you going asked Hamad?\"",
+      "group": -1,
+      "why": "The speaker is outside the marks."
+     },
+     {
+      "t": "\"To the souq\" replied Noor",
+      "group": -1,
+      "why": "A comma is needed before the closing mark, and a full stop at the end."
+     }
+    ],
+    "explain": "New speaker, new line; punctuation inside the marks.",
+    "max": 3
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "When a new person speaks you…",
+     "choices": [
+      {
+       "t": "start a new line",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "keep the same line",
+       "why": "New speaker, new line."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Dialogue can show a character is shy by…",
+     "choices": [
+      {
+       "t": "having them whisper or stammer",
+       "ok": true,
+       "why": "Show, don't tell!"
+      },
+      {
+       "t": "saying \"she was shy\"",
+       "why": "That tells instead of shows."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Best verb: \"Watch out!\" ___ Dad.",
+     "choices": [
+      {
+       "t": "yelled",
+       "ok": true,
+       "why": "It shows urgency."
+      },
+      {
+       "t": "muttered",
+       "why": "muttered is quiet."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Too much dialogue can…",
+     "choices": [
+      {
+       "t": "slow the story down",
+       "ok": true,
+       "why": "Balance with action."
+      },
+      {
+       "t": "never happen",
+       "why": "Balance matters."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Scene writing",
+    "time": "30 min",
+    "materials": [
+     "Paper"
+    ],
+    "steps": [
+     "Write a short scene: two friends find a strange shell on the beach.",
+     "Use at least 4 lines of dialogue.",
+     "Read it aloud with different voices."
+    ]
+   },
+   "remember": "Dialogue shows character. New speaker, new line."
+  },
+  {
+   "id": "english-3-26",
+   "unit": "u6",
+   "skill": "speaking",
+   "title": "Giving a presentation",
+   "goal": "I can give a short, clear presentation.",
+   "tags": {
+    "uae": "MoE G3 English – presenting; fact and opinion in media",
+    "uk": "Y5–Y6 Spoken language – presentations, debate; research",
+    "us": "CCSS SL.4.4, W.4.7–8, RI.5.7 – presenting, research, multiple sources",
+    "cbse": "Classes 4–5 English – speaking and listening",
+    "ib": "PYP Phase 3 – research and communication skills"
+   },
+   "story": [
+    [
+     "inky",
+     "Speaking to a group can feel scary, but there are tricks."
+    ],
+    [
+     "buddy",
+     "Like practising first?"
+    ],
+    [
+     "inky",
+     "Yes! Plan, practise, look at your audience, speak clearly."
+    ]
+   ],
+   "scene": "🐙🎤👥",
+   "activity": {
+    "type": "order",
+    "say": "Order the steps to prepare a presentation.",
+    "items": [
+     "Choose your topic and 3 key points",
+     "Make simple cue cards",
+     "Practise aloud in front of a mirror",
+     "Present: look up, speak slowly and clearly",
+     "Invite questions at the end"
+    ],
+    "explain": "Plan, prepare, practise, present, questions."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "Good presenters…",
+     "choices": [
+      {
+       "t": "look at their audience",
+       "ok": true,
+       "why": "Eye contact builds connection."
+      },
+      {
+       "t": "read every word with head down",
+       "why": "Look up!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Cue cards should have…",
+     "choices": [
+      {
+       "t": "key words only",
+       "ok": true,
+       "why": "Not full sentences."
+      },
+      {
+       "t": "the whole speech",
+       "why": "Too much to read."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If you feel nervous…",
+     "choices": [
+      {
+       "t": "take a slow breath and smile",
+       "ok": true,
+       "why": "Nerves are normal."
+      },
+      {
+       "t": "run away",
+       "why": "Breathe, you can do it!"
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A strong opening…",
+     "choices": [
+      {
+       "t": "grabs attention with a question or fact",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "says \"um, so…\"",
+       "why": "Start strong."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Family TED talk",
+    "time": "20 min",
+    "materials": [
+     "Cue cards"
+    ],
+    "steps": [
+     "Prepare a 1-minute talk on something you love.",
+     "Practise twice.",
+     "Present to your family and take one question."
+    ]
+   },
+   "remember": "Plan, practise, look up, speak clearly."
+  },
+  {
+   "id": "english-3-27",
+   "unit": "u6",
+   "skill": "speaking",
+   "title": "Researching a question",
+   "goal": "I can research a question using more than one source and make notes.",
+   "tags": {
+    "uae": "MoE G3 English – presenting; fact and opinion in media",
+    "uk": "Y5–Y6 Spoken language – presentations, debate; research",
+    "us": "CCSS SL.4.4, W.4.7–8, RI.5.7 – presenting, research, multiple sources",
+    "cbse": "Classes 4–5 English – speaking and listening",
+    "ib": "PYP Phase 3 – research and communication skills"
+   },
+   "story": [
+    [
+     "inky",
+     "Good researchers check more than one source."
+    ],
+    [
+     "buddy",
+     "What if they disagree?"
+    ],
+    [
+     "inky",
+     "Then look for a third, trusted source! And make notes in your own words."
+    ]
+   ],
+   "scene": "🐙🔎📚",
+   "activity": {
+    "type": "order",
+    "say": "Order the research steps.",
+    "items": [
+     "Write a clear question",
+     "Find 2 or 3 trusted sources",
+     "Make notes in your own words",
+     "Check facts that disagree",
+     "Share what you found, and name your sources"
+    ],
+    "explain": "Question, sources, notes, check, share."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A trusted source is…",
+     "choices": [
+      {
+       "t": "a museum or government site, or an expert book",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "a random comment online",
+       "why": "Not reliable."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Notes should be…",
+     "choices": [
+      {
+       "t": "key words in your own words",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "copied word for word",
+       "why": "Copying is not note-making."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Why use more than one source?",
+     "choices": [
+      {
+       "t": "To check facts are right",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "To make it longer",
+       "why": "It is about accuracy."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Good research question:",
+     "choices": [
+      {
+       "t": "How do mangroves protect the coast?",
+       "ok": true,
+       "why": "Clear and researchable."
+      },
+      {
+       "t": "Mangroves?",
+       "why": "Too vague."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Mini research",
+    "time": "30 min",
+    "materials": [
+     "Books and a grown-up for online sources"
+    ],
+    "steps": [
+     "Question: How did people in the UAE get water before taps?",
+     "Find 2 sources (ask about aflaj and wells).",
+     "Make 5 notes and share them at dinner."
+    ]
+   },
+   "remember": "Ask, find trusted sources, note in my words, check, share."
+  },
+  {
+   "id": "english-3-28",
+   "unit": "u6",
+   "skill": "speaking",
+   "title": "Spotting fake news",
+   "goal": "I can check whether a story is true before sharing it.",
+   "tags": {
+    "uae": "MoE G3 English – presenting; fact and opinion in media",
+    "uk": "Y5–Y6 Spoken language – presentations, debate; research",
+    "us": "CCSS SL.4.4, W.4.7–8, RI.5.7 – presenting, research, multiple sources",
+    "cbse": "Classes 4–5 English – speaking and listening",
+    "ib": "PYP Phase 3 – research and communication skills"
+   },
+   "story": [
+    [
+     "inky",
+     "\"Camels can fly!\" says a website. Hmm…"
+    ],
+    [
+     "buddy",
+     "That can't be true!"
+    ],
+    [
+     "inky",
+     "Right. Good thinkers check: who wrote it, where else does it appear, does it make sense?"
+    ]
+   ],
+   "scene": "🐙📰🕵️",
+   "activity": {
+    "type": "scenario",
+    "say": "Should you believe and share it?",
+    "scenes": [
+     {
+      "em": "📱🦈",
+      "text": "A post says a shark was seen in a swimming pool in Dubai. No news sites mention it.",
+      "options": [
+       {
+        "t": "Check trusted news first; don't share yet",
+        "good": true,
+        "result": "Smart! If no trusted source reports it, it may be fake."
+       },
+       {
+        "t": "Share it to everyone now",
+        "good": false,
+        "result": "Sharing before checking can spread false news."
+       }
+      ]
+     },
+     {
+      "em": "🏛️📢",
+      "text": "The official UAE weather centre warns of fog tomorrow morning.",
+      "options": [
+       {
+        "t": "Trust it and take care",
+        "good": true,
+        "result": "An official, trusted source."
+       },
+       {
+        "t": "Ignore it, it's probably fake",
+        "good": false,
+        "result": "Official sources are reliable."
+       }
+      ]
+     },
+     {
+      "em": "💰🎁",
+      "text": "A pop-up says \"You won a free tablet! Enter your parent's card number.\"",
+      "options": [
+       {
+        "t": "Close it and tell a grown-up",
+        "good": true,
+        "result": "This is a scam. Never share personal details."
+       },
+       {
+        "t": "Type the card number",
+        "good": false,
+        "result": "Never! It is a trick to steal money."
+       }
+      ]
+     }
+    ]
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A good first check:",
+     "choices": [
+      {
+       "t": "Who made this and are they trustworthy?",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "Does it have many likes?",
+       "why": "Likes do not make it true."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Headlines in ALL CAPS with \"SHOCKING!\" are often…",
+     "choices": [
+      {
+       "t": "clickbait",
+       "ok": true,
+       "why": "Be careful."
+      },
+      {
+       "t": "always true",
+       "why": "Not always."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "If unsure, you should…",
+     "choices": [
+      {
+       "t": "ask a grown-up and check other sources",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "share it quickly",
+       "why": "Check first."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A photo online…",
+     "choices": [
+      {
+       "t": "can be edited or AI-made",
+       "ok": true,
+       "why": "Yes, check it."
+      },
+      {
+       "t": "is always real",
+       "why": "Photos can be changed."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Fact checkers",
+    "time": "15 min",
+    "materials": [
+     "A grown-up and a device"
+    ],
+    "steps": [
+     "Look at a news story together.",
+     "Ask: who wrote it? When? Do others report it?",
+     "Rate it: trust, check more, or don't trust."
+    ]
+   },
+   "remember": "Stop, check the source, compare, then decide."
+  },
+  {
+   "id": "english-3-29",
+   "unit": "u6",
+   "skill": "speaking",
+   "title": "Debate",
+   "goal": "I can take part in a debate politely, with reasons.",
+   "tags": {
+    "uae": "MoE G3 English – presenting; fact and opinion in media",
+    "uk": "Y5–Y6 Spoken language – presentations, debate; research",
+    "us": "CCSS SL.4.4, W.4.7–8, RI.5.7 – presenting, research, multiple sources",
+    "cbse": "Classes 4–5 English – speaking and listening",
+    "ib": "PYP Phase 3 – research and communication skills"
+   },
+   "story": [
+    [
+     "inky",
+     "In a debate, two sides argue about a question."
+    ],
+    [
+     "buddy",
+     "Do they shout?"
+    ],
+    [
+     "inky",
+     "No! They listen, take turns, give reasons and respond politely."
+    ]
+   ],
+   "scene": "🐙⚖️🗣️",
+   "activity": {
+    "type": "picker",
+    "say": "Motion: \"Homework should be banned.\" Pick 2 points FOR and 2 AGAINST.",
+    "groups": [
+     {
+      "name": "For",
+      "em": "👍",
+      "need": 2
+     },
+     {
+      "name": "Against",
+      "em": "👎",
+      "need": 2
+     }
+    ],
+    "items": [
+     {
+      "t": "More time to play and rest",
+      "group": 0
+     },
+     {
+      "t": "More time for family and hobbies",
+      "group": 0
+     },
+     {
+      "t": "Practice helps us remember",
+      "group": 1
+     },
+     {
+      "t": "Parents can see what we learn",
+      "group": 1
+     },
+     {
+      "t": "Homework is purple",
+      "group": -1,
+      "why": "That is not a reason."
+     },
+     {
+      "t": "My cat likes it",
+      "group": -1,
+      "why": "Not a relevant reason."
+     }
+    ],
+    "explain": "Good debaters give relevant reasons for their side.",
+    "max": 4
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "In a debate you should…",
+     "choices": [
+      {
+       "t": "listen and respond politely",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "interrupt loudly",
+       "why": "Respect turns."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A rebuttal is…",
+     "choices": [
+      {
+       "t": "answering the other side's point",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "agreeing with everything",
+       "why": "Rebuttal challenges a point."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Polite debate phrase:",
+     "choices": [
+      {
+       "t": "I understand your point, however…",
+       "ok": true,
+       "why": "Respectful."
+      },
+      {
+       "t": "That's stupid!",
+       "why": "Disrespectful."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A strong argument uses…",
+     "choices": [
+      {
+       "t": "evidence and examples",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "only shouting",
+       "why": "Evidence persuades."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Dinner debate",
+    "time": "20 min",
+    "materials": [
+     "None"
+    ],
+    "steps": [
+     "Pick a fun motion: Breakfast is the best meal.",
+     "Split into sides; each gives 2 reasons.",
+     "Take turns; finish with a vote."
+    ]
+   },
+   "remember": "Listen, take turns, give reasons, respond politely."
+  },
+  {
+   "id": "english-3-30",
+   "unit": "u6",
+   "skill": "speaking",
+   "title": "Reading like a writer",
+   "goal": "I can notice the tricks good authors use and borrow them.",
+   "tags": {
+    "uae": "MoE G3 English – presenting; fact and opinion in media",
+    "uk": "Y5–Y6 Spoken language – presentations, debate; research",
+    "us": "CCSS SL.4.4, W.4.7–8, RI.5.7 – presenting, research, multiple sources",
+    "cbse": "Classes 4–5 English – speaking and listening",
+    "ib": "PYP Phase 3 – research and communication skills"
+   },
+   "story": [
+    [
+     "inky",
+     "Great writers read A LOT and borrow good ideas."
+    ],
+    [
+     "buddy",
+     "Is that copying?"
+    ],
+    [
+     "inky",
+     "No — borrowing a technique, not the words. Like a chef learning a recipe!"
+    ]
+   ],
+   "scene": "🐙📚✨",
+   "activity": {
+    "type": "match",
+    "say": "Match each technique to its example.",
+    "pairs": [
+     [
+      "cliffhanger",
+      "Then the lights went out…"
+     ],
+     [
+      "short sentence for tension",
+      "Silence."
+     ],
+     [
+      "rhetorical question",
+      "Who could resist a fresh mango?"
+     ],
+     [
+      "rule of three",
+      "It was hot, dusty and endless."
+     ]
+    ],
+    "explain": "Writers use techniques on purpose."
+   },
+   "practice": [
+    {
+     "type": "choice",
+     "q": "A cliffhanger makes readers…",
+     "choices": [
+      {
+       "t": "want to read on",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "stop reading",
+       "why": "It hooks them."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "A rhetorical question…",
+     "choices": [
+      {
+       "t": "does not need an answer",
+       "ok": true,
+       "why": "It makes readers think."
+      },
+      {
+       "t": "must be answered",
+       "why": "It is for effect."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "\"Borrowing\" a technique means…",
+     "choices": [
+      {
+       "t": "using the idea in your own words",
+       "ok": true,
+       "why": "Yes."
+      },
+      {
+       "t": "copying sentences",
+       "why": "That is copying."
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Best way to improve writing?",
+     "choices": [
+      {
+       "t": "Read widely and write often",
+       "ok": true,
+       "why": "Yes!"
+      },
+      {
+       "t": "Never read",
+       "why": "Reading feeds writing."
+      }
+     ]
+    }
+   ],
+   "home": {
+    "title": "Magpie book",
+    "time": "ongoing",
+    "materials": [
+     "A small notebook"
+    ],
+    "steps": [
+     "Start a \"magpie book\" of great words and sentences you read.",
+     "Add 3 this week.",
+     "Use one in your own writing."
+    ]
+   },
+   "remember": "Read like a writer: notice techniques and use them."
+  }
+ ]
+}
