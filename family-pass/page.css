@@ -1,0 +1,11 @@
+@import url('../fonts/fonts.css');
+:root{--ink:#1f2433;--mute:#5d6478;--line:#e6eaf2;--teal:#14b8a6;--gold:#f08c00}
+*{box-sizing:border-box}body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:#f6f8fc;line-height:1.6;font-size:17px}
+header{background:linear-gradient(135deg,#5b3df5,#14b8a6);color:#fff;padding:40px 20px 56px;text-align:center}
+header h1{font-family:'Baloo 2',Nunito,sans-serif;font-size:40px;line-height:1.1;margin:8px 0}header p{max-width:620px;margin:0 auto;font-size:19px;opacity:.95}
+main{max-width:860px;margin:-32px auto 40px;padding:0 16px}.card{background:#fff;border-radius:20px;padding:22px 24px;box-shadow:0 6px 24px rgba(30,40,80,.08);margin-bottom:18px}
+h2{font-family:'Baloo 2',Nunito,sans-serif;font-size:26px;margin:0 0 8px}h3{margin:16px 0 4px}a{color:#2f5ea8}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}.plan{border:2px solid var(--line);border-radius:18px;padding:18px;text-align:center}
+.plan.best{border-color:var(--gold)}.plan b{display:block;font-size:20px}.plan .price{font-family:'Baloo 2',sans-serif;font-size:34px;font-weight:800}.plan small{color:var(--mute)}
+table{width:100%;border-collapse:collapse;margin-top:8px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--mute)}
+.draft{background:#fff3d6;color:#7a4a00;border-radius:12px;padding:10px 14px;font-size:15px;margin-bottom:18px}.mute{color:var(--mute)}footer{text-align:center;font-size:14px;color:var(--mute);padding:0 16px 40px}footer a{margin:0 8px}

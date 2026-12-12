@@ -4,8 +4,8 @@
 (function () {
   'use strict';
   var CM = window.CM;
-  var VERSION = '2.1.0';
-  var KEY = 'curiousMinds.v1';
+  var VERSION = '2.2.0';
+  var KEY = window.CMProfiles ? CMProfiles.keyFor('curiousMinds.v1') : 'curiousMinds.v1'; // each child on the device has their own key (profiles.js)
   var TEST = !!window.CM_TEST;
   var TRACK = 30; // lessons per band file
 
@@ -75,6 +75,12 @@
   function whyIdFor(band, p) { return p >= 180 ? null : 'why-' + band + '-' + pad(p + 1, 3); }
   function moduleInfo(m) { return CM.moduleById(m) || CM.MODULES[0]; }
   var BAND_LABEL = { 1: '4–6', 2: '7–8', 3: '9–10' };
+
+  // =============== Family Pass (pass.js): the free version has 10 lessons in each module; replays stay free ===============
+  var FP = window.FamilyPass || { locked: function () { return false; }, has: function () { return false; }, settingsCard: function () { return null; }, badge: function () { return ''; }, lockScreen: function () {} };
+  var FREE_LESSONS = 10;
+  function moduleDoneCount(m) { var n = 0; Object.keys(state.done).forEach(function (id) { var p = parseId(id); if (p && p.m === m && state.done[id]) n++; }); return n; }
+  function lessonLocked(id) { if (!FP.locked()) return false; var p = parseId(id); return !!p && !state.done[id] && moduleDoneCount(p.m) >= FREE_LESSONS; }
 
   var content = {};   // file -> data
   var loading = {};   // file -> promise
@@ -280,6 +286,11 @@
   function alive(tok) { return tok === cur.token; }
   function go(name, arg, opts) {
     opts = opts || {};
+    if (name === 'lesson' && arg && lessonLocked(arg.id)) {
+      var lm = parseId(arg.id);
+      FP.lockScreen({ what: 'More ' + moduleInfo(lm.m).name + ' lessons', say: function (t) { speak(t); }, done: function (ok) { if (ok && !lessonLocked(arg.id)) go(name, arg, opts); } });
+      return;
+    }
     cur.leave.forEach(function (f) { try { f(); } catch (e) {} });
     closeOverlay(); stopSpeech();
     var tok = cur.token + 1;
@@ -482,7 +493,7 @@
         h('button', { class: 'btn alt', text: 'Copy', onclick: function () { copyText(full); } })]),
       h('p', {}, [h('button', { class: 'btn small alt', text: 'Close', onclick: closeOverlay })])]);
   }
-  function shareApp() { shareText('Curious Minds', 'Curious Minds: a free daily learning app for children aged 4 to 10. Reading, maths, Arabic, science, UAE and world studies, art, music, money, coding, AI and more. No sign-up, no ads, works offline.', appUrl()); }
+  function shareApp() { shareText('Curious Minds', 'Curious Minds: a daily learning app for children aged 4 to 10, free to start. Reading, maths, Arabic, science, UAE and world studies, art, music, money, coding, AI and more. No sign-up, no ads, works offline.', appUrl()); }
   function copyText(t) {
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { toast('Copied!'); }, function () { toast('Press and hold the text to copy it.'); });
     else toast('Press and hold the text to copy it.');
@@ -604,8 +615,19 @@
   };
 
   // =============== Home: Today ===============
+  function whoPicker() {
+    CMProfiles.markChosen();
+    var row = h('div', { class: 'buddies', style: 'display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:12px' });
+    CMProfiles.list().forEach(function (k) {
+      var pr = k.profile || { name: 'New child' }, bd = BUDDIES.filter(function (b) { return b.id === pr.buddy; })[0];
+      row.appendChild(h('button', { class: 'buddy' + (k.active ? ' sel' : ''), onclick: function () { if (k.active) { closeOverlay(); speak('Hi ' + pr.name + '!'); } else { save(); CMProfiles.switchTo(k.id); } } },
+        [h('span', { class: 'em', style: 'font-size:44px', text: bd ? bd.em : '🧒' }), h('b', { text: pr.name })]));
+    });
+    setTimeout(function () { modal([h('h2', { class: 'center-text', text: 'Who is learning today?' }), row]); speak('Who is learning today?'); }, 0);
+  }
   SCREENS.home = function (arg, tok) {
     if (!state.profile) return go('welcome', null, { noPush: true });
+    if (window.CMProfiles && CMProfiles.count() > 1 && !CMProfiles.chosen()) whoPicker();
     if (!state.placed) { state.placed = { day: today(), skipped: true }; CM.LESSON_MODULES.forEach(function (m) { if (state.pos[m] == null) state.pos[m] = (ageBand() - 1) * TRACK; }); save(); }
     cur.parent = null;
     var b = buddy(), t = today(), plan = todayPlan(), lg = state.log[t] || { lessons: [], why: null, review: false };
@@ -642,7 +664,7 @@
       plan.ids.forEach(function (id, i) {
         var m = plan.modules[i], mi = moduleInfo(m), isDone = (lg.lessons || []).indexOf(id) >= 0;
         total++; if (isDone) doneCount++;
-        var c = card({ em: mi.em, kicker: 'Lesson ' + (i + 1) + ' · ' + mi.name, title: (lessonOf(id) || {}).title || 'Loading…', sub: 'Level ' + BAND_LABEL[parseId(id).band] + ' · lesson ' + parseId(id).n + ' of 30', color: mi.color, done: isDone, onclick: function () { go('lesson', { id: id }); } });
+        var c = card({ em: mi.em, kicker: 'Lesson ' + (i + 1) + ' · ' + mi.name + (lessonLocked(id) ? ' · ⭐ Pass' : ''), title: (lessonOf(id) || {}).title || 'Loading…', sub: 'Level ' + BAND_LABEL[parseId(id).band] + ' · lesson ' + parseId(id).n + ' of 30', color: mi.color, done: isDone, onclick: function () { go('lesson', { id: id }); } });
         cards.appendChild(c);
         if (i === 0 && rt.move) { var mv = CMR.moveFor(t); routineCard({ em: mv.em, kicker: 'Move break · 1 min', title: mv.t, sub: 'Wake up your body and brain', color: '#22a35a', onclick: function () { go('move'); } }, !!lg.move); }
         loadFile(parseId(id).file).then(function (r) {
@@ -1317,6 +1339,26 @@
         var n = nameIn.value.trim().replace(/[<>{}]/g, ''); if (n) state.profile.name = n;
         state.profile.age = +ageSel.value; state.profile.buddy = budSel.value; replan(); save(); toast('Saved'); } })]),
       h('p', { class: 'small muted', text: 'Name, age and buddy are shared by every module, the Music Studio too. Age sets the level of the daily why questions and the start of the routines; levels of each module are set below.' })]);
+    // Family Pass (only shown once the pass is in use, or in preview)
+    var fpc = FP.settingsCard(); if (fpc) { fpc.classList.add('panel'); set.appendChild(fpc); }
+    // Children on this device (profiles.js)
+    if (window.CMProfiles) {
+      var kidsBox = h('div');
+      var drawKids = function () {
+        kidsBox.innerHTML = '';
+        CMProfiles.list().forEach(function (k) {
+          var pr = k.profile || { name: 'New child' }, bd = BUDDIES.filter(function (b) { return b.id === pr.buddy; })[0];
+          kidsBox.appendChild(h('div', { class: 'row', style: 'gap:10px;align-items:center;margin:8px 0' }, [h('span', { style: 'font-size:28px', text: bd ? bd.em : '🧒' }),
+            h('b', { style: 'flex:1', text: pr.name + (k.active ? ' (using the app now)' : '') }),
+            k.active ? null : h('button', { class: 'btn small', text: 'Switch', onclick: function () { save(); CMProfiles.switchTo(k.id); } }),
+            k.active ? null : h('button', { class: 'btn small alt', text: 'Remove', onclick: function () {
+              confirmBox('Remove ' + pr.name + ' and all their progress from this device? This cannot be undone.', 'Remove').then(function (ok) { if (ok) { CMProfiles.remove(k.id); drawKids(); } }); } })]));
+        });
+      };
+      drawKids();
+      panel('👧🧒 Children on this device', [h('p', { class: 'small muted', text: 'Each child has their own lessons, stickers and Music Studio progress. When there is more than one child, the app asks who is learning when it opens.' }),
+        kidsBox, h('button', { class: 'btn small green', text: '➕ Add a child', onclick: function () { save(); CMProfiles.add(); } })]);
+    }
     // Daily routines
     var rtBox = h('div', { class: 'modsw' });
     [['checkin', '☀️ Morning check-in (feelings)'], ['facts', '⚡ Quick Facts (maths fluency)'], ['words', '🔤 Sounds and Words (phonics and reading)'], ['move', '🤸 Move break'], ['music', '🎵 Music time (3 days a week)'], ['project', '🧪 Project of the week']].forEach(function (x) {
@@ -1429,7 +1471,7 @@
   function factLevel() { if (!state.facts.level) state.facts.level = CMR.factStart(age()); return Math.max(1, Math.min(9, state.facts.level)); }
   function wordLevel() { if (!state.words.level) state.words.level = CMR.wordStart(age()); return Math.max(1, Math.min(9, state.words.level)); }
   // Music Studio (music/) keeps its own saved data; Curious Minds reads it for the plan and the grown-ups' views
-  var MUSIC_KEY = 'littleNotes.v1';
+  var MUSIC_KEY = window.CMProfiles ? CMProfiles.keyFor('littleNotes.v1') : 'littleNotes.v1';
   function musicState() { try { return JSON.parse(localStorage.getItem(MUSIC_KEY)) || null; } catch (e) { return null; } }
   function musicDone(d) { var m = musicState(); return !!(m && m.log && m.log[d]); }
   function musicStats() {
