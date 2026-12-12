@@ -1,0 +1,14 @@
+# Recorded voices for Curious Minds
+
+Every fixed line in the lessons is recorded in advance with Kokoro (free, open source, Apache-2.0), one voice per character.
+The recordings never include the child's name: lines like "Well done, {name}!" are recorded as "Well done!".
+
+- `harvest-cm.cjs` collects the sentences from `content/` and the app code into `cm-lines.json`, with a speaker and a batch (tier):
+  0 = app lines, 1 = lessons 1–3 of every module and the first 2 weeks of "why", 2 = lessons 4–10 and more "why", 3 = the rest.
+- `cm-voices.json` says which Kokoro voice each character uses.
+- `gen2.py` records the lines (skips any already recorded). `manifest.py` writes `voice/manifest.json`.
+- `.github/workflows/voice.yml` does the recording on GitHub's free runners in 20 parts. To run it, put the highest batch number
+  to record in `tools/voice/run.txt` and push. The recordings are added to `voice/` by the workflow.
+- `sfx.py` makes the sound effects in `sfx/`.
+
+Run again after lessons change: `node tools/voice/harvest-cm.cjs . tools/voice/cm-lines.json`, then bump `run.txt`.

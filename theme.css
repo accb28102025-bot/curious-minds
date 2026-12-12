@@ -269,3 +269,17 @@ body.has-tabbar .tabbar { display: flex; position: fixed; z-index: 40; left: 50%
 .stickhero { background: linear-gradient(135deg, #ffb703, #ff7a59 60%, #ff4d8d); }
 .lesson .top .progress { flex-basis: 34%; }
 .top h1:first-child { padding-left: 4px; }
+
+/* v2.3 drawn characters: blink on their own, mouth moves while talking */
+.avatar.hasface, .hero-buddy .face.drawn { font-size: 0; overflow: hidden; }
+.avatar .cmface, .hero-buddy .cmface, .buddy .face.drawn .cmface { width: 100%; height: 100%; display: block; }
+.hero-buddy .face.drawn { width: 88%; height: 88%; display: block; }
+.buddy .face.drawn { width: 64px; height: 64px; display: block; margin: 0 auto 4px; }
+.cmface .lid { animation: cmblink 5.2s infinite; animation-delay: var(--bd, 0s); }
+@keyframes cmblink { 0%, 93%, 100% { transform: scaleY(0); } 95.5% { transform: scaleY(1); } }
+.talk .cmface .m-open, .cmface.talking .m-open { animation: cmtalk .17s ease-in-out infinite alternate; }
+.talk .cmface .m-shut, .cmface.talking .m-shut { opacity: 0; }
+@keyframes cmtalk { from { transform: scaleY(.2); } to { transform: scaleY(1); } }
+.cmface .antenna { animation: cmglow 1.6s ease-in-out infinite alternate; }
+@keyframes cmglow { to { fill: #ffd23f; } }
+@media (prefers-reduced-motion: reduce) { .cmface .antenna { animation: none; } }

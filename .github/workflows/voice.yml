@@ -1,0 +1,70 @@
+# Records the Curious Minds voice lines with Kokoro (free, open source) on GitHub's runners, in 20 parts,
+# then adds the clips and voice/manifest.json to the branch. Started by a push that changes tools/voice/run.txt.
+name: Record voices
+on:
+  push:
+    paths: ['tools/voice/run.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: voice-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/voice
+            voice
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Kokoro
+        run: |
+          pip install kokoro-onnx==0.6.1 soundfile
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          mkdir -p ~/tts
+          curl -sSfL -o ~/tts/kokoro.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSfL -o ~/tts/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: Record part ${{ matrix.shard }}
+        env:
+          MODEL_DIR: /home/runner/tts
+          SKIP_DIR: voice
+        run: |
+          mkdir -p new
+          timeout 19800 python tools/voice/gen2.py tools/voice/cm-lines.json new tools/voice/cm-voices.json ${{ matrix.shard }} 20 0 "$(cat tools/voice/run.txt)" || echo "stopped early; the rest is recorded next run"
+          ls new | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.shard }}
+          path: new/*.mp3
+          if-no-files-found: ignore
+          retention-days: 3
+  collect:
+    needs: record
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          merge-multiple: true
+          path: voice
+      - name: Write the manifest and commit
+        run: |
+          python tools/voice/manifest.py tools/voice/cm-lines.json voice
+          git config user.name "voice-recorder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voice
+          git commit -m "Recorded voices: $(ls voice/*.mp3 | wc -l) clips" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && exit 0; sleep $((i*10)); done
+          exit 1

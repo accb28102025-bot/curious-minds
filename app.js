@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var CM = window.CM;
-  var VERSION = '2.2.0';
+  var VERSION = '2.3.0';
   var KEY = window.CMProfiles ? CMProfiles.keyFor('curiousMinds.v1') : 'curiousMinds.v1'; // each child on the device has their own key (profiles.js)
   var TEST = !!window.CM_TEST;
   var TRACK = 30; // lessons per band file
@@ -56,6 +56,16 @@
   function who(k) {
     if (k === 'buddy' || !k) { var b = buddy(); return { name: b.name, em: b.em, color: b.color, label: '#0f8a7e', pitch: 1.3, rate: 1.03 }; }
     return CM.CAST[k] || CM.CAST.curio;
+  }
+  // drawn faces (faces.js); the emoji stays as a fallback
+  function faceKey(k) { return !k || k === 'buddy' ? buddy().id : CM.CAST[k] ? k : 'curio'; }
+  function faceEl(key, em, tag) {
+    var f = window.CMFaces && CMFaces.svg(key), el = h(tag || 'span', { class: 'face' + (f ? ' drawn' : '') });
+    if (f) el.innerHTML = f; else el.textContent = em; return el;
+  }
+  function setFace(av, k, ww) {
+    var f = window.CMFaces && CMFaces.svg(faceKey(k));
+    if (f) { av.innerHTML = f; av.classList.add('hasface'); } else { av.textContent = ww.em; av.classList.remove('hasface'); }
   }
   function textCtx(extra) { return Object.assign({ name: childName(), buddy: buddy().name, cur: state.settings.cur }, extra || {}); }
   function fill(t) { return CM.fillText(t, textCtx()); }
@@ -142,6 +152,7 @@
   }
   function confetti() {
     if (TEST) return;
+    if (window.Celebrate) { Celebrate.confetti({ n: 110 }); setTimeout(function () { Celebrate.confetti({ n: 70, from: { x: innerWidth / 2, y: innerHeight * 0.4 } }); }, 200); return; }
     var em = ['⭐', '✨', '🎉', '💡', '🎈', '🌟'];
     for (var i = 0; i < 24; i++) (function () {
       var c = h('div', { class: 'confetti', text: pick(em), style: 'left:' + Math.random() * 100 + 'vw;animation-delay:' + Math.random() * .6 + 's' });
@@ -163,6 +174,7 @@
       if (!AC) return null;
       try { actx = new AC(); } catch (e) { return null; }
       master = actx.createGain(); master.gain.value = state.settings.sound; master.connect(actx.destination);
+      loadFx();
     }
     if (actx.state === 'suspended') try { actx.resume(); } catch (e) {}
     return actx;
@@ -174,11 +186,28 @@
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || 0.25, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g); g.connect(master); o.start(t); o.stop(t + dur + 0.05);
   }
+  // Recorded sound effects (sfx/*.mp3, made for these apps); the tones below are the fallback until they load
+  var FXBUF = {}, fxAsked = false;
+  function loadFx() {
+    if (fxAsked || TEST || !actx || typeof fetch !== 'function') return; fxAsked = true;
+    ['tap', 'pop', 'good', 'bad', 'star', 'coin', 'whoosh', 'done', 'win', 'chest'].forEach(function (n) {
+      fetch('sfx/' + n + '.mp3').then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (b) {
+        if (b) return new Promise(function (res, rej) { actx.decodeAudioData(b, res, rej); });
+      }).then(function (buf) { if (buf) FXBUF[n] = buf; }).catch(function () {});
+    });
+  }
+  function fx(n, vol) {
+    var c = audio(); if (!c) return false; loadFx();
+    var b = FXBUF[n]; if (!b) return false;
+    try { var s = c.createBufferSource(), g = c.createGain(); g.gain.value = vol == null ? 1 : vol; s.buffer = b; s.connect(g); g.connect(master); s.start(); return true; } catch (e) { return false; }
+  }
   var SFX = {
-    tap: function () { tone(660, 0.07, 0, 'triangle', 0.12); },
-    good: function () { var c = audio(); if (!c) return; tone(784, 0.18, c.currentTime, 'sine', 0.22); tone(1047, 0.3, c.currentTime + 0.1, 'sine', 0.2); },
-    bad: function () { var c = audio(); if (!c) return; tone(247, 0.22, c.currentTime, 'triangle', 0.16); tone(208, 0.3, c.currentTime + 0.12, 'triangle', 0.14); },
-    done: function () { var c = audio(); if (!c) return; [523, 659, 784, 1047].forEach(function (f, i) { tone(f, 0.45, c.currentTime + i * 0.09, 'sine', 0.2); }); }
+    tap: function () { if (fx('tap', 0.7)) return; tone(660, 0.07, 0, 'triangle', 0.12); },
+    star: function () { if (!fx('star', 0.8)) SFX.good(); }, coin: function () { if (!fx('coin', 0.8)) SFX.good(); },
+    whoosh: function () { fx('whoosh', 0.6); }, pop: function () { if (!fx('pop', 0.7)) SFX.tap(); },
+    good: function () { if (fx('good', 0.85)) return; var c = audio(); if (!c) return; tone(784, 0.18, c.currentTime, 'sine', 0.22); tone(1047, 0.3, c.currentTime + 0.1, 'sine', 0.2); },
+    bad: function () { if (fx('bad', 0.7)) return; var c = audio(); if (!c) return; tone(247, 0.22, c.currentTime, 'triangle', 0.16); tone(208, 0.3, c.currentTime + 0.12, 'triangle', 0.14); },
+    done: function () { if (fx('done', 0.9)) return; var c = audio(); if (!c) return; [523, 659, 784, 1047].forEach(function (f, i) { tone(f, 0.45, c.currentTime + i * 0.09, 'sine', 0.2); }); }
   };
 
   // =============== Voice ===============
@@ -226,42 +255,75 @@
   function splitSentences(t) { return (t.match(/[^.!?]+[.!?]*\s*/g) || [t]).map(function (s) { return s.trim(); }).filter(Boolean); }
   function stopSpeech() {
     speakToken++; if (synth) try { synth.cancel(); } catch (e) {}
+    stopClip();
     document.querySelectorAll('.avatar.talk').forEach(function (a) { a.classList.remove('talk'); });
   }
+  // ---------- Recorded natural voices (v2.3) ----------
+  // Fixed lines are recorded in advance with a natural voice (Kokoro, free and open source), one voice per character.
+  // voice/manifest.json maps "speaker|sentence" (the child's name kept as {name}) to an mp3. The recordings leave the
+  // name out, so nothing personal is ever in the audio. Any sentence with no recording uses the device voice.
+  var VOICE_BASE = 'voice/', VMAN = null, vAud = null, vStop = null;
+  if (!TEST && typeof fetch === 'function') fetch(VOICE_BASE + 'manifest.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { VMAN = j; }).catch(function () {});
+  function vnorm(t) { return String(t).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').split(/\s+/).join(' ').trim().toLowerCase(); }
+  function voiceKey(k) { return !k || k === 'buddy' ? 'buddy' : CM.CAST[k] ? k : 'curio'; }
+  function recOn() { return !!VMAN && state.settings.recVoice !== false; }
+  function clipFor(vk, s) { return VMAN ? VMAN[vk + '|' + vnorm(s)] || null : null; }
+  function playClip(clip) {
+    return new Promise(function (res) {
+      if (!vAud) { vAud = new Audio(); vAud.preload = 'auto'; }
+      var a = vAud, fin = false, g = setTimeout(function () { end(true); }, 30000);
+      function end(ok) { if (fin) return; fin = true; clearTimeout(g); a.onended = a.onerror = null; vStop = null; res(ok); }
+      vStop = function () { end(true); };
+      a.onended = function () { end(true); }; a.onerror = function () { end(false); };
+      a.src = VOICE_BASE + clip; a.volume = 1;
+      try { a.playbackRate = age() <= 6 ? 0.94 : 1; } catch (e) {}
+      try { var pr = a.play(); if (pr && pr.catch) pr.catch(function () { end(false); }); } catch (e) { end(false); }
+    });
+  }
+  function stopClip() { if (vAud) try { vAud.pause(); } catch (e) {} if (vStop) vStop(); }
   // speak(text, whoKey) -> promise when finished. Text may hold tokens; they are read as words.
   function speak(text, whoKey) {
     var token = ++speakToken, w = who(whoKey);
     if (synth) try { synth.cancel(); } catch (e) {}
+    stopClip();
     var said = CM.speechText(text, textCtx());
     function done() { if (token === speakToken) document.querySelectorAll('.avatar.talk').forEach(function (a) { a.classList.remove('talk'); }); }
     if (!said) return Promise.resolve().then(done);
-    if (!synth || (!voices.length && !synth.getVoices().length)) return wait(Math.min(6000, 400 + said.length * 55)).then(done);
-    var v = chosenVoice(), av = arabicVoice();
-    return speechParts(said).reduce(function (p, part) {
+    var rec = recOn(), hasSynth = !!synth && !!(voices.length || synth.getVoices().length);
+    if (!rec && !hasSynth) return wait(Math.min(6000, 400 + said.length * 55)).then(done);
+    var keyed = rec ? CM.speechText(text, textCtx({ name: '{name}' })) : said, nm = childName(), vk = voiceKey(whoKey);
+    var v = hasSynth ? chosenVoice() : null, av = hasSynth ? arabicVoice() : null;
+    return speechParts(keyed).reduce(function (p, part) {
       return p.then(function () {
         if (token !== speakToken) return;
-        if (part.ar && !av) return; // no Arabic voice on this device: the Arabic stays on screen
-        var s = part.t;
-        return new Promise(function (res) {
-          var u = new SpeechSynthesisUtterance(s);
-          if (part.ar) { u.voice = av; u.lang = av.lang; }
-          else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
-          var q = /\?$/.test(s);
-          u.pitch = part.ar ? 1 : Math.max(0.1, Math.min(2, (w.pitch || 1) + (q ? 0.08 : 0)));
-          u.rate = (w.rate || 1) * (age() <= 6 ? 0.92 : 0.98) * (part.ar ? 0.85 : 1);
-          var finished = false, guardT = setTimeout(function () { fin(); }, 1500 + s.length * 110);
-          function fin() { if (finished) return; finished = true; clearTimeout(guardT); setTimeout(res, TEST ? 0 : (q ? 320 : 240)); }
-          u.onend = fin;
-          u.onerror = function (e) { if (v && e && e.error && e.error !== 'interrupted' && e.error !== 'canceled' && /synthesis|voice|network|not-allowed/.test(e.error)) badVoices[v.name] = 1; fin(); };
-          try { synth.speak(u); } catch (e) { fin(); }
-        });
+        var s = part.t.replace(/\{name\}/g, nm), q = /\?$/.test(s);
+        var clip = rec && !part.ar ? clipFor(vk, part.t) : null;
+        if (window.__voiceLog) window.__voiceLog.push([vk, part.t, !!clip]);
+        if (clip) return playClip(clip).then(function (ok) { if (token !== speakToken) return; return ok ? wait(q ? 260 : 160) : device(); });
+        return device();
+        function device() {
+          if (!hasSynth) return wait(Math.min(6000, 400 + s.length * 55));
+          if (part.ar && !av) return; // no Arabic voice on this device: the Arabic stays on screen
+          return new Promise(function (res) {
+            var u = new SpeechSynthesisUtterance(s);
+            if (part.ar) { u.voice = av; u.lang = av.lang; }
+            else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
+            u.pitch = part.ar ? 1 : Math.max(0.1, Math.min(2, (w.pitch || 1) + (q ? 0.08 : 0)));
+            u.rate = (w.rate || 1) * (age() <= 6 ? 0.92 : 0.98) * (part.ar ? 0.85 : 1);
+            var finished = false, guardT = setTimeout(function () { fin(); }, 1500 + s.length * 110);
+            function fin() { if (finished) return; finished = true; clearTimeout(guardT); setTimeout(res, TEST ? 0 : (q ? 320 : 240)); }
+            u.onend = fin;
+            u.onerror = function (e) { if (v && e && e.error && e.error !== 'interrupted' && e.error !== 'canceled' && /synthesis|voice|network|not-allowed/.test(e.error)) badVoices[v.name] = 1; fin(); };
+            try { synth.speak(u); } catch (e) { fin(); }
+          });
+        }
       });
     }, Promise.resolve()).then(done);
   }
   // Speech bubble: avatar, name, text, say-again
   function Bubble(whoKey) {
     var w = who(whoKey);
-    var av = h('div', { class: 'avatar', text: w.em, style: 'background:' + w.color });
+    var av = h('div', { class: 'avatar', style: 'background:' + w.color }); setFace(av, whoKey, w);
     var name = h('div', { class: 'who', text: w.name, style: 'color:' + w.label });
     var txt = h('div', { class: 'txt' });
     var last = { t: '', k: whoKey };
@@ -271,7 +333,7 @@
       el: el,
       set: function (t, k) {
         k = k || whoKey; var ww = who(k);
-        av.textContent = ww.em; av.style.background = ww.color; name.textContent = ww.name; name.style.color = ww.label;
+        setFace(av, k, ww); av.style.background = ww.color; name.textContent = ww.name; name.style.color = ww.label;
         txt.innerHTML = ''; txt.appendChild(R(t)); last = { t: t, k: k };
       },
       say: function (t, k) { self.set(t, k); av.classList.add('talk'); return speak(t, k || whoKey); }
@@ -552,7 +614,7 @@
       BUDDIES.forEach(function (b) {
         g.appendChild(h('button', { class: 'buddy', onclick: function () {
           data.buddy = b.id; g.querySelectorAll('.buddy').forEach(function (x) { x.classList.remove('sel'); }); this.classList.add('sel');
-          SFX.good(); start.disabled = false; } }, [h('span', { class: 'em', text: b.em }), b.name]));
+          SFX.good(); start.disabled = false; } }, [faceEl(b.id, b.em), b.name]));
       });
       panel.appendChild(g);
       start = h('button', { class: 'btn green', text: 'Next ➡️', disabled: 'disabled', onclick: function () {
@@ -639,7 +701,7 @@
       h('div', { class: 'sky', 'aria-hidden': 'true' }, [h('i', { class: 'sun' }), h('i', { class: 'cloud c1' }), h('i', { class: 'cloud c2' }), h('i', { class: 'cloud c3' }), h('i', { class: 'hill h1' }), h('i', { class: 'hill h2' })]),
       h('div', { class: 'hero-top' }, [h('div', { class: 'brand' }, [h('span', { class: 'brand-mark', text: '💡' }), h('b', { text: 'Curious Minds' })]), holdButton('Grown-ups', function () { go('grown'); })]),
       h('div', { class: 'hello' }, [
-        h('div', { class: 'hero-buddy', style: '--b:' + b.color }, [h('span', { text: b.em })]),
+        h('div', { class: 'hero-buddy', style: '--b:' + b.color }, [faceEl(b.id, b.em)]),
         h('div', { class: 'grow' }, [h('div', { class: 'big', text: greeting() + ', ' + childName() + '!' }), h('div', { class: 'muted', text: fmtDay(t, { weekday: 'long', day: 'numeric', month: 'long' }) })]),
         ring]),
       h('div', { class: 'chips' }, [
@@ -1420,7 +1482,10 @@
       : /Android/i.test(ua) ? 'Android: Settings → search "Text-to-speech" → Preferred engine "Speech Services by Google" → Install voice data → English. Then reopen Curious Minds.'
       : /Edg\//.test(ua) ? 'Microsoft Edge already has natural voices: pick one with "Natural" or "Online" in its name.'
       : 'For the most natural voice, open Curious Minds in Microsoft Edge or Chrome, or install a better voice in your computer\'s speech settings.';
-    panel('🗣️ Voice and sound', [!synth ? h('p', { class: 'muted', text: 'This browser can\'t read aloud. Text still shows in the speech bubbles.' }) : h('label', { text: 'Reading voice' }), synth ? vSel : null,
+    var recBox = h('input', { type: 'checkbox', style: 'width:auto;min-height:auto;margin-right:8px' }); recBox.checked = state.settings.recVoice !== false;
+    recBox.addEventListener('change', function () { state.settings.recVoice = recBox.checked; save(); speak('Hello {name}! I\'m {buddy}. Let\'s learn something amazing!', 'buddy'); });
+    var recRow = h('label', { class: 'small', style: 'display:flex;align-items:center;margin:4px 0 12px' }, [recBox, document.createTextNode('Natural recorded voices (recommended). Lines without a recording use the voice below.')]);
+    panel('🗣️ Voice and sound', [recRow, !synth ? h('p', { class: 'muted', text: 'This browser can\'t read aloud. Text still shows in the speech bubbles.' }) : h('label', { text: 'Reading voice' }), synth ? vSel : null,
       synth ? h('div', { style: 'margin-top:10px' }, [h('button', { class: 'btn small alt', text: '▶ Test voice', onclick: function () { speak('Hello {name}! I\'m {buddy}. Let\'s learn something amazing!', 'buddy'); } })]) : null,
       h('p', { class: 'small muted', style: 'margin-top:10px', text: '💡 Better voice: ' + tip }),
       h('label', { text: 'Sound effects volume' }), vol]);
