@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var CM = window.CM;
-  var VERSION = '2.0.0';
+  var VERSION = '2.1.0';
   var KEY = 'curiousMinds.v1';
   var TEST = !!window.CM_TEST;
   var TRACK = 30; // lessons per band file
@@ -287,8 +287,27 @@
     root.innerHTML = '';
     if (!opts.noPush && name !== 'home' && name !== 'welcome') try { history.pushState({ s: name }, ''); } catch (e) {}
     (SCREENS[name] || SCREENS.home)(arg, tok);
+    if (alive(tok)) navBar(cur.name);
     try { window.scrollTo(0, 0); } catch (e) {}
   }
+  // Bottom tab bar (phone) / side rail (wide screens) on the main screens
+  var TABS = [['home', '🏠', 'Today'], ['modules', '🗺️', 'Learn'], ['music', '🎵', 'Music'], ['project', '🧪', 'Projects'], ['stickers', '🏅', 'Stickers']];
+  var TAB_OF = { home: 'home', modules: 'modules', module: 'modules', project: 'project', stickers: 'stickers' };
+  var tabbar = null;
+  function navBar(name) {
+    if (!tabbar) {
+      tabbar = h('nav', { class: 'tabbar', 'aria-label': 'Main' }, [h('div', { class: 'tb-brand', 'aria-hidden': 'true' }, [h('span', { class: 'tb-logo', text: '💡' }), h('b', { text: 'Curious Minds' })])]);
+      TABS.forEach(function (t) {
+        tabbar.appendChild(h('button', { class: 'tb', 'data-s': t[0], onclick: function () { if (t[0] === 'music') return openMusic(''); if (cur.name !== t[0]) go(t[0]); else try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} } }, [
+          h('span', { class: 'ti', text: t[1] }), h('span', { class: 'tl', text: t[2] })]));
+      });
+      document.body.appendChild(tabbar);
+    }
+    var on = TAB_OF[name] || null;
+    document.body.classList.toggle('has-tabbar', !!on && !!state.profile);
+    Array.prototype.forEach.call(tabbar.querySelectorAll('.tb'), function (b) { var a = b.getAttribute('data-s') === on; b.classList.toggle('on', a); if (a) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  }
+  var BACK_SVG = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   window.addEventListener('popstate', function () {
     if (overlayEl) { closeOverlay(); try { history.pushState({ s: cur.name }, ''); } catch (e) {} return; }
     if (cur.name && cur.name !== 'home' && cur.name !== 'welcome') go(cur.parent || 'home', cur.parentArg, { noPush: true });
@@ -297,9 +316,9 @@
     opts = opts || {};
     cur.parent = parent; cur.parentArg = opts.parentArg;
     var top = h('div', { class: 'top' }, [
-      parent ? h('button', { class: 'iconbtn back', 'aria-label': 'Back', text: '⬅️', onclick: function () { go(parent, opts.parentArg, { noPush: true }); } }) : null,
+      parent && TAB_OF[cur.name] !== cur.name ? h('button', { class: 'iconbtn back', 'aria-label': 'Back', html: BACK_SVG, onclick: function () { go(parent, opts.parentArg, { noPush: true }); } }) : null,
       h('h1', { text: title }),
-      opts.right || (opts.noStars ? null : h('div', { class: 'pill', text: '⭐ ' + totalStars() }))
+      opts.right || (opts.noStars ? null : h('div', { class: 'pill star', text: '⭐ ' + totalStars() }))
     ]);
     var el = h('div', { class: 'screen ' + (opts.cls || '') }, [top]);
     if (opts.accent) el.style.setProperty('--accent', opts.accent);
@@ -327,7 +346,7 @@
   function reward(o) {
     return new Promise(function (res) {
       confetti(); SFX.done();
-      var kids = [h('div', { class: 'em', text: o.sticker || '🎉' }), h('h2', { text: o.title || 'Well done, ' + childName() + '!' })];
+      var kids = [h('div', { class: 'burst', 'aria-hidden': 'true' }, [h('i', { class: 'rays' }), h('div', { class: 'em', text: o.sticker || '🎉' })]), h('h2', { text: o.title || 'Well done, ' + childName() + '!' })];
       if (o.stars != null) kids.push(h('div', { class: 'bigstars', html: starsHtml(o.stars) }));
       if (o.sticker) kids.push(h('p', { class: 'muted', text: 'New sticker for your book!' }));
       if (o.remember) kids.push(h('div', { class: 'remember' }, [h('span', { class: 'lbl', text: '💡 Remember!' }), R(o.remember)]));
@@ -592,12 +611,19 @@
     var b = buddy(), t = today(), plan = todayPlan(), lg = state.log[t] || { lessons: [], why: null, review: false };
     var el = h('div', { class: 'screen home' }); root.appendChild(el);
     var st = streak();
-    el.appendChild(h('div', { class: 'hello' }, [
-      h('div', { class: 'avatar', text: b.em, style: 'background:' + b.color }),
-      h('div', { class: 'grow' }, [h('div', { class: 'big', text: greeting() + ', ' + childName() + '!' }), h('div', { class: 'muted', text: fmtDay(t, { weekday: 'long', day: 'numeric', month: 'long' }) })]),
-      h('div', { class: 'pill streak', title: 'School days in a row', text: '🔥 ' + st }),
-      h('div', { class: 'pill', text: '⭐ ' + totalStars() }),
-      holdButton('Grown-ups', function () { go('grown'); })
+    var hr = new Date().getHours(), tod = hr < 12 ? 'morning' : hr < 17 ? 'day' : 'evening';
+    var ring = h('div', { class: 'ring', role: 'img' });
+    el.appendChild(h('section', { class: 'hero tod-' + tod }, [
+      h('div', { class: 'sky', 'aria-hidden': 'true' }, [h('i', { class: 'sun' }), h('i', { class: 'cloud c1' }), h('i', { class: 'cloud c2' }), h('i', { class: 'cloud c3' }), h('i', { class: 'hill h1' }), h('i', { class: 'hill h2' })]),
+      h('div', { class: 'hero-top' }, [h('div', { class: 'brand' }, [h('span', { class: 'brand-mark', text: '💡' }), h('b', { text: 'Curious Minds' })]), holdButton('Grown-ups', function () { go('grown'); })]),
+      h('div', { class: 'hello' }, [
+        h('div', { class: 'hero-buddy', style: '--b:' + b.color }, [h('span', { text: b.em })]),
+        h('div', { class: 'grow' }, [h('div', { class: 'big', text: greeting() + ', ' + childName() + '!' }), h('div', { class: 'muted', text: fmtDay(t, { weekday: 'long', day: 'numeric', month: 'long' }) })]),
+        ring]),
+      h('div', { class: 'chips' }, [
+        h('div', { class: 'chipstat streak', title: 'School days in a row' }, [h('span', { class: 'ce', text: '🔥' }), h('b', { text: String(st) }), h('span', { text: 'streak' })]),
+        h('div', { class: 'chipstat' }, [h('span', { class: 'ce', text: '⭐' }), h('b', { text: String(totalStars()) }), h('span', { text: 'stars' })]),
+        h('button', { class: 'chipstat', onclick: function () { go('stickers'); } }, [h('span', { class: 'ce', text: '🏅' }), h('b', { text: String(state.stickers.length) }), h('span', { text: 'stickers' })])])
     ]));
     var ban = installBanner(); if (ban) el.appendChild(ban);
     var bub = Bubble('buddy'); el.appendChild(bub.el);
@@ -647,20 +673,32 @@
     else if (plan.school && total && doneCount === total) bub.say(pick(['All done for today, {name}! Amazing work! 🎉', 'You finished today\'s plan! Want to explore more?']));
     else if (plan.school) bub.set(doneCount ? 'Great going! ' + (total - doneCount) + ' more to go today.' : pick(['Ready for today\'s adventure, {name}?', 'Let\'s learn something amazing today!', 'Tap a card to start, {name}!']));
     else bub.set('No school today! You can explore anything you like.');
+    setRing(ring, doneCount, total, plan.school);
+    var ex = h('div', { class: 'explore' });
+    CM.LESSON_MODULES.concat(['music']).forEach(function (m) {
+      var mi = moduleInfo(m);
+      ex.appendChild(h('button', { class: 'exp', style: '--accent:' + mi.color, onclick: function () { if (m === 'music') openMusic(''); else go('module', { m: m }); } }, [h('span', { class: 'ic', text: mi.em }), h('span', { class: 'nm', text: mi.name.replace(' and ', ' & ') })]));
+    });
+    el.appendChild(h('div', { class: 'section-title row between' }, [h('span', { text: '🧭 Explore' }), h('button', { class: 'linkbtn', text: 'See all ›', onclick: function () { go('modules'); } })]));
+    el.appendChild(ex);
     el.appendChild(h('div', { class: 'tiles' }, [
-      tile('🗺️', 'All modules', (CM.LESSON_MODULES.length + 1) + ' subjects', function () { go('modules'); }),
-      tile('🎵', 'Music Studio', 'Piano, guitar, songs', function () { openMusic(''); }),
-      tile('🧪', 'Projects', 'Big questions to explore', function () { go('project'); }),
-      tile('🔁', 'Practice', due ? due + ' to practise' : 'All clear!', function () { go('review', { n: 12 }); }, due),
-      tile('📒', 'Sticker book', state.stickers.length + ' stickers', function () { go('stickers'); })
+      tile('🔁', 'Practice', due ? due + ' to practise' : 'All clear!', function () { go('review', { n: 12 }); }, due, 't-practice'),
+      tile('🧪', 'Projects', 'Big questions', function () { go('project'); }, 0, 't-project'),
+      tile('🎵', 'Music Studio', 'Piano, guitar, songs', function () { openMusic(''); }, 0, 't-music')
     ]));
   };
+  function setRing(el, n, t, school) {
+    var pct = t ? n / t : 0, C = 2 * Math.PI * 26;
+    el.innerHTML = '<svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="26" class="rt"/><circle cx="32" cy="32" r="26" class="rf" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + (C * (1 - pct)).toFixed(1) + '"/></svg><b>' + (school ? n + '/' + t : '🌈') + '</b>';
+    el.setAttribute('aria-label', school ? n + ' of ' + t + ' done today' : 'Free day');
+    el.classList.toggle('full', school && t > 0 && n === t);
+  }
   function greeting() { var hr = new Date().getHours(); return hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening'; }
   function card(o) {
     return h('button', { class: 'card' + (o.done ? ' done' : ''), style: '--accent:' + o.color, onclick: o.onclick }, [
       h('div', { class: 'em', text: o.em }),
       h('div', { class: 'grow' }, [h('div', { class: 'k', text: o.kicker }), h('div', { class: 't', text: o.title }), o.sub ? h('div', { class: 's', text: o.sub }) : null]),
-      h('div', { class: 'tick', text: o.done ? '✅' : '▶' })]);
+      h('div', { class: 'tick', 'aria-hidden': 'true', html: o.done ? '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' : '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' })]);
   }
   function tile(em, t, s, fn, badge, cls) {
     return h('button', { class: 'tile ' + (cls || ''), onclick: fn }, [
@@ -669,27 +707,44 @@
   }
 
   // =============== All modules ===============
+  var MOD_GROUPS = [['Words and numbers', ['english', 'maths', 'arabic']], ['Science', ['physics', 'chemistry', 'biology', 'earth']], ['Our world and me', ['world', 'life', 'money', 'health', 'feelings']], ['Thinking and making', ['ai', 'coding', 'art', 'music']]];
+  function miniRing(pct) {
+    var C = 2 * Math.PI * 15;
+    return h('div', { class: 'mring', html: '<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="rt"/><circle cx="18" cy="18" r="15" class="rf" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + (C * (1 - pct)).toFixed(1) + '"/></svg>' });
+  }
   SCREENS.modules = function () {
-    var el = screen('All modules', 'home');
-    var g = h('div', { class: 'mods' }); el.appendChild(g);
-    CM.LESSON_MODULES.forEach(function (m) {
-      var mi = moduleInfo(m), p = posOf(m), off = state.settings.off.indexOf(m) >= 0;
-      var finished = p >= 3 * TRACK;
-      g.appendChild(h('button', { class: 'mod' + (off ? ' off' : ''), style: '--accent:' + mi.color, onclick: function () { go('module', { m: m }); } }, [
-        h('div', { class: 'em', text: mi.em }), h('div', { class: 't', text: mi.name }), h('div', { class: 's', text: mi.blurb }),
-        h('div', { class: 'lvl', text: finished ? 'All levels done! 🏆' : 'Ages ' + BAND_LABEL[bandOfPos(p)] + ' · lesson ' + (p % TRACK + 1) + ' of 30' }),
-        off ? h('div', { class: 'small muted', text: 'Paused by a grown-up' }) : null]));
+    var el = screen('Learn', 'home', { cls: 'modsscreen' });
+    var doneAll = 0; CM.LESSON_MODULES.forEach(function (m) { doneAll += Math.min(3 * TRACK, posOf(m)); });
+    el.appendChild(h('div', { class: 'learnhero' }, [h('div', { class: 'lh-em', text: '🗺️' }), h('div', { class: 'grow' }, [h('h2', { text: CM.LESSON_MODULES.length + 1 + ' subjects to explore' }), h('p', { text: 'Each one has 90 lessons in three levels. Tap one to see its path.' })])]));
+    MOD_GROUPS.forEach(function (gr) {
+      el.appendChild(h('div', { class: 'section-title', text: gr[0] }));
+      var g = h('div', { class: 'mods' }); el.appendChild(g);
+      gr[1].forEach(function (m) {
+        var mi = moduleInfo(m);
+        if (m === 'music') {
+          var ms = musicStats();
+          g.appendChild(h('button', { class: 'mod', style: '--accent:' + mi.color, onclick: function () { openMusic(''); } }, [
+            h('div', { class: 'em', text: mi.em }), h('div', { class: 't', text: mi.name }), h('div', { class: 's', text: mi.blurb }),
+            h('div', { class: 'lvl', text: ms.lessons ? ms.lessons + ' music lessons done' : 'Opens the studio' })]));
+          return;
+        }
+        var p = posOf(m), off = state.settings.off.indexOf(m) >= 0, finished = p >= 3 * TRACK;
+        g.appendChild(h('button', { class: 'mod' + (off ? ' off' : ''), style: '--accent:' + mi.color, onclick: function () { go('module', { m: m }); } }, [
+          p > 0 ? miniRing(Math.min(1, p / (3 * TRACK))) : null,
+          h('div', { class: 'em', text: mi.em }), h('div', { class: 't', text: mi.name }), h('div', { class: 's', text: mi.blurb }),
+          h('div', { class: 'lvl', text: finished ? 'All done! 🏆' : 'Lesson ' + (p % TRACK + 1) + ' of 30' }),
+          off ? h('div', { class: 'small muted', text: 'Paused by a grown-up' }) : null]));
+      });
     });
-    var mu = moduleInfo('music'), ms = musicStats();
-    g.appendChild(h('button', { class: 'mod', style: '--accent:' + mu.color, onclick: function () { openMusic(''); } }, [
-      h('div', { class: 'em', text: mu.em }), h('div', { class: 't', text: mu.name }), h('div', { class: 's', text: mu.blurb }),
-      h('div', { class: 'lvl', text: ms.lessons ? ms.lessons + ' music lessons done' : 'Opens the studio' })]));
   };
 
   // =============== Module skill map ===============
   SCREENS.module = function (arg, tok) {
     var m = arg.m, mi = moduleInfo(m), p = posOf(m), band = arg.band || Math.min(3, bandOfPos(p));
-    var el = screen(mi.em + ' ' + mi.name, 'modules', { accent: mi.color, cls: 'modscreen' });
+    var el = screen(mi.name, 'modules', { accent: mi.color, cls: 'modscreen' });
+    var pctAll = Math.min(1, p / (3 * TRACK));
+    el.appendChild(h('div', { class: 'modhero' }, [h('div', { class: 'mh-em', text: mi.em }), h('div', { class: 'grow' }, [h('p', { text: mi.blurb }),
+      h('div', { class: 'mh-bar' }, [h('i', { style: 'width:' + Math.round(pctAll * 100) + '%' })]), h('div', { class: 'small', text: Math.round(pctAll * 100) + '% of the whole path' })])]));
     var tabs = h('div', { class: 'tabs', role: 'tablist' });
     [1, 2, 3].forEach(function (b) { tabs.appendChild(h('button', { class: 'tab' + (b === band ? ' on' : ''), role: 'tab', 'aria-selected': String(b === band), text: 'Ages ' + BAND_LABEL[b], onclick: function () { go('module', { m: m, band: b }, { noPush: true }); } })); });
     el.appendChild(tabs);
@@ -716,7 +771,7 @@
             h('div', { class: 'lt', text: l.title }),
             s ? h('div', { class: 'stars', html: starsHtml(s) }) : isNext ? h('div', { class: 'next-tag', text: 'Next' }) : null]));
         });
-        map.appendChild(h('div', { class: 'unit' }, [h('div', { class: 'unit-h' }, [h('b', { text: u.title }), h('span', { class: 'small muted', text: (CM.SKILLS[m] || {})[u.skill] || '' })]), path]));
+        map.appendChild(h('div', { class: 'unit' }, [h('div', { class: 'unit-h' }, [h('span', { class: 'uno', text: 'Unit ' + (d.units.indexOf(u) + 1) }), h('b', { text: u.title }), h('span', { class: 'small muted', text: (CM.SKILLS[m] || {})[u.skill] || '' })]), path]));
       });
       // skills with mastery
       var sk = h('div', { class: 'panel skills' }, [h('h2', { text: '🎯 Skills at this level' })]);
@@ -1014,11 +1069,13 @@
   // =============== Sticker book ===============
   SCREENS.stickers = function () {
     var el = screen('Sticker book', 'home');
+    el.appendChild(h('div', { class: 'learnhero stickhero' }, [h('div', { class: 'lh-em', text: '🏅' }), h('div', { class: 'grow' }, [h('h2', { text: state.stickers.length + ' of ' + STICKERS.length + ' stickers' }),
+      h('div', { class: 'mh-bar' }, [h('i', { style: 'width:' + Math.round(state.stickers.length / STICKERS.length * 100) + '%' })]), h('p', { text: '⭐ ' + totalStars() + ' stars · 🔥 ' + streak() + ' day streak' })])]));
     var bub = Bubble('buddy'); el.appendChild(bub.el);
     bub.set(state.stickers.length ? 'Look at all your stickers, {name}!' : 'Finish a lesson to win your first sticker!');
     var grid = h('div', { class: 'stickers' });
     STICKERS.forEach(function (s) { var has = state.stickers.indexOf(s) >= 0; grid.appendChild(h('div', { class: 'sticker' + (has ? '' : ' empty'), text: has ? s : '?' })); });
-    el.appendChild(h('div', { class: 'panel' }, [h('h2', { text: '⭐ ' + totalStars() + ' stars · 🔥 ' + streak() + ' day streak' }), grid]));
+    el.appendChild(h('div', { class: 'panel' }, [grid]));
   };
 
   // =============== Grown-ups ===============

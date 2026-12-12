@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   var LN = window.LN;
-  var VERSION = '2.0.0';
+  var VERSION = '2.1.0';
   var KEY = 'littleNotes.v1';
 
   // =============== State ===============
@@ -543,7 +543,7 @@
     opts = opts || {};
     cur.parent = parent; cur.parentArg = opts.parentArg;
     var top = h('div', { class: 'top' }, [
-      parent ? h('button', { class: 'iconbtn', 'aria-label': 'Back', text: '⬅️', onclick: function () { go(parent, opts.parentArg, { noPush: true }); } }) : null,
+      parent ? h('button', { class: 'iconbtn back', 'aria-label': 'Back', html: '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>', onclick: function () { go(parent, opts.parentArg, { noPush: true }); } }) : null,
       h('h1', { text: title }),
       opts.noStars ? null : h('div', { class: 'pill', text: '⭐ ' + totalStars() })
     ]);
@@ -705,12 +705,16 @@
     var b = buddy();
     var el = h('div', { class: 'screen' }); root.appendChild(el);
     startMusic();
-    el.appendChild(h('div', { class: 'hello' }, [
-      h('div', { class: 'avatar', text: b.em, style: 'background:' + b.color }),
-      h('button', { class: 'btn small alt hubback', text: '🏠 All learning', 'aria-label': 'Back to Curious Minds', onclick: backToHub }),
-      h('div', { class: 'grow' }, [h('div', { class: 'big', text: '🎵 Music Studio' }), h('div', { class: 'muted', text: b.name + ' and ' + childName() + ' are ready to make music' })]),
-      h('div', { class: 'pill', text: '⭐ ' + totalStars() }),
-      holdButton('Grown-ups settings', function () { go('settings'); })
+    el.appendChild(h('section', { class: 'mhero' }, [
+      h('div', { class: 'mh-notes', 'aria-hidden': 'true' }, [h('i', { text: '♪' }), h('i', { text: '♫' }), h('i', { text: '♩' }), h('i', { text: '♬' }), h('i', { text: '♪' })]),
+      h('div', { class: 'mh-top' }, [
+        h('button', { class: 'hubback', 'aria-label': 'Back to Curious Minds', onclick: backToHub, html: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>All learning</span>' }),
+        h('div', { class: 'grow' }),
+        h('div', { class: 'pill', text: '⭐ ' + totalStars() }),
+        holdButton('Grown-ups settings', function () { go('settings'); })]),
+      h('div', { class: 'hello' }, [
+        h('div', { class: 'avatar', text: b.em, style: 'background:' + b.color }),
+        h('div', { class: 'grow' }, [h('div', { class: 'big', text: 'Music Studio' }), h('div', { class: 'muted', text: b.name + ' and ' + childName() + ' are ready to make music' })])])
     ]));
     var ban = installBanner(); if (ban) el.appendChild(ban);
     var bub = Bubble('buddy'); el.appendChild(bub.el);

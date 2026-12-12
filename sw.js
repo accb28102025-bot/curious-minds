@@ -1,10 +1,10 @@
 /* Curious Minds service worker (covers the whole app, the Music Studio in music/ too): newest version when online, cached copy when offline.
    App files live in the versioned CACHE (bump CACHE here and VERSION in app.js on each release).
    Lesson files (content/*.json) live in CONTENT, which survives releases, so offline lessons are not lost on an update. */
-var VERSION = '2.0.0';
+var VERSION = '2.1.0';
 var CACHE = 'curious-minds-' + VERSION;
 var CONTENT = 'curious-minds-content';
-var FILES = ['./', 'index.html', 'style.css', 'activities.css', 'core.js', 'activities.js', 'routines.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
+var FILES = ['./', 'index.html', 'style.css', 'activities.css', 'theme.css', 'core.js', 'activities.js', 'routines.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
   'music/', 'music/index.html', 'music/music.css', 'music/music-core.js', 'music/music.js'];
 var WAIT_MS = 4000; // slow network: show the cached copy after this long
 
