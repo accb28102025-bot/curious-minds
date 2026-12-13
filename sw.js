@@ -32,6 +32,7 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.indexOf('/little-knights/') >= 0) return; // Little Knights has its own service worker
   if (/\/voice\/packs\/[\w-]+\.vp$/.test(url.pathname)) {
     // voice packs: the saved copy at once (works offline), refreshed in the background for next time
     e.respondWith(caches.open(VOICE).then(function (c) {
