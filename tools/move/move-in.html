@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Moving your progress…</title>
+<style>body{font:18px system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;background:#f4f6fb;color:#2a2f45;text-align:center}</style></head>
+<body><p id="m">Bringing your progress across… ⭐</p>
+<script>
+/* New address of Curious Minds and Little Knights. The old page on github.io sends this device's saved progress
+   (children, lessons, stars, Family Pass) in the part of the address after #, which never leaves the device.
+   Anything this device already saved here is kept: only missing keys are added. */
+(async function () {
+  var to = new URLSearchParams(location.search).get('to') || './';
+  if (!/^\.?\/?[\w\-\/]*$/.test(to)) to = './';
+  try {
+    var h = location.hash.slice(1), json;
+    if (h) {
+      var bin = Uint8Array.from(atob(h.slice(1).replace(/-/g, '+').replace(/_/g, '/')), function (c) { return c.charCodeAt(0); });
+      if (h[0] === 'z') json = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+      else json = new TextDecoder().decode(bin);
+      var data = JSON.parse(json), n = 0;
+      Object.keys(data).forEach(function (k) { if (localStorage.getItem(k) === null) { localStorage.setItem(k, data[k]); n++; } });
+      localStorage.setItem('moved.from.github', JSON.stringify({ at: Date.now(), keys: n }));
+    }
+  } catch (e) { document.getElementById('m').textContent = 'Opening the app…'; }
+  location.replace(to);
+})();
+</script></body></html>

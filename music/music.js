@@ -6,8 +6,8 @@
 (function () {
   'use strict';
   var LN = window.LN;
-  var VERSION = '2.1.0';
-  var KEY = 'littleNotes.v1';
+  var VERSION = '2.2.0';
+  var KEY = window.CMProfiles ? CMProfiles.keyFor('littleNotes.v1') : 'littleNotes.v1'; // the child chosen in Curious Minds (profiles.js)
 
   // =============== State ===============
   function freshState() {
@@ -25,7 +25,7 @@
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   load();
   // Shared profile: name, age, buddy, voice and volume come from Curious Minds (one child profile for the whole app).
-  var CM_KEY = 'curiousMinds.v1';
+  var CM_KEY = window.CMProfiles ? CMProfiles.keyFor('curiousMinds.v1') : 'curiousMinds.v1';
   function cmState() { try { return JSON.parse(localStorage.getItem(CM_KEY)) || null; } catch (e) { return null; } }
   function syncProfile() {
     var c = cmState();
@@ -523,8 +523,17 @@
   var cur = { name: null, parent: null, leave: [], token: 0 };
   function onLeave(fn) { cur.leave.push(fn); }
   function alive(tok) { return tok === cur.token; }
+  // Family Pass (../pass.js): the free version has the first 3 piano lessons, the first 3 guitar lessons and the first 3 songs
+  var FP = window.FamilyPass || { locked: function () { return false; }, lockScreen: function () {} };
+  function musicLocked(name, arg) {
+    if (!FP.locked()) return false;
+    if (name === 'lesson') { var L = lessonById(arg); if (!L || state.stars[L.id]) return false; return LESSONS.filter(function (l) { return l.kind === L.kind; }).indexOf(L) >= 3; }
+    if (name === 'song') { var i = LN.SONGS.map(function (s) { return s.id; }).indexOf(arg && arg.id); return i >= 3 && !state.songs[arg.id]; }
+    return false;
+  }
   function go(name, arg, opts) {
     opts = opts || {};
+    if (musicLocked(name, arg)) { FP.lockScreen({ what: name === 'song' ? 'This song' : 'This lesson', say: function (t) { speak(t); }, done: function (ok) { if (ok && !musicLocked(name, arg)) go(name, arg, opts); } }); return; }
     cur.leave.forEach(function (f) { try { f(); } catch (e) {} });
     closeOverlay();
     stopSpeech();
