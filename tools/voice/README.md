@@ -6,9 +6,9 @@ The recordings never include the child's name: lines like "Well done, {name}!" a
 - `harvest-cm.cjs` collects the sentences from `content/` and the app code into `cm-lines.json`, with a speaker and a batch (tier):
   0 = app lines, 1 = lessons 1–3 of every module and the first 2 weeks of "why", 2 = lessons 4–10 and more "why", 3 = the rest.
 - `cm-voices.json` says which Kokoro voice each character uses.
-- `gen2.py` records the lines (skips any already recorded). `manifest.py` writes `voice/manifest.json`.
+- `gen2.py` records the lines (skips any already recorded). `pack.py` builds the per-lesson packs (and `--unpack` gets single clips back).
 - `.github/workflows/voice.yml` does the recording on GitHub's free runners in 20 parts. To run it, put the highest batch number
-  to record in `tools/voice/run.txt` and push. The recordings are added to `voice/` by the workflow.
+  to record in `tools/voice/run.txt` and push. The workflow packs every clip into one file per lesson in `voice/packs/` (see `pack.py`) and commits the packs.
 - `sfx.py` makes the sound effects in `sfx/`.
 
 Run again after lessons change: `node tools/voice/harvest-cm.cjs . tools/voice/cm-lines.json`, then bump `run.txt`.

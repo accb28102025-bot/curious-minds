@@ -262,12 +262,48 @@
   // Fixed lines are recorded in advance with a natural voice (Kokoro, free and open source), one voice per character.
   // voice/manifest.json maps "speaker|sentence" (the child's name kept as {name}) to an mp3. The recordings leave the
   // name out, so nothing personal is ever in the audio. Any sentence with no recording uses the device voice.
-  var VOICE_BASE = 'voice/', VMAN = null, vAud = null, vStop = null;
-  if (!TEST && typeof fetch === 'function') fetch(VOICE_BASE + 'manifest.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { VMAN = j; }).catch(function () {});
+  // Clips are packed one file per lesson (voice/packs/<lesson id>.vp; tools/voice/pack.py): a small JSON index then mp3 data.
+  // A clip's name is sha1("speaker|sentence")[:12]. The lesson's pack loads when the lesson opens; the "app" pack always.
+  var VOICE_BASE = 'voice/packs/', VPACKS = {}, VLIST = null, VORDER = [], vAud = null, vStop = null, vUrls = {};
+  function vpLoad(name) {
+    if (TEST || !name || typeof fetch !== 'function' || !window.crypto || !crypto.subtle) return Promise.resolve(null);
+    if (VPACKS[name]) return VPACKS[name];
+    if (VLIST && VLIST.indexOf(name) < 0) return Promise.resolve(null);
+    VPACKS[name] = fetch(VOICE_BASE + name + '.vp').then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (buf) {
+      if (!buf || buf.byteLength < 8) return null;
+      var dv = new DataView(buf), n = dv.getUint32(4, true);
+      var idx = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 8, n)));
+      var pk = { name: name, idx: idx, buf: buf, base: 8 + n };
+      VORDER = [pk].concat(VORDER.filter(function (x) { return x.name !== name; })).slice(0, 6); // keep a few packs in memory
+      return pk;
+    }).catch(function () { return null; });
+    VPACKS[name].then(function (pk) { if (!pk) delete VPACKS[name]; });
+    return VPACKS[name];
+  }
+  if (!TEST && typeof fetch === 'function') fetch(VOICE_BASE + 'index.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { VLIST = j; if (j) vpLoad('app'); }).catch(function () {});
+  var vWant = null; // the pack the current screen needs; speak() waits briefly for it
+  function voicePrep(name) { vWant = name ? vpLoad(name) : null; return vWant; }
+  function whyPack(id) { var m = /^why-(\d)-(\d+)$/.exec(id || ''); return m ? 'why-' + m[1] + '-g' + Math.floor((+m[2] - 1) / 10) : null; }
   function vnorm(t) { return String(t).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').split(/\s+/).join(' ').trim().toLowerCase(); }
   function voiceKey(k) { return !k || k === 'buddy' ? 'buddy' : CM.CAST[k] ? k : 'curio'; }
-  function recOn() { return !!VMAN && state.settings.recVoice !== false; }
-  function clipFor(vk, s) { return VMAN ? VMAN[vk + '|' + vnorm(s)] || null : null; }
+  function recOn() { return !!VLIST && state.settings.recVoice !== false; }
+  function sha12(t) {
+    return crypto.subtle.digest('SHA-1', new TextEncoder().encode(t)).then(function (d) {
+      return Array.prototype.map.call(new Uint8Array(d), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('').slice(0, 12);
+    });
+  }
+  // -> Promise<object URL or null>
+  function clipFor(vk, s) {
+    var ready = vWant ? Promise.race([vWant, wait(2500)]) : Promise.resolve();
+    return ready.then(function () { return sha12(vk + '|' + vnorm(s)); }).then(function (h) {
+      if (vUrls[h]) return vUrls[h];
+      for (var i = 0; i < VORDER.length; i++) {
+        var pk = VORDER[i], e = pk.idx[h];
+        if (e) return (vUrls[h] = URL.createObjectURL(new Blob([new Uint8Array(pk.buf, pk.base + e[0], e[1])], { type: 'audio/mpeg' })));
+      }
+      return null;
+    }).catch(function () { return null; });
+  }
   function playClip(clip) {
     return new Promise(function (res) {
       if (!vAud) { vAud = new Audio(); vAud.preload = 'auto'; }
@@ -275,7 +311,7 @@
       function end(ok) { if (fin) return; fin = true; clearTimeout(g); a.onended = a.onerror = null; vStop = null; res(ok); }
       vStop = function () { end(true); };
       a.onended = function () { end(true); }; a.onerror = function () { end(false); };
-      a.src = VOICE_BASE + clip; a.volume = 1;
+      a.src = clip; a.volume = 1;
       try { a.playbackRate = age() <= 6 ? 0.94 : 1; } catch (e) {}
       try { var pr = a.play(); if (pr && pr.catch) pr.catch(function () { end(false); }); } catch (e) { end(false); }
     });
@@ -297,10 +333,12 @@
       return p.then(function () {
         if (token !== speakToken) return;
         var s = part.t.replace(/\{name\}/g, nm), q = /\?$/.test(s);
-        var clip = rec && !part.ar ? clipFor(vk, part.t) : null;
-        if (window.__voiceLog) window.__voiceLog.push([vk, part.t, !!clip]);
-        if (clip) return playClip(clip).then(function (ok) { if (token !== speakToken) return; return ok ? wait(q ? 260 : 160) : device(); });
-        return device();
+        return (rec && !part.ar ? clipFor(vk, part.t) : Promise.resolve(null)).then(function (clip) {
+          if (token !== speakToken) return;
+          if (window.__voiceLog) window.__voiceLog.push([vk, part.t, !!clip]);
+          if (clip) return playClip(clip).then(function (ok) { if (token !== speakToken) return; return ok ? wait(q ? 260 : 160) : device(); });
+          return device();
+        });
         function device() {
           if (!hasSynth) return wait(Math.min(6000, 400 + s.length * 55));
           if (part.ar && !av) return; // no Arabic voice on this device: the Arabic stays on screen
@@ -357,6 +395,7 @@
     closeOverlay(); stopSpeech();
     var tok = cur.token + 1;
     cur = { name: name, arg: arg, parent: null, leave: [], token: tok };
+    voicePrep(name === 'lesson' && arg ? arg.id : name === 'why' && arg ? whyPack(arg.id) : name === 'project' ? 'projects' : null);
     root.innerHTML = '';
     if (!opts.noPush && name !== 'home' && name !== 'welcome') try { history.pushState({ s: name }, ''); } catch (e) {}
     (SCREENS[name] || SCREENS.home)(arg, tok);

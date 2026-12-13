@@ -1,5 +1,5 @@
 # Records the Curious Minds voice lines with Kokoro (free, open source) on GitHub's runners, in 20 parts,
-# then adds the clips and voice/manifest.json to the branch. Started by a push that changes tools/voice/run.txt.
+# then packs every clip into one file per lesson (voice/packs/*.vp) and commits the packs to the branch. Started by a push that changes tools/voice/run.txt.
 name: Record voices
 on:
   push:
@@ -13,7 +13,7 @@ concurrency:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
@@ -23,7 +23,7 @@ jobs:
         with:
           sparse-checkout: |
             tools/voice
-            voice
+            voice/packs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,10 +37,11 @@ jobs:
       - name: Record part ${{ matrix.shard }}
         env:
           MODEL_DIR: /home/runner/tts
-          SKIP_DIR: voice
+          SKIP_DIR: have
         run: |
+          python tools/voice/pack.py --unpack voice/packs have
           mkdir -p new
-          timeout 19800 python tools/voice/gen2.py tools/voice/cm-lines.json new tools/voice/cm-voices.json ${{ matrix.shard }} 20 0 "$(cat tools/voice/run.txt)" || echo "stopped early; the rest is recorded next run"
+          timeout 6600 python tools/voice/gen2.py tools/voice/cm-lines.json new tools/voice/cm-voices.json ${{ matrix.shard }} 20 0 "$(cat tools/voice/run.txt)" || echo "stopped early; the rest is recorded next run"
           ls new | wc -l
       - uses: actions/upload-artifact@v4
         with:
@@ -58,13 +59,14 @@ jobs:
         with:
           pattern: voice-*
           merge-multiple: true
-          path: voice
-      - name: Write the manifest and commit
+          path: clips
+      - name: Pack and commit
         run: |
-          python tools/voice/manifest.py tools/voice/cm-lines.json voice
+          python tools/voice/pack.py --unpack voice/packs clips
+          python tools/voice/pack.py tools/voice/cm-lines.json clips voice/packs
           git config user.name "voice-recorder"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add voice
-          git commit -m "Recorded voices: $(ls voice/*.mp3 | wc -l) clips" || exit 0
+          git commit -m "Recorded voices: $(ls clips | wc -l) clips in $(ls voice/packs/*.vp | wc -l) packs" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && exit 0; sleep $((i*10)); done
           exit 1
