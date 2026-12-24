@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>We've moved</title>
+<link rel="canonical" href="__NEW____TO__">
+<style>body{font:18px system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;background:#f4f6fb;color:#2a2f45;text-align:center}a{color:#2f63d6}</style></head>
+<body><div><p>__NAME__ has moved to a new home. Taking you there with your progress… ⭐</p><p><a id="go" href="__NEW____TO__">Go now</a></p></div>
+<script>
+/* Old github.io address: packs up this device's saved progress (both apps share this address), hands it to the new
+   site in the address after # (never sent to any server), then removes the old offline copy. */
+(async function () {
+  var NEW = '__NEW__', TO = '__TO__', data = {};
+  try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); data[k] = localStorage.getItem(k); } } catch (e) {}
+  var json = JSON.stringify(data), bytes = new TextEncoder().encode(json), tag = 'j';
+  try {
+    if (window.CompressionStream) { bytes = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()); tag = 'z'; }
+  } catch (e) { bytes = new TextEncoder().encode(json); tag = 'j'; }
+  var s = ''; for (var j = 0; j < bytes.length; j += 8192) s += String.fromCharCode.apply(null, bytes.subarray(j, j + 8192));
+  var hash = tag + btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  try {
+    var regs = navigator.serviceWorker ? await navigator.serviceWorker.getRegistrations() : [];
+    await Promise.all(regs.map(function (r) { return r.unregister(); }));
+  } catch (e) {}
+  var url = NEW + 'move-in.html?to=' + encodeURIComponent(TO) + (Object.keys(data).length ? '#' + hash : '');
+  document.getElementById('go').href = url;
+  location.replace(url);
+})();
+</script></body></html>
